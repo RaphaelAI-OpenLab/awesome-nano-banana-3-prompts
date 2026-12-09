@@ -57,6 +57,30 @@ def try_url_for(config: dict, language: str) -> str:
     return str(urls.get(language) or site.get("homepage_url") or "https://raphael.app")
 
 
+def select_featured_items(items: list[dict], limit: int) -> list[dict]:
+    """Prefer one recent image per distinct source post before backfilling remaining slots."""
+    if limit <= 0 or not items:
+        return []
+    pool = [item for item in items if item.get("image_url")] or items
+    picked: list[dict] = []
+    picked_ids: set[str] = set()
+    seen_sources: set[str] = set()
+    for item in pool:
+        key = item.get("source_url") or item.get("author") or item["id"]
+        if key not in seen_sources:
+            seen_sources.add(key)
+            picked.append(item)
+            picked_ids.add(item["id"])
+            if len(picked) >= limit:
+                return picked
+    for item in pool:
+        if item["id"] not in picked_ids:
+            picked.append(item)
+            if len(picked) >= limit:
+                break
+    return picked
+
+
 def render_featured_grid(items: list[dict], config: dict, language: str, snippet_chars: int) -> list[str]:
     cat_map = {cat["id"]: localized(cat["label"], language) for cat in config["categories"]}
     lines = ["<table>"]
@@ -436,9 +460,7 @@ def render_root_readme(
             "",
         ]
     else:
-        featured = [item for item in cms_items if item.get("image_url")][:card_limit]
-        if not featured and card_limit > 0:
-            featured = cms_items[:card_limit]
+        featured = select_featured_items(cms_items, card_limit)
         if featured:
             lines += render_featured_grid(featured, config, language, snippet_chars)
         shown_table = cms_items[:table_limit]

@@ -67,9 +67,9 @@
     "gallery_page_size": 100
   },
   "cms": {
-    "enabled": false,
+    "enabled": true,
     "provider": "directus",
-    "collection": "",
+    "collection": "nano_banana_3_materials",
     "default_model_variant": "nano-banana-3",
     "media_base_url": "https://awesome.raphael.app/materials/",
     "allowed_statuses": [

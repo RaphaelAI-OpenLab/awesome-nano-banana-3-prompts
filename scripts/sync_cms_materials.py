@@ -40,6 +40,8 @@ DEFAULT_FIELDS = (
     "r2_object_key",
 )
 
+HEX_COLOR_RE = re.compile(r"#[0-9a-f]{6}\b")
+
 CATEGORY_KEYWORDS = (
     (
         "svg-design-assets",
@@ -47,7 +49,7 @@ CATEGORY_KEYWORDS = (
     ),
     (
         "layers-transparent-png",
-        ("layer", "layers", "rgba", "transparent", "cutout", "sticker", "badge", "sprite", "png", "图层", "分层", "透明", "抠图", "贴纸", "精灵", "レイヤー", "透過", "切り抜き", "ステッカー"),
+        ("layer", "layers", "rgba", "transparent", "cutout", "background-removal", "background removal", "remove background", "sticker", "badge", "sprite", "png", "图层", "分层", "透明", "抠图", "背景移除", "贴纸", "精灵", "レイヤー", "透過", "切り抜き", "ステッカー"),
     ),
     (
         "3d-isometric-perception",
@@ -63,15 +65,15 @@ CATEGORY_KEYWORDS = (
     ),
     (
         "brand-hex-packaging",
-        ("hex", "#", "packaging", "bottle", "canister", "box", "product shot", "commercial", "ecommerce", "brand", "merch", "perfume", "coffee", "包装", "色号", "商品", "电商", "静物", "产品", "广告", "パッケージ", "商品写真"),
+        ("hex", "packaging", "bottle", "canister", "box", "product shot", "commercial", "ecommerce", "brand", "merch", "perfume", "coffee", "包装", "色号", "商品", "电商", "静物", "产品", "广告", "パッケージ", "商品写真"),
     ),
     (
         "posters-typography",
-        ("poster", "typography", "magazine", "cover", "flyer", "banner", "headline", "billboard", "card", "menu", "swiss grid", "海报", "排版", "字体", "杂志", "封面", "横幅", "贺卡", "ポスター", "バナー", "表紙"),
+        ("poster", "typography", "magazine", "photography book", "photobook", "photo book", "printed book", "editorial", "cover", "flyer", "banner", "headline", "billboard", "card", "menu", "swiss grid", "海报", "排版", "字体", "杂志", "摄影书", "画册", "封面", "横幅", "贺卡", "ポスター", "バナー", "表紙"),
     ),
     (
         "characters-consistency",
-        ("portrait", "selfie", "character", "consistent", "reference image", "storyboard", "lookbook", "fashion", "woman", "man", "person", "cosplay", "人像", "肖像", "自拍", "角色", "一致", "分镜", "穿搭", "ポートレート", "人物", "キャラクター"),
+        ("portrait", "selfie", "character", "consistent", "reference image", "storyboard", "lookbook", "fashion", "comic", "comics", "manhwa", "manga", "illustration", "woman", "man", "person", "cosplay", "人像", "肖像", "自拍", "角色", "一致", "分镜", "漫画", "韩漫", "插画", "穿搭", "ポートレート", "人物", "キャラクター"),
     ),
 )
 
@@ -160,9 +162,17 @@ def iso_date_part(value: object) -> str | None:
 
 
 def classify_category(title: str, prompt: str, tags: list[str], valid_categories: set[str]) -> str:
+    for tag in tags:
+        slug = tag.strip().lower()
+        if slug in valid_categories:
+            return slug
     haystack = " ".join([title, prompt[:700], " ".join(tags)]).lower()
     for category_id, keywords in CATEGORY_KEYWORDS:
-        if category_id in valid_categories and any(kw in haystack for kw in keywords):
+        if category_id not in valid_categories:
+            continue
+        if any(kw in haystack for kw in keywords):
+            return category_id
+        if category_id == "brand-hex-packaging" and HEX_COLOR_RE.search(haystack):
             return category_id
     return "characters-consistency" if "characters-consistency" in valid_categories else sorted(valid_categories)[0]
 

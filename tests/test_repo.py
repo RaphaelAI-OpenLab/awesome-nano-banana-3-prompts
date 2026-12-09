@@ -172,6 +172,47 @@ class RepoPipelineTests(unittest.TestCase):
             self.assertEqual((count1, total1), (1, 1))
             self.assertEqual((count2, total2), (1, 1))
 
+    def test_exact_category_tag_and_hashtag_safety(self) -> None:
+        valid = {cat["id"] for cat in self.config["categories"]}
+        self.assertEqual(
+            sync_cms_materials.classify_category(
+                "Generic studio shot",
+                "Check out #NanoBanana3 portrait example",
+                ["nano-banana-3", "posters-typography"],
+                valid,
+            ),
+            "posters-typography",
+        )
+        self.assertEqual(
+            sync_cms_materials.classify_category(
+                "Simple scene",
+                "Shot on film #NanoBanana3",
+                [],
+                valid,
+            ),
+            "characters-consistency",
+        )
+        self.assertEqual(
+            sync_cms_materials.classify_category(
+                "Color locked label",
+                "Primary tone #1E4631 on matte paper",
+                [],
+                valid,
+            ),
+            "brand-hex-packaging",
+        )
+
+    def test_select_featured_items_diversifies_by_source(self) -> None:
+        items = [
+            {"id": "cms-1", "source_url": "https://x.com/a/status/1", "image_url": "https://awesome.raphael.app/materials/1.jpg"},
+            {"id": "cms-2", "source_url": "https://x.com/a/status/1", "image_url": "https://awesome.raphael.app/materials/2.jpg"},
+            {"id": "cms-3", "source_url": "https://x.com/a/status/1", "image_url": "https://awesome.raphael.app/materials/3.jpg"},
+            {"id": "cms-4", "source_url": "https://x.com/b/status/2", "image_url": "https://awesome.raphael.app/materials/4.jpg"},
+            {"id": "cms-5", "source_url": "https://x.com/c/status/3", "image_url": "https://awesome.raphael.app/materials/5.jpg"},
+        ]
+        picked = [x["id"] for x in build_readme.select_featured_items(items, 4)]
+        self.assertEqual(picked, ["cms-1", "cms-4", "cms-5", "cms-2"])
+
 
 if __name__ == "__main__":
     unittest.main()
