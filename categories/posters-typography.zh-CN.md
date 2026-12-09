@@ -18,6 +18,15 @@ Create a vertical 2:3 contemporary architectural exhibition poster built on a di
 
 > 纯文本起步模板，适合检验大标题与小号排期信息同时渲染时的清晰度与对齐。
 
-## CMS 实测视觉案例（共 0 条）
+## CMS 实测视觉案例（共 8 条）
 
-暂无已同步的实测案例；接入 Directus CMS 后将自动按分类归档到此页。
+| # | 日期 | 案例 | 版本 | 作者 | 来源 |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [公寓里的街角布景](../cases/cms-74218da0/README.zh-CN.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/86358ca7-0349-4ba8-a327-8abae54b72de.jpg) |
+| 2 | 2026-12-09 | [砖柱托起的复古客厅](../cases/cms-2f55b7cb/README.zh-CN.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/7beaaf87-5f88-4ac8-897a-f4532b233088.jpg) |
+| 3 | 2026-12-09 | [塑料薄膜裹住的庭院](../cases/cms-ed5c5078/README.zh-CN.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/239de924-8d41-4afb-9cfa-cd503157dbb7.jpg) |
+| 4 | 2026-12-09 | [金色反射球铺满的展厅](../cases/cms-a60002a8/README.zh-CN.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/8463ffda-9ba8-42ca-9492-df7aac8dfee6.jpg) |
+| 5 | 2026-12-09 | [脚手架上的森林幕布](../cases/cms-da74acbf/README.zh-CN.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/07cbe93e-c7dc-406f-8bc7-c32ef5edfb75.jpg) |
+| 6 | 2026-12-09 | [机场跑道上的客厅布景](../cases/cms-bbc3d1ee/README.zh-CN.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/ef330904-fcaa-4c31-b069-c3c912bed073.jpg) |
+| 7 | 2026-12-09 | [荒漠停车场里的成排汽车](../cases/cms-ade3871a/README.zh-CN.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/cb0397de-ad0f-49d5-b4c6-4c7d527b8a74.jpg) |
+| 8 | 2026-12-09 | [广场上的共享滑板车塔](../cases/cms-0e930c7a/README.zh-CN.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/6dd02972-4969-4fa9-baf7-fad75c290aae.jpg) |

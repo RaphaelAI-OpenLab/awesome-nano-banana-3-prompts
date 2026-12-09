@@ -18,6 +18,8 @@ Create a crisp die-cut vinyl sticker of a retro orange tabby cat riding a scuffe
 
 > 纯文本起步模板（暂未附生成效果图）。可直接替换主体、风格和需要拆分的图层。
 
-## CMS 实测视觉案例（共 0 条）
+## CMS 实测视觉案例（共 1 条）
 
-暂无已同步的实测案例；接入 Directus CMS 后将自动按分类归档到此页。
+| # | 日期 | 案例 | 版本 | 作者 | 来源 |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [甩发人像背景移除](../cases/cms-89943a27/README.zh-CN.md) | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [原帖](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |

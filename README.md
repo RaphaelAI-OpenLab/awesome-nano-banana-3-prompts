@@ -14,26 +14,52 @@
 
 | Starter templates | Synced visual cases | Last CMS sync (UTC) | Root SSR byte cap | Full archive |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 0 | `Pending CMS hookup` | `96 KB` | [Browse all cases](docs/ALL_CASES.md) |
+| 8 | 10 | `2026-12-09T08:21:18Z` | `96 KB` | [Browse all cases](docs/ALL_CASES.md) |
 
 ## Browse by Category
 
 | Category | Templates | Visual cases | What's inside |
 | --- | ---: | ---: | --- |
-| [Layers & Transparent PNG](categories/layers-transparent-png.md) | 1 | 0 | Native layer splitting, RGBA transparent cutouts, stickers, badges, and 2D game sprites. |
+| [Layers & Transparent PNG](categories/layers-transparent-png.md) | 1 | 1 | Native layer splitting, RGBA transparent cutouts, stickers, badges, and 2D game sprites. |
 | [Editable SVG & Design Assets](categories/svg-design-assets.md) | 1 | 0 | API layered SVG layouts with live editable text, vector icons, logos, and brand graphics. |
 | [Precision Multi-Turn Editing](categories/precision-editing.md) | 1 | 0 | Object/region replacement, relighting, surface edits, and strict keep-clause iteration. |
 | [Brand, HEX & Packaging](categories/brand-hex-packaging.md) | 1 | 0 | HEX-locked color palettes, font-styled labels, commercial product photography, and ads. |
-| [Posters & Typography](categories/posters-typography.md) | 1 | 0 | Editorial covers, event posters, localized marketing banners, and crisp quoted copy. |
+| [Posters & Typography](categories/posters-typography.md) | 1 | 8 | Editorial covers, event posters, localized marketing banners, and crisp quoted copy. |
 | [Infographics, UI & Diagrams](categories/infographics-diagrams.md) | 1 | 0 | Knowledge-grounded explainers, Bento grids, cutaway diagrams, slides, and UI mockups. |
-| [Characters & Multi-Ref Consistency](categories/characters-consistency.md) | 1 | 0 | Photorealistic portraits, multi-reference identity locking, storyboards, and lookbooks. |
+| [Characters & Multi-Ref Consistency](categories/characters-consistency.md) | 1 | 1 | Photorealistic portraits, multi-reference identity locking, storyboards, and lookbooks. |
 | [3D, Isometric & Visual Maps](categories/3d-isometric-perception.md) | 1 | 0 | Isometric dioramas, orthographic 3D views, segmentation masks, depth, and surface normals. |
 
 <a id="cms-latest"></a>
 
-## Latest Visual Examples (0)
+## Latest Visual Examples (10)
 
-> **Awaiting first CMS sync (`0` visual examples imported yet).** We do not publish fabricated sample counts or unverified preview images. Once Directus CMS is connected (`site.config.json -> cms.collection` plus `CMS_BASE_URL` / `CMS_READ_TOKEN`), `sync-cms-stats.yml` automatically populates featured R2 visual cards here and writes full detail pages to `cases/cms-*/`.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-74218da0/README.md"><img src="https://awesome.raphael.app/materials/86358ca7-0349-4ba8-a327-8abae54b72de.jpg" alt="公寓里的街角布景" width="360" /></a><br /><strong><a href="cases/cms-74218da0/README.md">公寓里的街角布景</a></strong><br /><sub>Posters &amp; Typography · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-4ddc9246/README.md"><img src="https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg" alt="暗紫色奇幻韩漫分镜" width="360" /></a><br /><strong><a href="cases/cms-4ddc9246/README.md">暗紫色奇幻韩漫分镜</a></strong><br /><sub>Characters &amp; Multi-Ref Consistency · 2026-12-09 · @viyaan_mishra</sub><br /><sub>generate a very authentic art styled manhwa page</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-89943a27/README.md"><img src="https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg" alt="甩发人像背景移除" width="360" /></a><br /><strong><a href="cases/cms-89943a27/README.md">甩发人像背景移除</a></strong><br /><sub>Layers &amp; Transparent PNG · 2026-12-09 · @patrickassale</sub><br /><sub>Remove the background and make it transparent</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-2f55b7cb/README.md"><img src="https://awesome.raphael.app/materials/7beaaf87-5f88-4ac8-897a-f4532b233088.jpg" alt="砖柱托起的复古客厅" width="360" /></a><br /><strong><a href="cases/cms-2f55b7cb/README.md">砖柱托起的复古客厅</a></strong><br /><sub>Posters &amp; Typography · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-ed5c5078/README.md"><img src="https://awesome.raphael.app/materials/239de924-8d41-4afb-9cfa-cd503157dbb7.jpg" alt="塑料薄膜裹住的庭院" width="360" /></a><br /><strong><a href="cases/cms-ed5c5078/README.md">塑料薄膜裹住的庭院</a></strong><br /><sub>Posters &amp; Typography · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-a60002a8/README.md"><img src="https://awesome.raphael.app/materials/8463ffda-9ba8-42ca-9492-df7aac8dfee6.jpg" alt="金色反射球铺满的展厅" width="360" /></a><br /><strong><a href="cases/cms-a60002a8/README.md">金色反射球铺满的展厅</a></strong><br /><sub>Posters &amp; Typography · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+</tr>
+</table>
+
+| # | Date | Example | Category | Variant | Author | Source |
+| ---: | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [公寓里的街角布景](cases/cms-74218da0/README.md) | Posters & Typography | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/86358ca7-0349-4ba8-a327-8abae54b72de.jpg) |
+| 2 | 2026-12-09 | [砖柱托起的复古客厅](cases/cms-2f55b7cb/README.md) | Posters & Typography | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/7beaaf87-5f88-4ac8-897a-f4532b233088.jpg) |
+| 3 | 2026-12-09 | [塑料薄膜裹住的庭院](cases/cms-ed5c5078/README.md) | Posters & Typography | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/239de924-8d41-4afb-9cfa-cd503157dbb7.jpg) |
+| 4 | 2026-12-09 | [金色反射球铺满的展厅](cases/cms-a60002a8/README.md) | Posters & Typography | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/8463ffda-9ba8-42ca-9492-df7aac8dfee6.jpg) |
+| 5 | 2026-12-09 | [脚手架上的森林幕布](cases/cms-da74acbf/README.md) | Posters & Typography | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/07cbe93e-c7dc-406f-8bc7-c32ef5edfb75.jpg) |
+| 6 | 2026-12-09 | [机场跑道上的客厅布景](cases/cms-bbc3d1ee/README.md) | Posters & Typography | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/ef330904-fcaa-4c31-b069-c3c912bed073.jpg) |
+| 7 | 2026-12-09 | [荒漠停车场里的成排汽车](cases/cms-ade3871a/README.md) | Posters & Typography | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/cb0397de-ad0f-49d5-b4c6-4c7d527b8a74.jpg) |
+| 8 | 2026-12-09 | [广场上的共享滑板车塔](cases/cms-0e930c7a/README.md) | Posters & Typography | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/6dd02972-4969-4fa9-baf7-fad75c290aae.jpg) |
+| 9 | 2026-12-09 | [暗紫色奇幻韩漫分镜](cases/cms-4ddc9246/README.md) | Characters & Multi-Ref Consistency | `nano-banana-3` | [@viyaan_mishra](https://x.com/viyaan_mishra) | [Post](https://x.com/viyaan_mishra/status/2130378417615077425) · [R2](https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg) |
+| 10 | 2026-12-09 | [甩发人像背景移除](cases/cms-89943a27/README.md) | Layers & Transparent PNG | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [Post](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |
 
 ## Nano Banana 3 Prompting Guide
 

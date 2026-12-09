@@ -18,6 +18,8 @@ Using [Reference Image 1: person's face and hairstyle], [Reference Image 2: cera
 
 > Text-only starter template. Label each input image's role explicitly before describing the action.
 
-## Synced Visual Cases (0 total)
+## Synced Visual Cases (1 total)
 
-No synced visual cases in this category yet. Entries appear here automatically once Directus CMS sync is enabled.
+| # | Date | Example | Variant | Author | Source |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [暗紫色奇幻韩漫分镜](../cases/cms-4ddc9246/README.md) | `nano-banana-3` | [@viyaan_mishra](https://x.com/viyaan_mishra) | [Post](https://x.com/viyaan_mishra/status/2130378417615077425) · [R2](https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg) |

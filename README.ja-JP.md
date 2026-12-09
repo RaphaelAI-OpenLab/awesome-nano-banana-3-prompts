@@ -14,26 +14,52 @@
 
 | テキストテンプレート | CMS 同期事例 | 最終同期 (UTC) | README 上限 (SSR) | 全件一覧 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 0 | `CMS 接続待ち` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
+| 8 | 10 | `2026-12-09T08:21:18Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
 
 ## カテゴリ別に探す
 
 | カテゴリ | テンプレート | 同期事例 | 主な内容 |
 | --- | ---: | ---: | --- |
-| [レイヤー分解・透過 PNG](categories/layers-transparent-png.md) | 1 | 0 | レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。 |
+| [レイヤー分解・透過 PNG](categories/layers-transparent-png.md) | 1 | 1 | レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。 |
 | [編集可能 SVG・デザイン素材](categories/svg-design-assets.md) | 1 | 0 | API 経由の編集可能テキスト付き SVG、ベクターアイコン、ロゴ素材。 |
 | [高精度・マルチターン編集](categories/precision-editing.md) | 1 | 0 | 特定オブジェクト置換、リライティング、変更禁止句を使った反復編集。 |
 | [ブランド・HEX 指定・商品撮影](categories/brand-hex-packaging.md) | 1 | 0 | HEX カラー・フォント指定を活用したパッケージ、EC 商品写真、広告。 |
-| [ポスター・文字表現](categories/posters-typography.md) | 1 | 0 | 雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。 |
+| [ポスター・文字表現](categories/posters-typography.md) | 1 | 8 | 雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。 |
 | [インフォグラフィック・UI・図解](categories/infographics-diagrams.md) | 1 | 0 | 図解・解説インフォグラフィック、Bento レイアウト、断面図、UI モック。 |
-| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 0 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
+| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 1 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
 | [3D・アイソメトリック・空間マップ](categories/3d-isometric-perception.md) | 1 | 0 | アイソメトリック表現、三面図、セグメンテーション・深度・法線マップ。 |
 
 <a id="cms-latest"></a>
 
-## 最新の同期ビジュアル事例（0）
+## 最新の同期ビジュアル事例（10）
 
-> **初回 CMS 同期待ち（現在 `0` 件）。** 未検証のプレビュー画像や水増し件数は掲載しません。CMS 連携完了後、`sync-cms-stats.yml` が R2 外部リンク付き事例カードを自動更新します。
+<table>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-74218da0/README.md"><img src="https://awesome.raphael.app/materials/86358ca7-0349-4ba8-a327-8abae54b72de.jpg" alt="公寓里的街角布景" width="360" /></a><br /><strong><a href="cases/cms-74218da0/README.md">公寓里的街角布景</a></strong><br /><sub>ポスター・文字表現 · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-4ddc9246/README.md"><img src="https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg" alt="暗紫色奇幻韩漫分镜" width="360" /></a><br /><strong><a href="cases/cms-4ddc9246/README.md">暗紫色奇幻韩漫分镜</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-09 · @viyaan_mishra</sub><br /><sub>generate a very authentic art styled manhwa page</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-89943a27/README.md"><img src="https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg" alt="甩发人像背景移除" width="360" /></a><br /><strong><a href="cases/cms-89943a27/README.md">甩发人像背景移除</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-09 · @patrickassale</sub><br /><sub>Remove the background and make it transparent</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-2f55b7cb/README.md"><img src="https://awesome.raphael.app/materials/7beaaf87-5f88-4ac8-897a-f4532b233088.jpg" alt="砖柱托起的复古客厅" width="360" /></a><br /><strong><a href="cases/cms-2f55b7cb/README.md">砖柱托起的复古客厅</a></strong><br /><sub>ポスター・文字表現 · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-ed5c5078/README.md"><img src="https://awesome.raphael.app/materials/239de924-8d41-4afb-9cfa-cd503157dbb7.jpg" alt="塑料薄膜裹住的庭院" width="360" /></a><br /><strong><a href="cases/cms-ed5c5078/README.md">塑料薄膜裹住的庭院</a></strong><br /><sub>ポスター・文字表現 · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-a60002a8/README.md"><img src="https://awesome.raphael.app/materials/8463ffda-9ba8-42ca-9492-df7aac8dfee6.jpg" alt="金色反射球铺满的展厅" width="360" /></a><br /><strong><a href="cases/cms-a60002a8/README.md">金色反射球铺满的展厅</a></strong><br /><sub>ポスター・文字表現 · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+</tr>
+</table>
+
+| # | 日付 | 事例 | カテゴリ | モデル | 作成者 | 出典 |
+| ---: | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [公寓里的街角布景](cases/cms-74218da0/README.md) | ポスター・文字表現 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [投稿](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/86358ca7-0349-4ba8-a327-8abae54b72de.jpg) |
+| 2 | 2026-12-09 | [砖柱托起的复古客厅](cases/cms-2f55b7cb/README.md) | ポスター・文字表現 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [投稿](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/7beaaf87-5f88-4ac8-897a-f4532b233088.jpg) |
+| 3 | 2026-12-09 | [塑料薄膜裹住的庭院](cases/cms-ed5c5078/README.md) | ポスター・文字表現 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [投稿](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/239de924-8d41-4afb-9cfa-cd503157dbb7.jpg) |
+| 4 | 2026-12-09 | [金色反射球铺满的展厅](cases/cms-a60002a8/README.md) | ポスター・文字表現 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [投稿](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/8463ffda-9ba8-42ca-9492-df7aac8dfee6.jpg) |
+| 5 | 2026-12-09 | [脚手架上的森林幕布](cases/cms-da74acbf/README.md) | ポスター・文字表現 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [投稿](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/07cbe93e-c7dc-406f-8bc7-c32ef5edfb75.jpg) |
+| 6 | 2026-12-09 | [机场跑道上的客厅布景](cases/cms-bbc3d1ee/README.md) | ポスター・文字表現 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [投稿](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/ef330904-fcaa-4c31-b069-c3c912bed073.jpg) |
+| 7 | 2026-12-09 | [荒漠停车场里的成排汽车](cases/cms-ade3871a/README.md) | ポスター・文字表現 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [投稿](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/cb0397de-ad0f-49d5-b4c6-4c7d527b8a74.jpg) |
+| 8 | 2026-12-09 | [广场上的共享滑板车塔](cases/cms-0e930c7a/README.md) | ポスター・文字表現 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [投稿](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/6dd02972-4969-4fa9-baf7-fad75c290aae.jpg) |
+| 9 | 2026-12-09 | [暗紫色奇幻韩漫分镜](cases/cms-4ddc9246/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@viyaan_mishra](https://x.com/viyaan_mishra) | [投稿](https://x.com/viyaan_mishra/status/2130378417615077425) · [R2](https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg) |
+| 10 | 2026-12-09 | [甩发人像背景移除](cases/cms-89943a27/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [投稿](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |
 
 ## Nano Banana 3 プロンプト作成ガイド（Prompting Guide）
 

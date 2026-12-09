@@ -14,26 +14,52 @@
 
 | 起步文本模板 | CMS 实测视觉案例 | 最近 CMS 同步 (UTC) | 首页 SSR 体积上限 | 完整索引 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 0 | `待接入 CMS` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
+| 8 | 10 | `2026-12-09T08:21:18Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
 
 ## 按能力分类浏览
 
 | 分类 | 文本模板 | 实测案例 | 覆盖方向 |
 | --- | ---: | ---: | --- |
-| [图层拆解与透明 PNG](categories/layers-transparent-png.zh-CN.md) | 1 | 0 | 原生图层分离、RGBA 真透明抠图、贴纸、徽标与 2D 游戏精灵。 |
+| [图层拆解与透明 PNG](categories/layers-transparent-png.zh-CN.md) | 1 | 1 | 原生图层分离、RGBA 真透明抠图、贴纸、徽标与 2D 游戏精灵。 |
 | [可编辑 SVG 与设计素材](categories/svg-design-assets.zh-CN.md) | 1 | 0 | 支持实时可编辑文字的分层 SVG、矢量图标、Logo 与品牌图形。 |
 | [精准局部与多轮编辑](categories/precision-editing.zh-CN.md) | 1 | 0 | 单对象/局部替换、重打光、材质修改与严格 Keep Clause 稳定迭代。 |
 | [品牌、HEX 配色与商品包装](categories/brand-hex-packaging.zh-CN.md) | 1 | 0 | 锁定 HEX 色号与字体风格的商品包装、电商静物与商业广告。 |
-| [海报设计与精准文字排版](categories/posters-typography.zh-CN.md) | 1 | 0 | 杂志封面、活动海报、多语言营销 Banner 与高精度引号文案渲染。 |
+| [海报设计与精准文字排版](categories/posters-typography.zh-CN.md) | 1 | 8 | 杂志封面、活动海报、多语言营销 Banner 与高精度引号文案渲染。 |
 | [信息图、UI 样机与图解](categories/infographics-diagrams.zh-CN.md) | 1 | 0 | 结合真实世界知识的科普图解、Bento 信息图、剖面图与 UI 样机。 |
-| [角色与多图参考一致性](categories/characters-consistency.zh-CN.md) | 1 | 0 | 写实人像、多参考图身份/商品一致、分镜连拍与穿搭图集。 |
+| [角色与多图参考一致性](categories/characters-consistency.zh-CN.md) | 1 | 1 | 写实人像、多参考图身份/商品一致、分镜连拍与穿搭图集。 |
 | [3D 等距与空间感知贴图](categories/3d-isometric-perception.zh-CN.md) | 1 | 0 | 等距微缩场景、三视图以及零样本 2D 分割、深度图与 3D 法线贴图。 |
 
 <a id="cms-latest"></a>
 
-## 最新实测视觉案例（0）
+## 最新实测视觉案例（10）
 
-> **等待首次 CMS 同步（当前已导入 `0` 条实测视觉案例）。** 本仓不虚标数量、不伪造效果图。待填入 Directus 集合名（`site.config.json -> cms.collection`）并配置 `CMS_BASE_URL` / `CMS_READ_TOKEN` 后，`sync-cms-stats.yml` 会自动在此展示精选 R2 缩略图卡，并在 `cases/cms-*/` 生成双语独立详情页。
+<table>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-74218da0/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/86358ca7-0349-4ba8-a327-8abae54b72de.jpg" alt="公寓里的街角布景" width="360" /></a><br /><strong><a href="cases/cms-74218da0/README.zh-CN.md">公寓里的街角布景</a></strong><br /><sub>海报设计与精准文字排版 · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-4ddc9246/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg" alt="暗紫色奇幻韩漫分镜" width="360" /></a><br /><strong><a href="cases/cms-4ddc9246/README.zh-CN.md">暗紫色奇幻韩漫分镜</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-09 · @viyaan_mishra</sub><br /><sub>generate a very authentic art styled manhwa page</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-89943a27/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg" alt="甩发人像背景移除" width="360" /></a><br /><strong><a href="cases/cms-89943a27/README.zh-CN.md">甩发人像背景移除</a></strong><br /><sub>图层拆解与透明 PNG · 2026-12-09 · @patrickassale</sub><br /><sub>Remove the background and make it transparent</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-2f55b7cb/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/7beaaf87-5f88-4ac8-897a-f4532b233088.jpg" alt="砖柱托起的复古客厅" width="360" /></a><br /><strong><a href="cases/cms-2f55b7cb/README.zh-CN.md">砖柱托起的复古客厅</a></strong><br /><sub>海报设计与精准文字排版 · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-ed5c5078/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/239de924-8d41-4afb-9cfa-cd503157dbb7.jpg" alt="塑料薄膜裹住的庭院" width="360" /></a><br /><strong><a href="cases/cms-ed5c5078/README.zh-CN.md">塑料薄膜裹住的庭院</a></strong><br /><sub>海报设计与精准文字排版 · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-a60002a8/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/8463ffda-9ba8-42ca-9492-df7aac8dfee6.jpg" alt="金色反射球铺满的展厅" width="360" /></a><br /><strong><a href="cases/cms-a60002a8/README.zh-CN.md">金色反射球铺满的展厅</a></strong><br /><sub>海报设计与精准文字排版 · 2026-12-09 · @fofrAI</sub><br /><sub>Consider the most unusual modern photography books, show me a photo page from one, it&#x27;s a well produced glossy pri…</sub></td>
+</tr>
+</table>
+
+| # | 日期 | 案例 | 分类 | 版本 | 作者 | 来源 |
+| ---: | --- | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [公寓里的街角布景](cases/cms-74218da0/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/86358ca7-0349-4ba8-a327-8abae54b72de.jpg) |
+| 2 | 2026-12-09 | [砖柱托起的复古客厅](cases/cms-2f55b7cb/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/7beaaf87-5f88-4ac8-897a-f4532b233088.jpg) |
+| 3 | 2026-12-09 | [塑料薄膜裹住的庭院](cases/cms-ed5c5078/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/239de924-8d41-4afb-9cfa-cd503157dbb7.jpg) |
+| 4 | 2026-12-09 | [金色反射球铺满的展厅](cases/cms-a60002a8/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/8463ffda-9ba8-42ca-9492-df7aac8dfee6.jpg) |
+| 5 | 2026-12-09 | [脚手架上的森林幕布](cases/cms-da74acbf/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/07cbe93e-c7dc-406f-8bc7-c32ef5edfb75.jpg) |
+| 6 | 2026-12-09 | [机场跑道上的客厅布景](cases/cms-bbc3d1ee/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/ef330904-fcaa-4c31-b069-c3c912bed073.jpg) |
+| 7 | 2026-12-09 | [荒漠停车场里的成排汽车](cases/cms-ade3871a/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/cb0397de-ad0f-49d5-b4c6-4c7d527b8a74.jpg) |
+| 8 | 2026-12-09 | [广场上的共享滑板车塔](cases/cms-0e930c7a/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/6dd02972-4969-4fa9-baf7-fad75c290aae.jpg) |
+| 9 | 2026-12-09 | [暗紫色奇幻韩漫分镜](cases/cms-4ddc9246/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@viyaan_mishra](https://x.com/viyaan_mishra) | [原帖](https://x.com/viyaan_mishra/status/2130378417615077425) · [R2](https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg) |
+| 10 | 2026-12-09 | [甩发人像背景移除](cases/cms-89943a27/README.zh-CN.md) | 图层拆解与透明 PNG | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [原帖](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |
 
 ## Nano Banana 3 提示词编写指南（Prompting Guide）
 

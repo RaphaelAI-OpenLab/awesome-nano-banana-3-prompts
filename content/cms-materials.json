@@ -1,8 +1,231 @@
 {
-  "collection": "",
-  "cms_base_url": "",
+  "collection": "nano_banana_3_materials",
+  "cms_base_url": "https://raphael-cms.colorepistle.com",
   "media_base_url": "https://awesome.raphael.app/materials/",
-  "synced_at": null,
-  "total_cms_records": 0,
-  "items": []
+  "synced_at": "2026-12-09T08:21:18Z",
+  "total_cms_records": 10,
+  "items": [
+    {
+      "id": "cms-74218da0",
+      "cms_id": "74218da0-e9a4-4367-8220-779072df34bb",
+      "model_variant": "nano-banana-3",
+      "title": "公寓里的街角布景",
+      "prompt": "Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.",
+      "category": "posters-typography",
+      "tags": [
+        "Nano Banana 3",
+        "摄影书"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/86358ca7-0349-4ba8-a327-8abae54b72de.jpg",
+      "r2_object_key": "materials/86358ca7-0349-4ba8-a327-8abae54b72de.jpg",
+      "author": "@fofrAI",
+      "author_url": "https://x.com/fofrAI",
+      "source_url": "https://x.com/fofrAI/status/2130381776535347616",
+      "source_published_at": "2026-12-08",
+      "added_at": "2026-12-09",
+      "date_created": "2026-12-09T08:08:14.229Z",
+      "status": "ready",
+      "notes": "模型为作者自述的 Google Nano Banana 3，未经独立核实。原帖第 8 张图。X 原图：https://pbs.twimg.com/media/HZCi5cXXYAAUu5Y?format=jpg&name=orig"
+    },
+    {
+      "id": "cms-2f55b7cb",
+      "cms_id": "2f55b7cb-c00d-4ced-81ba-122e5e7c617a",
+      "model_variant": "nano-banana-3",
+      "title": "砖柱托起的复古客厅",
+      "prompt": "Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.",
+      "category": "posters-typography",
+      "tags": [
+        "Nano Banana 3",
+        "摄影书"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/7beaaf87-5f88-4ac8-897a-f4532b233088.jpg",
+      "r2_object_key": "materials/7beaaf87-5f88-4ac8-897a-f4532b233088.jpg",
+      "author": "@fofrAI",
+      "author_url": "https://x.com/fofrAI",
+      "source_url": "https://x.com/fofrAI/status/2130381776535347616",
+      "source_published_at": "2026-12-08",
+      "added_at": "2026-12-09",
+      "date_created": "2026-12-09T08:07:45.661Z",
+      "status": "ready",
+      "notes": "模型为作者自述的 Google Nano Banana 3，未经独立核实。原帖第 7 张图。X 原图：https://pbs.twimg.com/media/HZCi02kXIAAGOBZ?format=jpg&name=orig"
+    },
+    {
+      "id": "cms-ed5c5078",
+      "cms_id": "ed5c5078-893c-4898-ac78-e887bc5353f8",
+      "model_variant": "nano-banana-3",
+      "title": "塑料薄膜裹住的庭院",
+      "prompt": "Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.",
+      "category": "posters-typography",
+      "tags": [
+        "Nano Banana 3",
+        "摄影书"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/239de924-8d41-4afb-9cfa-cd503157dbb7.jpg",
+      "r2_object_key": "materials/239de924-8d41-4afb-9cfa-cd503157dbb7.jpg",
+      "author": "@fofrAI",
+      "author_url": "https://x.com/fofrAI",
+      "source_url": "https://x.com/fofrAI/status/2130381776535347616",
+      "source_published_at": "2026-12-08",
+      "added_at": "2026-12-09",
+      "date_created": "2026-12-09T08:07:21.952Z",
+      "status": "ready",
+      "notes": "模型为作者自述的 Google Nano Banana 3，未经独立核实。原帖第 6 张图。X 原图：https://pbs.twimg.com/media/HZCipq8XYAE7m39?format=jpg&name=orig"
+    },
+    {
+      "id": "cms-a60002a8",
+      "cms_id": "a60002a8-d131-4df1-a9d1-5dd448fdc917",
+      "model_variant": "nano-banana-3",
+      "title": "金色反射球铺满的展厅",
+      "prompt": "Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.",
+      "category": "posters-typography",
+      "tags": [
+        "Nano Banana 3",
+        "摄影书"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/8463ffda-9ba8-42ca-9492-df7aac8dfee6.jpg",
+      "r2_object_key": "materials/8463ffda-9ba8-42ca-9492-df7aac8dfee6.jpg",
+      "author": "@fofrAI",
+      "author_url": "https://x.com/fofrAI",
+      "source_url": "https://x.com/fofrAI/status/2130381776535347616",
+      "source_published_at": "2026-12-08",
+      "added_at": "2026-12-09",
+      "date_created": "2026-12-09T08:06:58.375Z",
+      "status": "ready",
+      "notes": "模型为作者自述的 Google Nano Banana 3，未经独立核实。原帖第 5 张图。X 原图：https://pbs.twimg.com/media/HZCiiqJXMAAg8y_?format=jpg&name=orig"
+    },
+    {
+      "id": "cms-da74acbf",
+      "cms_id": "da74acbf-28b9-4762-9e67-2c573502b245",
+      "model_variant": "nano-banana-3",
+      "title": "脚手架上的森林幕布",
+      "prompt": "Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.",
+      "category": "posters-typography",
+      "tags": [
+        "Nano Banana 3",
+        "摄影书"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/07cbe93e-c7dc-406f-8bc7-c32ef5edfb75.jpg",
+      "r2_object_key": "materials/07cbe93e-c7dc-406f-8bc7-c32ef5edfb75.jpg",
+      "author": "@fofrAI",
+      "author_url": "https://x.com/fofrAI",
+      "source_url": "https://x.com/fofrAI/status/2130381776535347616",
+      "source_published_at": "2026-12-08",
+      "added_at": "2026-12-09",
+      "date_created": "2026-12-09T08:06:42.238Z",
+      "status": "ready",
+      "notes": "模型为作者自述的 Google Nano Banana 3，未经独立核实。原帖第 4 张图。X 原图：https://pbs.twimg.com/media/HZCiPDLXUAAjxjb?format=jpg&name=orig"
+    },
+    {
+      "id": "cms-bbc3d1ee",
+      "cms_id": "bbc3d1ee-5173-41d9-b351-52eb2d0258fa",
+      "model_variant": "nano-banana-3",
+      "title": "机场跑道上的客厅布景",
+      "prompt": "Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.",
+      "category": "posters-typography",
+      "tags": [
+        "Nano Banana 3",
+        "摄影书"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/ef330904-fcaa-4c31-b069-c3c912bed073.jpg",
+      "r2_object_key": "materials/ef330904-fcaa-4c31-b069-c3c912bed073.jpg",
+      "author": "@fofrAI",
+      "author_url": "https://x.com/fofrAI",
+      "source_url": "https://x.com/fofrAI/status/2130381776535347616",
+      "source_published_at": "2026-12-08",
+      "added_at": "2026-12-09",
+      "date_created": "2026-12-09T08:06:26.501Z",
+      "status": "ready",
+      "notes": "模型为作者自述的 Google Nano Banana 3，未经独立核实。原帖第 3 张图。X 原图：https://pbs.twimg.com/media/HZCiHvyXwAADcAZ?format=jpg&name=orig"
+    },
+    {
+      "id": "cms-ade3871a",
+      "cms_id": "ade3871a-9ec4-4b9b-8d56-af2a60b6025f",
+      "model_variant": "nano-banana-3",
+      "title": "荒漠停车场里的成排汽车",
+      "prompt": "Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.",
+      "category": "posters-typography",
+      "tags": [
+        "Nano Banana 3",
+        "摄影书"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/cb0397de-ad0f-49d5-b4c6-4c7d527b8a74.jpg",
+      "r2_object_key": "materials/cb0397de-ad0f-49d5-b4c6-4c7d527b8a74.jpg",
+      "author": "@fofrAI",
+      "author_url": "https://x.com/fofrAI",
+      "source_url": "https://x.com/fofrAI/status/2130381776535347616",
+      "source_published_at": "2026-12-08",
+      "added_at": "2026-12-09",
+      "date_created": "2026-12-09T08:06:00.843Z",
+      "status": "ready",
+      "notes": "模型为作者自述的 Google Nano Banana 3，未经独立核实。原帖第 2 张图。X 原图：https://pbs.twimg.com/media/HZCiBZWWcAE5UdK?format=jpg&name=orig"
+    },
+    {
+      "id": "cms-0e930c7a",
+      "cms_id": "0e930c7a-c081-4803-b1c0-540969000ad4",
+      "model_variant": "nano-banana-3",
+      "title": "广场上的共享滑板车塔",
+      "prompt": "Consider the most unusual modern photography books, show me a photo page from one, it's a well produced glossy printed book. No animals. Modern day photo. Include a caption.",
+      "category": "posters-typography",
+      "tags": [
+        "Nano Banana 3",
+        "摄影书"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/6dd02972-4969-4fa9-baf7-fad75c290aae.jpg",
+      "r2_object_key": "materials/6dd02972-4969-4fa9-baf7-fad75c290aae.jpg",
+      "author": "@fofrAI",
+      "author_url": "https://x.com/fofrAI",
+      "source_url": "https://x.com/fofrAI/status/2130381776535347616",
+      "source_published_at": "2026-12-08",
+      "added_at": "2026-12-09",
+      "date_created": "2026-12-09T08:05:51.130Z",
+      "status": "ready",
+      "notes": "模型为作者自述的 Google Nano Banana 3，未经独立核实。原帖第 1 张图。X 原图：https://pbs.twimg.com/media/HZCh6-BWoAAtbfb?format=jpg&name=orig"
+    },
+    {
+      "id": "cms-4ddc9246",
+      "cms_id": "4ddc9246-8b20-4c47-963e-7c762ff30e0d",
+      "model_variant": "nano-banana-3",
+      "title": "暗紫色奇幻韩漫分镜",
+      "prompt": "generate a very authentic art styled manhwa page",
+      "category": "characters-consistency",
+      "tags": [
+        "nano-banana-3",
+        "comics",
+        "illustration"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg",
+      "r2_object_key": "materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg",
+      "author": "@viyaan_mishra",
+      "author_url": "https://x.com/viyaan_mishra",
+      "source_url": "https://x.com/viyaan_mishra/status/2130378417615077425",
+      "source_published_at": "2026-12-08",
+      "added_at": "2026-12-09",
+      "date_created": "2026-12-09T07:47:39.628Z",
+      "status": "ready",
+      "notes": "Nano Banana 3 为作者自述，未经独立核实。作者注明左侧（原帖第 1 张）为 Nano Banana 3。"
+    },
+    {
+      "id": "cms-89943a27",
+      "cms_id": "89943a27-f7e7-49ef-a9f7-9b7a87267768",
+      "model_variant": "nano-banana-3",
+      "title": "甩发人像背景移除",
+      "prompt": "Remove the background and make it transparent",
+      "category": "layers-transparent-png",
+      "tags": [
+        "nano-banana-3",
+        "image-editing",
+        "background-removal"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg",
+      "r2_object_key": "materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg",
+      "author": "@patrickassale",
+      "author_url": "https://x.com/patrickassale",
+      "source_url": "https://x.com/patrickassale/status/2130371677091750151",
+      "source_published_at": "2026-12-08",
+      "added_at": "2026-12-09",
+      "date_created": "2026-12-09T07:47:13.940Z",
+      "status": "ready",
+      "notes": "Nano Banana 3 为作者自述，未经独立核实。原帖第 2 张图标注 Nano Banana 3。X 原图是 JPEG。"
+    }
+  ]
 }

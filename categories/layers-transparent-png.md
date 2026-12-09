@@ -18,6 +18,8 @@ Create a crisp die-cut vinyl sticker of a retro orange tabby cat riding a scuffe
 
 > Text-only starter template (no bundled generated image yet). Replace bracketed ideas and adjust layer wording to match your Gemini/API surface.
 
-## Synced Visual Cases (0 total)
+## Synced Visual Cases (1 total)
 
-No synced visual cases in this category yet. Entries appear here automatically once Directus CMS sync is enabled.
+| # | Date | Example | Variant | Author | Source |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [甩发人像背景移除](../cases/cms-89943a27/README.md) | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [Post](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |

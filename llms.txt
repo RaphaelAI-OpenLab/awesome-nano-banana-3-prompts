@@ -8,8 +8,8 @@
 - Release Date: 2026-12-08
 - Repository: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts
 - Starter text templates: 8
-- Synced visual CMS cases: 0
-- Last CMS sync (UTC): pending
+- Synced visual CMS cases: 10
+- Last CMS sync (UTC): 2026-12-09T08:21:18Z
 - Media policy: External Cloudflare R2 HTTPS links only (zero binary CMS images in Git).
 - SSR policy: Root READMEs and paginated catalogs strictly capped at 96000 UTF-8 bytes.
 
