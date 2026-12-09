@@ -18,8 +18,10 @@ Create a crisp die-cut vinyl sticker of a retro orange tabby cat riding a scuffe
 
 > Text-only starter template (no bundled generated image yet). Replace bracketed ideas and adjust layer wording to match your Gemini/API surface.
 
-## Synced Visual Cases (1 total)
+## Synced Visual Cases (3 total)
 
 | # | Date | Example | Variant | Author | Source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-09 | [甩发人像背景移除](../cases/cms-89943a27/README.md) | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [Post](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |
+| 1 | 2026-12-09 | [雨后便利店的少女与橘猫](../cases/cms-1f4bcfb0/README.md) | `nano-banana-3` | [@cwww2332](https://x.com/cwww2332) | [Post](https://x.com/cwww2332/status/2130448002989064531) · [R2](https://awesome.raphael.app/materials/542b0bd0-bc97-4267-b4c6-322afff3b193.jpg) |
+| 2 | 2026-12-09 | [白色旗袍回眸自拍](../cases/cms-f5172a23/README.md) | `nano-banana-3` | [@dannywayli](https://x.com/dannywayli) | [Post](https://x.com/dannywayli/status/2130569483689603574) · [R2](https://awesome.raphael.app/materials/9b0f38ef-9cf5-4419-a143-1555f326137e.jpg) |
+| 3 | 2026-12-09 | [甩发人像背景移除](../cases/cms-89943a27/README.md) | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [Post](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |

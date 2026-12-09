@@ -18,6 +18,9 @@ Commercial studio product photograph of an upright minimalist paperboard caniste
 
 > 纯文本起步模板。所有必须准确渲染的品牌文案建议用双引号包裹并指定层级位置。
 
-## CMS 实测视觉案例（共 0 条）
+## CMS 实测视觉案例（共 2 条）
 
-暂无已同步的实测案例；接入 Directus CMS 后将自动按分类归档到此页。
+| # | 日期 | 案例 | 版本 | 作者 | 来源 |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [午夜厨房钨丝灯特写人像](../cases/cms-78cb79d2/README.zh-CN.md) | `nano-banana-3` | [@ozansihay](https://x.com/ozansihay) | [原帖](https://x.com/ozansihay/status/2130337478460469424) · [R2](https://awesome.raphael.app/materials/19ca9d2f-2a0a-4764-a35b-8cbf4f837a0f.jpg) |
+| 2 | 2026-12-09 | [伦敦地铁二维码广告](../cases/cms-341dc2b6/README.zh-CN.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130366047903740068) · [R2](https://awesome.raphael.app/materials/1c897629-d5db-4983-846c-1d5aa9f7732b.jpg) |

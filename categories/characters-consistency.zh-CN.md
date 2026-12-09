@@ -18,8 +18,19 @@ Using [Reference Image 1: person's face and hairstyle], [Reference Image 2: cera
 
 > 纯文本起步模板。输入多张参考图时，先用方括号明确声明每张图的角色（人物/商品/场景）再写动作。
 
-## CMS 实测视觉案例（共 1 条）
+## CMS 实测视觉案例（共 12 条）
 
 | # | 日期 | 案例 | 版本 | 作者 | 来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-09 | [暗紫色奇幻韩漫分镜](../cases/cms-4ddc9246/README.zh-CN.md) | `nano-banana-3` | [@viyaan_mishra](https://x.com/viyaan_mishra) | [原帖](https://x.com/viyaan_mishra/status/2130378417615077425) · [R2](https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg) |
+| 1 | 2026-12-09 | [土耳其茶馆倒茶手部特写](../cases/cms-eb790107/README.zh-CN.md) | `nano-banana-3` | [@ozansihay](https://x.com/ozansihay) | [原帖](https://x.com/ozansihay/status/2130335900798222386) · [R2](https://awesome.raphael.app/materials/796db3d2-bffc-46b7-9fc9-a5f888f1bf98.jpg) |
+| 2 | 2026-12-09 | [夜色下的城市商场插画](../cases/cms-be6edcfe/README.zh-CN.md) | `nano-banana-3` | [@offxaii](https://x.com/offxaii) | [原帖](https://x.com/offxaii/status/2130545211311030473) · [R2](https://awesome.raphael.app/materials/240bf5d5-70d2-4e9d-9e13-f0d51d03a81c.jpg) |
+| 3 | 2026-12-09 | [玻璃穹顶下的车站插画](../cases/cms-f9d72686/README.zh-CN.md) | `nano-banana-3` | [@offxaii](https://x.com/offxaii) | [原帖](https://x.com/offxaii/status/2130545211311030473) · [R2](https://awesome.raphael.app/materials/ecd3f2a3-90da-4e2a-a89f-66eb530f269c.jpg) |
+| 4 | 2026-12-09 | [街角大楼的孔版印刷插画](../cases/cms-45c34fe4/README.zh-CN.md) | `nano-banana-3` | [@offxaii](https://x.com/offxaii) | [原帖](https://x.com/offxaii/status/2130545211311030473) · [R2](https://awesome.raphael.app/materials/1b41f1ce-92a2-4990-9703-c1c1b0a8be09.jpg) |
+| 5 | 2026-12-09 | [沙发上的抱狗人像俯拍](../cases/cms-f2c3331d/README.zh-CN.md) | `nano-banana-3` | [@hchunchun4](https://x.com/hchunchun4) | [原帖](https://x.com/hchunchun4/status/2130540862476288484) · [R2](https://awesome.raphael.app/materials/d174a170-3403-41ee-8fc7-cd9f19ccaf1c.jpg) |
+| 6 | 2026-12-09 | [砂锅粥圆桌改为垂直俯拍](../cases/cms-efcf1071/README.zh-CN.md) | `nano-banana-3` | [@maobao_ai](https://x.com/maobao_ai) | [原帖](https://x.com/maobao_ai/status/2130512358292509051) · [R2](https://awesome.raphael.app/materials/01c58e7e-4448-4b78-89ae-d9e62f145c13.jpg) |
+| 7 | 2026-12-09 | [高架轨道下的街道插画](../cases/cms-5edcd479/README.zh-CN.md) | `nano-banana-3` | [@offxaii](https://x.com/offxaii) | [原帖](https://x.com/offxaii/status/2130545211311030473) · [R2](https://awesome.raphael.app/materials/0c0d5340-f86d-4821-81f9-25dfaaed3b94.jpg) |
+| 8 | 2026-12-09 | [金黄刺绣服饰咖啡馆人像](../cases/cms-ff680a3a/README.zh-CN.md) | `nano-banana-3` | [@KhanWasdn](https://x.com/KhanWasdn) | [原帖](https://x.com/KhanWasdn/status/2130537541254390147) · [R2](https://awesome.raphael.app/materials/72cb0c69-40f7-4f69-b7d9-a60575aa1135.jpg) |
+| 9 | 2026-12-09 | [故宫雪中的织金马面裙](../cases/cms-2a079389/README.zh-CN.md) | `nano-banana-3` | [@0xbawan](https://x.com/0xbawan) | [原帖](https://x.com/0xbawan/status/2130481639793033574) · [R2](https://awesome.raphael.app/materials/52936e23-ede5-440a-ae45-16129534a8ca.jpg) |
+| 10 | 2026-12-09 | [灰粉色街区鸟瞰插画](../cases/cms-c7fb5291/README.zh-CN.md) | `nano-banana-3` | [@offxaii](https://x.com/offxaii) | [原帖](https://x.com/offxaii/status/2130545211311030473) · [R2](https://awesome.raphael.app/materials/f15ab85c-d03f-427d-a60f-b8154e3ab0e4.jpg) |
+| 11 | 2026-12-09 | [混凝土建筑中的米色西装](../cases/cms-18d2d780/README.zh-CN.md) | `nano-banana-3` | [@Dav338876](https://x.com/Dav338876) | [原帖](https://x.com/Dav338876/status/2130535701351686175) · [R2](https://awesome.raphael.app/materials/89902d20-a2b4-41f4-9af1-74d6544b7300.jpg) |
+| 12 | 2026-12-09 | [暗紫色奇幻韩漫分镜](../cases/cms-4ddc9246/README.zh-CN.md) | `nano-banana-3` | [@viyaan_mishra](https://x.com/viyaan_mishra) | [原帖](https://x.com/viyaan_mishra/status/2130378417615077425) · [R2](https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg) |

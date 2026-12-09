@@ -18,6 +18,11 @@ Generate a clean 16:9 editorial Bento-grid infographic on a pale slate backgroun
 
 > Text-only starter template. Supply exact figures explicitly inside quotes for factual infographics.
 
-## Synced Visual Cases (0 total)
+## Synced Visual Cases (4 total)
 
-No synced visual cases in this category yet. Entries appear here automatically once Directus CMS sync is enabled.
+| # | Date | Example | Variant | Author | Source |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [晶洞天文台剖面图](../cases/cms-c98f7b10/README.md) | `nano-banana-3` | [@Pipflare](https://x.com/Pipflare) | [Post](https://x.com/Pipflare/status/2130362432241766447) · [R2](https://awesome.raphael.app/materials/a2aa2709-bccf-4186-bd7c-31b69592a1e4.jpg) |
+| 2 | 2026-12-09 | [森林大象黑白涂色页](../cases/cms-38b759c4/README.md) | `nano-banana-3` | [@woleswoosh](https://x.com/woleswoosh) | [Post](https://x.com/woleswoosh/status/2130367403951546706) · [R2](https://awesome.raphael.app/materials/231b41c0-7f9e-4f57-8e96-359d7d93bb92.jpg) |
+| 3 | 2026-12-09 | [液态铬与玻璃花瓣高定人像](../cases/cms-02c17023/README.md) | `nano-banana-3` | [@ximanuki](https://x.com/ximanuki) | [Post](https://x.com/ximanuki/status/2130356721843573015) · [R2](https://awesome.raphael.app/materials/06792495-c0bb-4631-aa6f-f34201b9d0b0.jpg) |
+| 4 | 2026-12-09 | [谷歌估值分析师屏幕](../cases/cms-1de37f96/README.md) | `nano-banana-3` | [@venturetwins](https://x.com/venturetwins) | [Post](https://x.com/venturetwins/status/2130351340652273667) · [R2](https://awesome.raphael.app/materials/9490e4c5-ec40-47ee-bc0c-531dbc04426f.jpg) |

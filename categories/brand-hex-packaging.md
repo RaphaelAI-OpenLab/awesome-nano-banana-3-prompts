@@ -18,6 +18,9 @@ Commercial studio product photograph of an upright minimalist paperboard caniste
 
 > Text-only starter template. Always wrap rendered brand copy inside quotation marks.
 
-## Synced Visual Cases (0 total)
+## Synced Visual Cases (2 total)
 
-No synced visual cases in this category yet. Entries appear here automatically once Directus CMS sync is enabled.
+| # | Date | Example | Variant | Author | Source |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [午夜厨房钨丝灯特写人像](../cases/cms-78cb79d2/README.md) | `nano-banana-3` | [@ozansihay](https://x.com/ozansihay) | [Post](https://x.com/ozansihay/status/2130337478460469424) · [R2](https://awesome.raphael.app/materials/19ca9d2f-2a0a-4764-a35b-8cbf4f837a0f.jpg) |
+| 2 | 2026-12-09 | [伦敦地铁二维码广告](../cases/cms-341dc2b6/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130366047903740068) · [R2](https://awesome.raphael.app/materials/1c897629-d5db-4983-846c-1d5aa9f7732b.jpg) |

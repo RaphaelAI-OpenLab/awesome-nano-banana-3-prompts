@@ -18,6 +18,11 @@ Generate a clean 16:9 editorial Bento-grid infographic on a pale slate backgroun
 
 > 纯文本起步模板。科普/业务信息图请把所有关键数字明确写进双引号，减少自由发挥出错。
 
-## CMS 实测视觉案例（共 0 条）
+## CMS 实测视觉案例（共 4 条）
 
-暂无已同步的实测案例；接入 Directus CMS 后将自动按分类归档到此页。
+| # | 日期 | 案例 | 版本 | 作者 | 来源 |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [晶洞天文台剖面图](../cases/cms-c98f7b10/README.zh-CN.md) | `nano-banana-3` | [@Pipflare](https://x.com/Pipflare) | [原帖](https://x.com/Pipflare/status/2130362432241766447) · [R2](https://awesome.raphael.app/materials/a2aa2709-bccf-4186-bd7c-31b69592a1e4.jpg) |
+| 2 | 2026-12-09 | [森林大象黑白涂色页](../cases/cms-38b759c4/README.zh-CN.md) | `nano-banana-3` | [@woleswoosh](https://x.com/woleswoosh) | [原帖](https://x.com/woleswoosh/status/2130367403951546706) · [R2](https://awesome.raphael.app/materials/231b41c0-7f9e-4f57-8e96-359d7d93bb92.jpg) |
+| 3 | 2026-12-09 | [液态铬与玻璃花瓣高定人像](../cases/cms-02c17023/README.zh-CN.md) | `nano-banana-3` | [@ximanuki](https://x.com/ximanuki) | [原帖](https://x.com/ximanuki/status/2130356721843573015) · [R2](https://awesome.raphael.app/materials/06792495-c0bb-4631-aa6f-f34201b9d0b0.jpg) |
+| 4 | 2026-12-09 | [谷歌估值分析师屏幕](../cases/cms-1de37f96/README.zh-CN.md) | `nano-banana-3` | [@venturetwins](https://x.com/venturetwins) | [原帖](https://x.com/venturetwins/status/2130351340652273667) · [R2](https://awesome.raphael.app/materials/9490e4c5-ec40-47ee-bc0c-531dbc04426f.jpg) |

@@ -18,6 +18,8 @@ In [Reference Image 1: living room photo], replace only the blue velvet armchair
 
 > Text-only starter template. For multi-turn workflows, change one element per turn and end with a strict keep clause.
 
-## Synced Visual Cases (0 total)
+## Synced Visual Cases (1 total)
 
-No synced visual cases in this category yet. Entries appear here automatically once Directus CMS sync is enabled.
+| # | Date | Example | Variant | Author | Source |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 2026-12-09 | [耳机皮革精准换橙色](../cases/cms-7d5f4adc/README.md) | `nano-banana-3` | [@maobao_ai](https://x.com/maobao_ai) | [Post](https://x.com/maobao_ai/status/2130511732489797776) · [R2](https://awesome.raphael.app/materials/e303a880-e1c1-4a05-b211-d32696b7d783.jpg) |

@@ -18,15 +18,17 @@ Create a vertical 2:3 contemporary architectural exhibition poster built on a di
 
 > Text-only starter template. Great for testing headline + small metadata legibility.
 
-## Synced Visual Cases (8 total)
+## Synced Visual Cases (10 total)
 
 | # | Date | Example | Variant | Author | Source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-09 | [公寓里的街角布景](../cases/cms-74218da0/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/86358ca7-0349-4ba8-a327-8abae54b72de.jpg) |
-| 2 | 2026-12-09 | [砖柱托起的复古客厅](../cases/cms-2f55b7cb/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/7beaaf87-5f88-4ac8-897a-f4532b233088.jpg) |
-| 3 | 2026-12-09 | [塑料薄膜裹住的庭院](../cases/cms-ed5c5078/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/239de924-8d41-4afb-9cfa-cd503157dbb7.jpg) |
-| 4 | 2026-12-09 | [金色反射球铺满的展厅](../cases/cms-a60002a8/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/8463ffda-9ba8-42ca-9492-df7aac8dfee6.jpg) |
-| 5 | 2026-12-09 | [脚手架上的森林幕布](../cases/cms-da74acbf/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/07cbe93e-c7dc-406f-8bc7-c32ef5edfb75.jpg) |
-| 6 | 2026-12-09 | [机场跑道上的客厅布景](../cases/cms-bbc3d1ee/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/ef330904-fcaa-4c31-b069-c3c912bed073.jpg) |
-| 7 | 2026-12-09 | [荒漠停车场里的成排汽车](../cases/cms-ade3871a/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/cb0397de-ad0f-49d5-b4c6-4c7d527b8a74.jpg) |
-| 8 | 2026-12-09 | [广场上的共享滑板车塔](../cases/cms-0e930c7a/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/6dd02972-4969-4fa9-baf7-fad75c290aae.jpg) |
+| 1 | 2026-12-09 | [角色终极形态对照海报](../cases/cms-74bf3084/README.md) | `nano-banana-3` | [@edizkan_](https://x.com/edizkan_) | [Post](https://x.com/edizkan_/status/2130387154526445984) · [R2](https://awesome.raphael.app/materials/2b2f7313-c16a-48e4-94ee-d01a97662838.jpg) |
+| 2 | 2026-12-09 | [浅蓝刺绣服饰人像](../cases/cms-f04300cb/README.md) | `nano-banana-3` | [@KhanWasdn](https://x.com/KhanWasdn) | [Post](https://x.com/KhanWasdn/status/2130537541254390147) · [R2](https://awesome.raphael.app/materials/6fbca3bf-b55b-45aa-9199-d00c62990403.jpg) |
+| 3 | 2026-12-09 | [公寓里的街角布景](../cases/cms-74218da0/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/86358ca7-0349-4ba8-a327-8abae54b72de.jpg) |
+| 4 | 2026-12-09 | [砖柱托起的复古客厅](../cases/cms-2f55b7cb/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/7beaaf87-5f88-4ac8-897a-f4532b233088.jpg) |
+| 5 | 2026-12-09 | [塑料薄膜裹住的庭院](../cases/cms-ed5c5078/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/239de924-8d41-4afb-9cfa-cd503157dbb7.jpg) |
+| 6 | 2026-12-09 | [金色反射球铺满的展厅](../cases/cms-a60002a8/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/8463ffda-9ba8-42ca-9492-df7aac8dfee6.jpg) |
+| 7 | 2026-12-09 | [脚手架上的森林幕布](../cases/cms-da74acbf/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/07cbe93e-c7dc-406f-8bc7-c32ef5edfb75.jpg) |
+| 8 | 2026-12-09 | [机场跑道上的客厅布景](../cases/cms-bbc3d1ee/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/ef330904-fcaa-4c31-b069-c3c912bed073.jpg) |
+| 9 | 2026-12-09 | [荒漠停车场里的成排汽车](../cases/cms-ade3871a/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/cb0397de-ad0f-49d5-b4c6-4c7d527b8a74.jpg) |
+| 10 | 2026-12-09 | [广场上的共享滑板车塔](../cases/cms-0e930c7a/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/6dd02972-4969-4fa9-baf7-fad75c290aae.jpg) |
