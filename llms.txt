@@ -1,0 +1,40 @@
+# Nano Banana 3 Prompts & Prompting Guide (RaphaelAI-OpenLab)
+
+> Curated prompts, copy-paste starter templates, and prompting guide for Nano Banana 3 (gemini-nano-banana-3, released 2026-12-08 by Google DeepMind).
+
+## Key Facts
+- Model ID: gemini-nano-banana-3
+- Architecture / Lineage: Gemini 3 (adapted from Gemini 3.6 Flash)
+- Release Date: 2026-12-08
+- Repository: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts
+- Starter text templates: 8
+- Synced visual CMS cases: 0
+- Last CMS sync (UTC): pending
+- Media policy: External Cloudflare R2 HTTPS links only (zero binary CMS images in Git).
+- SSR policy: Root READMEs and paginated catalogs strictly capped at 96000 UTF-8 bytes.
+
+## Primary Documents
+- English README & Prompting Guide: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/README.md
+- Simplified Chinese README: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/README.zh-CN.md
+- Japanese README: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/README.ja-JP.md
+- All synced cases index: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/docs/ALL_CASES.md
+- Structured templates JSON: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/content/templates.json
+- Structured CMS cases JSON: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/content/cms-materials.json
+- Try AI image workflows: https://raphael.app
+
+## Categories
+- Layers & Transparent PNG: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/categories/layers-transparent-png.md — Native layer splitting, RGBA transparent cutouts, stickers, badges, and 2D game sprites.
+- Editable SVG & Design Assets: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/categories/svg-design-assets.md — API layered SVG layouts with live editable text, vector icons, logos, and brand graphics.
+- Precision Multi-Turn Editing: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/categories/precision-editing.md — Object/region replacement, relighting, surface edits, and strict keep-clause iteration.
+- Brand, HEX & Packaging: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/categories/brand-hex-packaging.md — HEX-locked color palettes, font-styled labels, commercial product photography, and ads.
+- Posters & Typography: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/categories/posters-typography.md — Editorial covers, event posters, localized marketing banners, and crisp quoted copy.
+- Infographics, UI & Diagrams: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/categories/infographics-diagrams.md — Knowledge-grounded explainers, Bento grids, cutaway diagrams, slides, and UI mockups.
+- Characters & Multi-Ref Consistency: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/categories/characters-consistency.md — Photorealistic portraits, multi-reference identity locking, storyboards, and lookbooks.
+- 3D, Isometric & Visual Maps: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/categories/3d-isometric-perception.md — Isometric dioramas, orthographic 3D views, segmentation masks, depth, and surface normals.
+
+## Starter Prompt Rules
+- Write full descriptive sentences covering subject, setting, lighting, camera/medium, and intent.
+- End iterative edits with an explicit keep clause stating what must stay unchanged.
+- Make one focused edit per turn to avoid layout drift.
+- Wrap exact rendered text inside double quotes and lock brand colors with #RRGGBB HEX codes.
+- Label each reference image explicitly before describing actions.

@@ -1,0 +1,23 @@
+name: Report a problem / takedown
+description: Report a broken link, attribution fix, model correction, or content removal request
+title: "[Report]: "
+labels: ["report"]
+body:
+  - type: input
+    id: entry_id
+    attributes:
+      label: Entry ID or file path
+      placeholder: cms-1234abcd or tpl-...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be fixed or removed?
+    validations:
+      required: true
+  - type: input
+    id: reference_url
+    attributes:
+      label: Reference URL (if applicable)
+      placeholder: https://...

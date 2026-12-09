@@ -1,0 +1,193 @@
+[
+  {
+    "id": "tpl-transparent-sticker-layers",
+    "model_variant": "nano-banana-3",
+    "category": "layers-transparent-png",
+    "kind": "template",
+    "status": "published",
+    "title": {
+      "en": "Die-cut sticker on transparent RGBA background with split layers",
+      "zh-CN": "真透明 RGBA 贴纸与分层拆解模板",
+      "ja-JP": "透過 RGBA ステッカー＋レイヤー分離テンプレート"
+    },
+    "prompt": "Create a crisp die-cut vinyl sticker of a retro orange tabby cat riding a scuffed wooden skateboard on a true transparent background. Use bold clean ink outlines, warm halftone shading, and a subtle white sticker border. Separate the foreground cat, the skateboard, the graphic accent stars, and the soft drop shadow into clean reusable layers with no checkerboard pattern baked in.",
+    "variables": [
+      "subject",
+      "illustration style",
+      "border thickness",
+      "requested layer breakdown"
+    ],
+    "notes": {
+      "en": "Text-only starter template (no bundled generated image yet). Replace bracketed ideas and adjust layer wording to match your Gemini/API surface.",
+      "zh-CN": "纯文本起步模板（暂未附生成效果图）。可直接替换主体、风格和需要拆分的图层。"
+    },
+    "added_at": "2026-12-09"
+  },
+  {
+    "id": "tpl-editable-layered-svg-banner",
+    "model_variant": "nano-banana-3",
+    "category": "svg-design-assets",
+    "kind": "template",
+    "status": "published",
+    "title": {
+      "en": "Layered hero banner for API editable SVG output",
+      "zh-CN": "支持实时改字的分层 SVG Banner 模板",
+      "ja-JP": "テキスト編集可能なレイヤー SVG バナー（API 向け）"
+    },
+    "prompt": "Design a clean 16:9 launch hero card structured for layered SVG export with live editable text nodes. Use a flat warm cream canvas (#F6F3EC), an asymmetric sage geometric shape (#2F5D50) on the right behind a minimalist matte coffee grinder illustration, and keep all copy on a dedicated top text layer. Headline: \"GRIND WITH PRECISION\" in bold geometric sans-serif (#18181B). Subheadline: \"Single-dose clarity for daily pour-over.\" Button pill (#2F5D50) labeled \"Explore Specs\" in white (#FFFFFF). Keep generous margins so text can be localized into longer languages without overlapping the artwork.",
+    "variables": [
+      "aspect ratio",
+      "HEX palette",
+      "headline/subheadline/CTA copy",
+      "illustration object"
+    ],
+    "notes": {
+      "en": "Text-only starter template. Layered SVG with live editable text is targeted at API workflows.",
+      "zh-CN": "纯文本起步模板。带实时可编辑文字的分层 SVG 面向 API 工作流，已预留多语言本地化留白。"
+    },
+    "added_at": "2026-12-09"
+  },
+  {
+    "id": "tpl-single-object-keep-clause",
+    "model_variant": "nano-banana-3",
+    "category": "precision-editing",
+    "kind": "template",
+    "status": "published",
+    "title": {
+      "en": "Single-object interior replacement with strict keep clause",
+      "zh-CN": "带 Keep Clause 的单物体精准替换模板",
+      "ja-JP": "Keep Clause による室内オブジェクト単体置換"
+    },
+    "prompt": "In [Reference Image 1: living room photo], replace only the blue velvet armchair near the window with a low-profile walnut and cognac leather lounge chair scaled realistically to the rug. Match the soft diffused afternoon daylight from the left window and cast an accurate floor shadow underneath the walnut legs. Keep the walls, herringbone wood floor, potted ficus, curtains, coffee table, framing, and film grain completely identical. Change nothing else.",
+    "variables": [
+      "Reference Image 1",
+      "object to replace",
+      "replacement material & style",
+      "explicit unchanged elements"
+    ],
+    "notes": {
+      "en": "Text-only starter template. For multi-turn workflows, change one element per turn and end with a strict keep clause.",
+      "zh-CN": "纯文本起步模板。多轮编辑时建议每轮只改一个元素，并用明确的非改动清单收尾。"
+    },
+    "added_at": "2026-12-09"
+  },
+  {
+    "id": "tpl-brand-hex-tea-packaging",
+    "model_variant": "nano-banana-3",
+    "category": "brand-hex-packaging",
+    "kind": "template",
+    "status": "published",
+    "title": {
+      "en": "Brand-locked product packaging using exact HEX & font cues",
+      "zh-CN": "锁定 HEX 色号与字体风格的产品包装模板",
+      "ja-JP": "HEX カラー＆フォント指定のプロダクトパッケージ撮影"
+    },
+    "prompt": "Commercial studio product photograph of an upright minimalist paperboard canister for organic ceremonial matcha resting on a honed travertine plinth. Lock the primary box color to #F4F1EA and accent typography and thin border rules to #1E4631. Print the exact brand wordmark \"KONA LEAF\" centered near the upper third in a crisp bold grotesk sans-serif, with smaller tracked uppercase copy below reading \"FIRST HARVEST · UJI · 30G\". Soft directional side light from the left, gentle contact shadow, 85mm commercial lens look, natural uncoated paper fiber texture, sharp label edges with zero spelling artifacts.",
+    "variables": [
+      "product container",
+      "primary/accent HEX codes",
+      "quoted label text",
+      "font style & surface material"
+    ],
+    "notes": {
+      "en": "Text-only starter template. Always wrap rendered brand copy inside quotation marks.",
+      "zh-CN": "纯文本起步模板。所有必须准确渲染的品牌文案建议用双引号包裹并指定层级位置。"
+    },
+    "added_at": "2026-12-09"
+  },
+  {
+    "id": "tpl-editorial-poster-typography",
+    "model_variant": "nano-banana-3",
+    "category": "posters-typography",
+    "kind": "template",
+    "status": "published",
+    "title": {
+      "en": "Swiss-grid exhibition poster with multi-level typography",
+      "zh-CN": "瑞士网格展览海报与多层级排版模板",
+      "ja-JP": "スイスグリッド展示会ポスター（多階層タイポグラフィ）"
+    },
+    "prompt": "Create a vertical 2:3 contemporary architectural exhibition poster built on a disciplined Swiss typographic grid. Upper half features dramatic high-contrast monochrome photography of curved concrete skylight ribs bathed in sunlight. Lower half is solid vermilion (#D9381E) carrying razor-sharp white (#FAFAFA) sans-serif typography aligned to a three-column grid. Large headline: \"FORMS OF LIGHT\". Left column metadata: \"OCT 14 – DEC 20\" / \"GALLERY FOUR\". Right column metadata: \"KYOTO MODERN ARCHIVE\" / \"FREE ADMISSION\". Subtle matte offset print grain, spotless alignment, no extra filler text.",
+    "variables": [
+      "poster theme",
+      "focal visual",
+      "accent HEX color",
+      "headline & column metadata"
+    ],
+    "notes": {
+      "en": "Text-only starter template. Great for testing headline + small metadata legibility.",
+      "zh-CN": "纯文本起步模板，适合检验大标题与小号排期信息同时渲染时的清晰度与对齐。"
+    },
+    "added_at": "2026-12-09"
+  },
+  {
+    "id": "tpl-bento-explainer-infographic",
+    "model_variant": "nano-banana-3",
+    "category": "infographics-diagrams",
+    "kind": "template",
+    "status": "published",
+    "title": {
+      "en": "Structured Bento-grid technical explainer infographic",
+      "zh-CN": "Bento 网格知识图解信息图模板",
+      "ja-JP": "Bento グリッド形式の解説インフォグラフィック"
+    },
+    "prompt": "Generate a clean 16:9 editorial Bento-grid infographic on a pale slate background (#F1F5F9) with crisp white rounded cards (#FFFFFF) and hairline borders (#CBD5E1). Title at top left: \"How Pour-Over Extraction Works\" with subtitle \"Four variables that balance sweetness and clarity\". Include four numbered minimalist diagram cards using charcoal ink (#0F172A) and amber highlights (#D97706): (1) \"01 · Grind Size\" showing fine vs medium-coarse particles, (2) \"02 · Water Temp\" showing \"92–96°C\" thermometer icon, (3) \"03 · Bloom\" showing \"0:00–0:45\" CO2 release arrows, and (4) \"04 · Drawdown\" showing \"2:45–3:15\" target finish. Flat vector editorial clarity, accurate spelling, ample whitespace.",
+    "variables": [
+      "topic title",
+      "card count & labels",
+      "numeric facts",
+      "color tokens"
+    ],
+    "notes": {
+      "en": "Text-only starter template. Supply exact figures explicitly inside quotes for factual infographics.",
+      "zh-CN": "纯文本起步模板。科普/业务信息图请把所有关键数字明确写进双引号，减少自由发挥出错。"
+    },
+    "added_at": "2026-12-09"
+  },
+  {
+    "id": "tpl-multi-ref-character-product",
+    "model_variant": "nano-banana-3",
+    "category": "characters-consistency",
+    "kind": "template",
+    "status": "published",
+    "title": {
+      "en": "Labeled multi-reference creator & product lifestyle shot",
+      "zh-CN": "多参考图显式标注的人物 + 商品实拍模板",
+      "ja-JP": "複数参照ラベル指定の人物＋商品ライフスタイル撮影"
+    },
+    "prompt": "Using [Reference Image 1: person's face and hairstyle], [Reference Image 2: ceramic travel tumbler], and [Reference Image 3: sunlit Nordic bakery counter], generate a candid waist-up lifestyle photograph of the exact person from Image 1 smiling naturally while holding the tumbler from Image 2 near chest height with the printed logo facing the camera. Dress them in a relaxed charcoal knit sweater. Shoot on a 35mm documentary lens with warm morning light streaming across the counter from Image 3, natural skin texture without plastic smoothing, and slight background bokeh. Preserve the person's facial structure, glasses, and the tumbler's exact proportions and label.",
+    "variables": [
+      "Reference Image 1 (subject)",
+      "Reference Image 2 (product)",
+      "Reference Image 3 (scene)",
+      "wardrobe & lens look"
+    ],
+    "notes": {
+      "en": "Text-only starter template. Label each input image's role explicitly before describing the action.",
+      "zh-CN": "纯文本起步模板。输入多张参考图时，先用方括号明确声明每张图的角色（人物/商品/场景）再写动作。"
+    },
+    "added_at": "2026-12-09"
+  },
+  {
+    "id": "tpl-perception-depth-normal-maps",
+    "model_variant": "nano-banana-3",
+    "category": "3d-isometric-perception",
+    "kind": "template",
+    "status": "published",
+    "title": {
+      "en": "Zero-shot depth map / surface normal / mask extraction",
+      "zh-CN": "零样本深度图 / 法线贴图 / 分割掩码提取模板",
+      "ja-JP": "ゼロショット深度・法線・セグメンテーションマップ出力"
+    },
+    "prompt": "From [Reference Image 1: street-level architectural photo], output a strictly pixel-aligned tangent-space 3D surface normal map covering the entire frame with exact same dimensions and camera perspective. Encode surface orientations cleanly using standard RGB normal visualization with sharp geometric edges along building facades, window recesses, curbs, and foreground objects. Do not reframe, hallucinate extra structures, add labels, borders, or drop shadows.",
+    "variables": [
+      "Reference Image 1",
+      "map type (depth map / tangent-space normal map / 2D semantic segmentation mask)",
+      "target classes (if segmenting)"
+    ],
+    "notes": {
+      "en": "Text-only starter template for Nano Banana 3's promptable visual perception capability. Swap the target map phrase for grayscale depth estimation or flat-color 2D object segmentation.",
+      "zh-CN": "纯文本起步模板，用于 Nano Banana 3 的提示词驱动视觉感知能力；可将法线贴图替换为灰度深度图或 2D 实例分割掩码。"
+    },
+    "added_at": "2026-12-09"
+  }
+]

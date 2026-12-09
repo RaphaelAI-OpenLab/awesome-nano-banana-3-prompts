@@ -1,0 +1,49 @@
+name: Submit a Nano Banana 3 prompt
+description: Suggest a verified Nano Banana 3 (or 3.x / Pro / 2.1) prompt template or visual case
+title: "[Prompt]: "
+labels: ["prompt-submission"]
+body:
+  - type: dropdown
+    id: model_variant
+    attributes:
+      label: Model variant
+      options:
+        - nano-banana-3
+        - nano-banana-3-pro
+        - nano-banana-3.1
+        - nano-banana-pro
+        - nano-banana-2.1
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - layers-transparent-png
+        - svg-design-assets
+        - precision-editing
+        - brand-hex-packaging
+        - posters-typography
+        - infographics-diagrams
+        - characters-consistency
+        - 3d-isometric-perception
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Exact prompt
+      placeholder: Paste the exact copy-paste prompt here...
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Original source URL (HTTPS)
+      placeholder: https://x.com/...
+  - type: input
+    id: author
+    attributes:
+      label: Creator credit / handle
+      placeholder: "@creator"

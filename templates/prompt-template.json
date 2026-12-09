@@ -1,0 +1,23 @@
+{
+  "id": "tpl-example-slug",
+  "model_variant": "nano-banana-3",
+  "category": "layers-transparent-png",
+  "kind": "template",
+  "status": "draft",
+  "title": {
+    "en": "Short descriptive English title",
+    "zh-CN": "简短清晰的中文标题",
+    "ja-JP": "簡潔な日本語タイトル"
+  },
+  "prompt": "Write a complete descriptive sentence covering subject, setting, lighting, camera/medium, quoted exact text, HEX colors, and an explicit keep clause when editing.",
+  "variables": [
+    "subject",
+    "color hex",
+    "quoted copy"
+  ],
+  "notes": {
+    "en": "Optional usage note or API hint.",
+    "zh-CN": "可选使用说明或 API 参数提示。"
+  },
+  "added_at": "2026-12-09"
+}

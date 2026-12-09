@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "repo": {
+    "owner": "RaphaelAI-OpenLab",
+    "name": "awesome-nano-banana-3-prompts",
+    "url": "https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts",
+    "default_branch": "main",
+    "cron_schedule": "29 */4 * * *"
+  },
+  "model": {
+    "name": "Nano Banana 3",
+    "model_id": "gemini-nano-banana-3",
+    "vendor": "Google DeepMind",
+    "family": "Gemini 3 (adapted from Gemini 3.6 Flash)",
+    "release_date": "2026-12-08",
+    "supported_variants": [
+      "nano-banana-3",
+      "nano-banana-3-pro",
+      "nano-banana-3.1",
+      "nano-banana-pro",
+      "nano-banana-2.1"
+    ]
+  },
+  "site": {
+    "brand": "Raphael AI",
+    "homepage_url": "https://raphael.app",
+    "try_urls": {
+      "en": "https://raphael.app/?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch",
+      "zh-CN": "https://raphael.app/zh?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch",
+      "ja-JP": "https://raphael.app/?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch&utm_content=ja"
+    },
+    "family_links": [
+      {
+        "label": "Nano Banana 2.1",
+        "url": "https://raphael.app/nano-banana-2-1"
+      },
+      {
+        "label": "Nano Banana Pro",
+        "url": "https://raphael.app/nano-banana-pro"
+      },
+      {
+        "label": "Nano Banana 2",
+        "url": "https://raphael.app/nano-banana-2"
+      }
+    ],
+    "planned_urls": {
+      "en": "https://raphael.app/nano-banana-3-prompts",
+      "zh-CN": "https://raphael.app/zh/nano-banana-3-prompts",
+      "note": "Returned HTTP 404 on 2026-12-09. Switch site.homepage_url and site.try_urls once these dedicated pages go live."
+    }
+  },
+  "seo": {
+    "root_languages": [
+      "en",
+      "zh-CN",
+      "ja-JP"
+    ],
+    "detail_languages": [
+      "en",
+      "zh-CN"
+    ],
+    "max_ssr_markdown_bytes": 96000,
+    "home_card_limit": 6,
+    "home_table_limit": 20,
+    "home_prompt_snippet_chars": 115,
+    "category_page_size": 80,
+    "gallery_page_size": 100
+  },
+  "cms": {
+    "enabled": false,
+    "provider": "directus",
+    "collection": "",
+    "default_model_variant": "nano-banana-3",
+    "media_base_url": "https://awesome.raphael.app/materials/",
+    "allowed_statuses": [
+      "ready",
+      "published"
+    ],
+    "fields": [
+      "id",
+      "title",
+      "prompt",
+      "status",
+      "author_x_url",
+      "source_post_url",
+      "source_published_at",
+      "tags",
+      "notes",
+      "date_created",
+      "date_updated",
+      "image_url",
+      "r2_object_key"
+    ]
+  },
+  "related_repos": [
+    {
+      "name": "awesome-gpt-image-2.6-prompts",
+      "label": "GPT Image 2.6 Prompts",
+      "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts",
+      "note": "Flare & Sunburst image, GIF & SVG prompts"
+    },
+    {
+      "name": "awesome-magi-2-prompts",
+      "label": "MAGI-2 Prompts",
+      "url": "https://github.com/RaphaelAI-OpenLab/awesome-magi-2-prompts",
+      "note": "Sand.ai 1080p audio-video prompts"
+    },
+    {
+      "name": "awesome-seedream-5-5",
+      "label": "Seedream 5.5 Prompts",
+      "url": "https://github.com/RaphaelAI-OpenLab/awesome-seedream-5-5",
+      "note": "Curated Seedream 5.5 prompts & cases"
+    },
+    {
+      "name": "awesome-ai-image-prompts",
+      "label": "Awesome AI Image Prompts",
+      "url": "https://github.com/RaphaelAI-OpenLab/awesome-ai-image-prompts",
+      "note": "Cross-model reusable image templates"
+    },
+    {
+      "name": "creative-workflows",
+      "label": "Creative Workflows",
+      "url": "https://github.com/RaphaelAI-OpenLab/creative-workflows",
+      "note": "Product visuals & consistency guides"
+    }
+  ],
+  "categories": [
+    {
+      "id": "layers-transparent-png",
+      "label": {
+        "en": "Layers & Transparent PNG",
+        "zh-CN": "图层拆解与透明 PNG",
+        "ja-JP": "レイヤー分解・透過 PNG"
+      },
+      "summary": {
+        "en": "Native layer splitting, RGBA transparent cutouts, stickers, badges, and 2D game sprites.",
+        "zh-CN": "原生图层分离、RGBA 真透明抠图、贴纸、徽标与 2D 游戏精灵。",
+        "ja-JP": "レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。"
+      }
+    },
+    {
+      "id": "svg-design-assets",
+      "label": {
+        "en": "Editable SVG & Design Assets",
+        "zh-CN": "可编辑 SVG 与设计素材",
+        "ja-JP": "編集可能 SVG・デザイン素材"
+      },
+      "summary": {
+        "en": "API layered SVG layouts with live editable text, vector icons, logos, and brand graphics.",
+        "zh-CN": "支持实时可编辑文字的分层 SVG、矢量图标、Logo 与品牌图形。",
+        "ja-JP": "API 経由の編集可能テキスト付き SVG、ベクターアイコン、ロゴ素材。"
+      }
+    },
+    {
+      "id": "precision-editing",
+      "label": {
+        "en": "Precision Multi-Turn Editing",
+        "zh-CN": "精准局部与多轮编辑",
+        "ja-JP": "高精度・マルチターン編集"
+      },
+      "summary": {
+        "en": "Object/region replacement, relighting, surface edits, and strict keep-clause iteration.",
+        "zh-CN": "单对象/局部替换、重打光、材质修改与严格 Keep Clause 稳定迭代。",
+        "ja-JP": "特定オブジェクト置換、リライティング、変更禁止句を使った反復編集。"
+      }
+    },
+    {
+      "id": "brand-hex-packaging",
+      "label": {
+        "en": "Brand, HEX & Packaging",
+        "zh-CN": "品牌、HEX 配色与商品包装",
+        "ja-JP": "ブランド・HEX 指定・商品撮影"
+      },
+      "summary": {
+        "en": "HEX-locked color palettes, font-styled labels, commercial product photography, and ads.",
+        "zh-CN": "锁定 HEX 色号与字体风格的商品包装、电商静物与商业广告。",
+        "ja-JP": "HEX カラー・フォント指定を活用したパッケージ、EC 商品写真、広告。"
+      }
+    },
+    {
+      "id": "posters-typography",
+      "label": {
+        "en": "Posters & Typography",
+        "zh-CN": "海报设计与精准文字排版",
+        "ja-JP": "ポスター・文字表現"
+      },
+      "summary": {
+        "en": "Editorial covers, event posters, localized marketing banners, and crisp quoted copy.",
+        "zh-CN": "杂志封面、活动海报、多语言营销 Banner 与高精度引号文案渲染。",
+        "ja-JP": "雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。"
+      }
+    },
+    {
+      "id": "infographics-diagrams",
+      "label": {
+        "en": "Infographics, UI & Diagrams",
+        "zh-CN": "信息图、UI 样机与图解",
+        "ja-JP": "インフォグラフィック・UI・図解"
+      },
+      "summary": {
+        "en": "Knowledge-grounded explainers, Bento grids, cutaway diagrams, slides, and UI mockups.",
+        "zh-CN": "结合真实世界知识的科普图解、Bento 信息图、剖面图与 UI 样机。",
+        "ja-JP": "図解・解説インフォグラフィック、Bento レイアウト、断面図、UI モック。"
+      }
+    },
+    {
+      "id": "characters-consistency",
+      "label": {
+        "en": "Characters & Multi-Ref Consistency",
+        "zh-CN": "角色与多图参考一致性",
+        "ja-JP": "キャラクター・複数参照一貫性"
+      },
+      "summary": {
+        "en": "Photorealistic portraits, multi-reference identity locking, storyboards, and lookbooks.",
+        "zh-CN": "写实人像、多参考图身份/商品一致、分镜连拍与穿搭图集。",
+        "ja-JP": "人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。"
+      }
+    },
+    {
+      "id": "3d-isometric-perception",
+      "label": {
+        "en": "3D, Isometric & Visual Maps",
+        "zh-CN": "3D 等距与空间感知贴图",
+        "ja-JP": "3D・アイソメトリック・空間マップ"
+      },
+      "summary": {
+        "en": "Isometric dioramas, orthographic 3D views, segmentation masks, depth, and surface normals.",
+        "zh-CN": "等距微缩场景、三视图以及零样本 2D 分割、深度图与 3D 法线贴图。",
+        "ja-JP": "アイソメトリック表現、三面図、セグメンテーション・深度・法線マップ。"
+      }
+    }
+  ]
+}
