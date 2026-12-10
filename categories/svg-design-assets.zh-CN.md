@@ -18,6 +18,8 @@ Design a clean 16:9 launch hero card structured for layered SVG export with live
 
 > 纯文本起步模板。带实时可编辑文字的分层 SVG 面向 API 工作流，已预留多语言本地化留白。
 
-## CMS 实测视觉案例（共 0 条）
+## CMS 实测视觉案例（共 1 条）
 
-暂无已同步的实测案例；接入 Directus CMS 后将自动按分类归档到此页。
+| # | 日期 | 案例 | 版本 | 作者 | 来源 |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 2026-12-10 | [ZIP 能量饮料品牌设计板](../cases/cms-6cfda53b/README.zh-CN.md) | `nano-banana-3` | [@Bohsco](https://x.com/Bohsco) | [原帖](https://x.com/Bohsco/status/2130507611695092069) · [R2](https://awesome.raphael.app/materials/496d4006-9e21-434d-978a-59f7274ec5bd.jpg) |

@@ -18,6 +18,8 @@ Design a clean 16:9 launch hero card structured for layered SVG export with live
 
 > Text-only starter template. Layered SVG with live editable text is targeted at API workflows.
 
-## Synced Visual Cases (0 total)
+## Synced Visual Cases (1 total)
 
-No synced visual cases in this category yet. Entries appear here automatically once Directus CMS sync is enabled.
+| # | Date | Example | Variant | Author | Source |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 2026-12-10 | [ZIP 能量饮料品牌设计板](../cases/cms-6cfda53b/README.md) | `nano-banana-3` | [@Bohsco](https://x.com/Bohsco) | [Post](https://x.com/Bohsco/status/2130507611695092069) · [R2](https://awesome.raphael.app/materials/496d4006-9e21-434d-978a-59f7274ec5bd.jpg) |

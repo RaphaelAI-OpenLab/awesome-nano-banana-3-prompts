@@ -18,10 +18,16 @@ Create a crisp die-cut vinyl sticker of a retro orange tabby cat riding a scuffe
 
 > Text-only starter template (no bundled generated image yet). Replace bracketed ideas and adjust layer wording to match your Gemini/API surface.
 
-## Synced Visual Cases (3 total)
+## Synced Visual Cases (9 total)
 
 | # | Date | Example | Variant | Author | Source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-09 | [雨后便利店的少女与橘猫](../cases/cms-1f4bcfb0/README.md) | `nano-banana-3` | [@cwww2332](https://x.com/cwww2332) | [Post](https://x.com/cwww2332/status/2130448002989064531) · [R2](https://awesome.raphael.app/materials/542b0bd0-bc97-4267-b4c6-322afff3b193.jpg) |
-| 2 | 2026-12-09 | [白色旗袍回眸自拍](../cases/cms-f5172a23/README.md) | `nano-banana-3` | [@dannywayli](https://x.com/dannywayli) | [Post](https://x.com/dannywayli/status/2130569483689603574) · [R2](https://awesome.raphael.app/materials/9b0f38ef-9cf5-4419-a143-1555f326137e.jpg) |
-| 3 | 2026-12-09 | [甩发人像背景移除](../cases/cms-89943a27/README.md) | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [Post](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |
+| 1 | 2026-12-10 | [红雀九帧像素动画与鸟鸣频谱](../cases/cms-18ab2d2f/README.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130742061485711704) · [R2](https://awesome.raphael.app/materials/e1002f75-6876-4877-b05e-e5b4e3ade1a5.jpg) |
+| 2 | 2026-12-10 | [黑曜石与水花香水广告](../cases/cms-b4ba932a/README.md) | `nano-banana-3` | [@liyue_ai](https://x.com/liyue_ai) | [Post](https://x.com/liyue_ai/status/2130577356385550501) · [R2](https://awesome.raphael.app/materials/0def6082-4bac-4a30-9c41-8054c83d8605.jpg) |
+| 3 | 2026-12-10 | [冷萃咖啡海报四层拆分](../cases/cms-86181e03/README.md) | `nano-banana-3` | [@Khazix0918](https://x.com/Khazix0918) | [Post](https://x.com/Khazix0918/status/2130472841195995418) · [R2](https://awesome.raphael.app/materials/bc4a1303-8568-405f-ad2d-388f99c58349.jpg) |
+| 4 | 2026-12-10 | [高定人像拆分出的人物图层](../cases/cms-3920d6d0/README.md) | `nano-banana-3` | [@ximanuki](https://x.com/ximanuki) | [Post](https://x.com/ximanuki/status/2130356725471727760) · [R2](https://awesome.raphael.app/materials/9f94ff46-b0c0-4b9e-87ca-c575b54e35f2.jpg) |
+| 5 | 2026-12-10 | [高定人像拆分出的暗色影棚背景](../cases/cms-00eada2a/README.md) | `nano-banana-3` | [@ximanuki](https://x.com/ximanuki) | [Post](https://x.com/ximanuki/status/2130356725471727760) · [R2](https://awesome.raphael.app/materials/3d0ce211-7849-4f5d-8be2-080717bbd1a6.jpg) |
+| 6 | 2026-12-10 | [哥特蕾丝黑体字图案](../cases/cms-fa6e64f9/README.md) | `nano-banana-3` | [@nmatares](https://x.com/nmatares) | [Post](https://x.com/nmatares/status/2130348780839215546) · [R2](https://awesome.raphael.app/materials/8d502a4a-0f97-4e67-9f57-57563264c01f.jpg) |
+| 7 | 2026-12-09 | [雨后便利店的少女与橘猫](../cases/cms-1f4bcfb0/README.md) | `nano-banana-3` | [@cwww2332](https://x.com/cwww2332) | [Post](https://x.com/cwww2332/status/2130448002989064531) · [R2](https://awesome.raphael.app/materials/542b0bd0-bc97-4267-b4c6-322afff3b193.jpg) |
+| 8 | 2026-12-09 | [白色旗袍回眸自拍](../cases/cms-f5172a23/README.md) | `nano-banana-3` | [@dannywayli](https://x.com/dannywayli) | [Post](https://x.com/dannywayli/status/2130569483689603574) · [R2](https://awesome.raphael.app/materials/9b0f38ef-9cf5-4419-a143-1555f326137e.jpg) |
+| 9 | 2026-12-09 | [甩发人像背景移除](../cases/cms-89943a27/README.md) | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [Post](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |

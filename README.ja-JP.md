@@ -14,64 +14,64 @@
 
 | テキストテンプレート | CMS 同期事例 | 最終同期 (UTC) | README 上限 (SSR) | 全件一覧 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 35 | `2026-12-09T23:39:16Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
+| 8 | 58 | `2026-12-10T14:46:26Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
 
 ## カテゴリ別に探す
 
 | カテゴリ | テンプレート | 同期事例 | 主な内容 |
 | --- | ---: | ---: | --- |
-| [レイヤー分解・透過 PNG](categories/layers-transparent-png.md) | 1 | 3 | レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。 |
-| [編集可能 SVG・デザイン素材](categories/svg-design-assets.md) | 1 | 0 | API 経由の編集可能テキスト付き SVG、ベクターアイコン、ロゴ素材。 |
+| [レイヤー分解・透過 PNG](categories/layers-transparent-png.md) | 1 | 9 | レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。 |
+| [編集可能 SVG・デザイン素材](categories/svg-design-assets.md) | 1 | 1 | API 経由の編集可能テキスト付き SVG、ベクターアイコン、ロゴ素材。 |
 | [高精度・マルチターン編集](categories/precision-editing.md) | 1 | 1 | 特定オブジェクト置換、リライティング、変更禁止句を使った反復編集。 |
-| [ブランド・HEX 指定・商品撮影](categories/brand-hex-packaging.md) | 1 | 2 | HEX カラー・フォント指定を活用したパッケージ、EC 商品写真、広告。 |
-| [ポスター・文字表現](categories/posters-typography.md) | 1 | 10 | 雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。 |
-| [インフォグラフィック・UI・図解](categories/infographics-diagrams.md) | 1 | 4 | 図解・解説インフォグラフィック、Bento レイアウト、断面図、UI モック。 |
-| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 12 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
-| [3D・アイソメトリック・空間マップ](categories/3d-isometric-perception.md) | 1 | 3 | アイソメトリック表現、三面図、セグメンテーション・深度・法線マップ。 |
+| [ブランド・HEX 指定・商品撮影](categories/brand-hex-packaging.md) | 1 | 3 | HEX カラー・フォント指定を活用したパッケージ、EC 商品写真、広告。 |
+| [ポスター・文字表現](categories/posters-typography.md) | 1 | 15 | 雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。 |
+| [インフォグラフィック・UI・図解](categories/infographics-diagrams.md) | 1 | 6 | 図解・解説インフォグラフィック、Bento レイアウト、断面図、UI モック。 |
+| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 19 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
+| [3D・アイソメトリック・空間マップ](categories/3d-isometric-perception.md) | 1 | 4 | アイソメトリック表現、三面図、セグメンテーション・深度・法線マップ。 |
 
 <a id="cms-latest"></a>
 
-## 最新の同期ビジュアル事例（35）
+## 最新の同期ビジュアル事例（58）
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-74bf3084/README.md"><img src="https://awesome.raphael.app/materials/2b2f7313-c16a-48e4-94ee-d01a97662838.jpg" alt="角色终极形态对照海报" width="360" /></a><br /><strong><a href="cases/cms-74bf3084/README.md">角色终极形态对照海报</a></strong><br /><sub>ポスター・文字表現 · 2026-12-09 · @edizkan_</sub><br /><sub>Epic transition to an evolved version of itself, keeping the visible facial features unchanged in the evolved vers…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-c98f7b10/README.md"><img src="https://awesome.raphael.app/materials/a2aa2709-bccf-4186-bd7c-31b69592a1e4.jpg" alt="晶洞天文台剖面图" width="360" /></a><br /><strong><a href="cases/cms-c98f7b10/README.md">晶洞天文台剖面图</a></strong><br /><sub>インフォグラフィック・UI・図解 · 2026-12-09 · @Pipflare</sub><br /><sub>An 8K ultra-high-definition, cinematic environmental cross-section photograph capturing &#x27;The Quantum Chrono-Cartog…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-de394a64/README.md"><img src="https://awesome.raphael.app/materials/88f96ae4-8157-4908-9373-94e209ff32ba.jpg" alt="为迷你分身改衣的裁缝" width="360" /></a><br /><strong><a href="cases/cms-de394a64/README.md">为迷你分身改衣的裁缝</a></strong><br /><sub>ポスター・文字表現 · 2026-12-10 · @aniyaintel</sub><br /><sub>Ultra-realistic cinematic studio scene of a woman adjusting the clothing on a miniature version of herself using t…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-8c45350d/README.md"><img src="https://awesome.raphael.app/materials/331e559e-3a38-4a03-8255-06434ef6fdee.jpg" alt="千禧年风格三格时尚人像" width="360" /></a><br /><strong><a href="cases/cms-8c45350d/README.md">千禧年风格三格时尚人像</a></strong><br /><sub>ポスター・文字表現 · 2026-12-10 · @john_my07</sub><br /><sub>Create an ultra-realistic, high-definition vertical 9:16 three-panel Y2K-inspired editorial photo collage featurin…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-1f4bcfb0/README.md"><img src="https://awesome.raphael.app/materials/542b0bd0-bc97-4267-b4c6-322afff3b193.jpg" alt="雨后便利店的少女与橘猫" width="360" /></a><br /><strong><a href="cases/cms-1f4bcfb0/README.md">雨后便利店的少女与橘猫</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-09 · @cwww2332</sub><br /><sub>日系动画电影风格：雨后的放学时分，一位短发少女站在便利店门口，穿着藏蓝色校服，肩背书包，一手收起透明雨伞，另一只手接过店员递来的热饮。一只橘猫蹲在她脚边，仰头望着杯口的热气。店内暖光透过玻璃洒在人行道上，水洼映出人物与招牌，远处…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-eb790107/README.md"><img src="https://awesome.raphael.app/materials/796db3d2-bffc-46b7-9fc9-a5f888f1bf98.jpg" alt="土耳其茶馆倒茶手部特写" width="360" /></a><br /><strong><a href="cases/cms-eb790107/README.md">土耳其茶馆倒茶手部特写</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-09 · @ozansihay</sub><br /><sub>Kemeraltı&#x27;nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın plan. Sağ elinin parmakları arasında 2 dolu…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-94351730/README.md"><img src="https://awesome.raphael.app/materials/ae282a36-4bda-4b3e-ab92-682e337dc3cd.jpg" alt="公交站前开怀大笑的人像" width="360" /></a><br /><strong><a href="cases/cms-94351730/README.md">公交站前开怀大笑的人像</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-10 · @Aimi_kute</sub><br /><sub>9:16, medium shot from the knees up, everyday life, shot like her boyfriend took it. A 21-year-old Korean woman wi…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-e6449a70/README.md"><img src="https://awesome.raphael.app/materials/bac0b6d9-653a-43d9-9fc4-4267e36ef78a.jpg" alt="写实与卡通角色的警局列队" width="360" /></a><br /><strong><a href="cases/cms-e6449a70/README.md">写实与卡通角色的警局列队</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-10 · @chetaslua</sub><br /><sub>make a image so that world can see how good you are at realism , style switching, humour</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-38b759c4/README.md"><img src="https://awesome.raphael.app/materials/231b41c0-7f9e-4f57-8e96-359d7d93bb92.jpg" alt="森林大象黑白涂色页" width="360" /></a><br /><strong><a href="cases/cms-38b759c4/README.md">森林大象黑白涂色页</a></strong><br /><sub>インフォグラフィック・UI・図解 · 2026-12-09 · @woleswoosh</sub><br /><sub>A black and white line drawing coloring illustration, suitable for direct printing on standard size (8.5x11 inch)…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-78cb79d2/README.md"><img src="https://awesome.raphael.app/materials/19ca9d2f-2a0a-4764-a35b-8cbf4f837a0f.jpg" alt="午夜厨房钨丝灯特写人像" width="360" /></a><br /><strong><a href="cases/cms-78cb79d2/README.md">午夜厨房钨丝灯特写人像</a></strong><br /><sub>ブランド・HEX 指定・商品撮影 · 2026-12-09 · @ozansihay</sub><br /><sub>Use the uploaded photo as the only identity reference: keep his exact face, bone structure, nose, eye shape, eyebr…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-1e498c4a/README.md"><img src="https://awesome.raphael.app/materials/69882a16-014c-44c7-9728-f7f31caa0a9b.jpg" alt="自由城地铁线路图" width="360" /></a><br /><strong><a href="cases/cms-1e498c4a/README.md">自由城地铁线路图</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-10 · @thelensofpeet</sub><br /><sub>Create a hyper realistic subway map of Liberty City from GTA. Use online for references</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-6cfda53b/README.md"><img src="https://awesome.raphael.app/materials/496d4006-9e21-434d-978a-59f7274ec5bd.jpg" alt="ZIP 能量饮料品牌设计板" width="360" /></a><br /><strong><a href="cases/cms-6cfda53b/README.md">ZIP 能量饮料品牌设计板</a></strong><br /><sub>編集可能 SVG・デザイン素材 · 2026-12-10 · @Bohsco</sub><br /><sub>A world-class brand identity presentation board for a fictional energy drink brand called &quot;ZIP&quot;, laid out like a p…</sub></td>
 </tr>
 </table>
 
 | # | 日付 | 事例 | カテゴリ | モデル | 作成者 | 出典 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-09 | [角色终极形态对照海报](cases/cms-74bf3084/README.md) | ポスター・文字表現 | `nano-banana-3` | [@edizkan_](https://x.com/edizkan_) | [投稿](https://x.com/edizkan_/status/2130387154526445984) · [R2](https://awesome.raphael.app/materials/2b2f7313-c16a-48e4-94ee-d01a97662838.jpg) |
-| 2 | 2026-12-09 | [晶洞天文台剖面图](cases/cms-c98f7b10/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@Pipflare](https://x.com/Pipflare) | [投稿](https://x.com/Pipflare/status/2130362432241766447) · [R2](https://awesome.raphael.app/materials/a2aa2709-bccf-4186-bd7c-31b69592a1e4.jpg) |
-| 3 | 2026-12-09 | [雨后便利店的少女与橘猫](cases/cms-1f4bcfb0/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@cwww2332](https://x.com/cwww2332) | [投稿](https://x.com/cwww2332/status/2130448002989064531) · [R2](https://awesome.raphael.app/materials/542b0bd0-bc97-4267-b4c6-322afff3b193.jpg) |
-| 4 | 2026-12-09 | [土耳其茶馆倒茶手部特写](cases/cms-eb790107/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@ozansihay](https://x.com/ozansihay) | [投稿](https://x.com/ozansihay/status/2130335900798222386) · [R2](https://awesome.raphael.app/materials/796db3d2-bffc-46b7-9fc9-a5f888f1bf98.jpg) |
-| 5 | 2026-12-09 | [森林大象黑白涂色页](cases/cms-38b759c4/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@woleswoosh](https://x.com/woleswoosh) | [投稿](https://x.com/woleswoosh/status/2130367403951546706) · [R2](https://awesome.raphael.app/materials/231b41c0-7f9e-4f57-8e96-359d7d93bb92.jpg) |
-| 6 | 2026-12-09 | [午夜厨房钨丝灯特写人像](cases/cms-78cb79d2/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@ozansihay](https://x.com/ozansihay) | [投稿](https://x.com/ozansihay/status/2130337478460469424) · [R2](https://awesome.raphael.app/materials/19ca9d2f-2a0a-4764-a35b-8cbf4f837a0f.jpg) |
-| 7 | 2026-12-09 | [液态铬与玻璃花瓣高定人像](cases/cms-02c17023/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@ximanuki](https://x.com/ximanuki) | [投稿](https://x.com/ximanuki/status/2130356721843573015) · [R2](https://awesome.raphael.app/materials/06792495-c0bb-4631-aa6f-f34201b9d0b0.jpg) |
-| 8 | 2026-12-09 | [秦淮灯影建筑海报](cases/cms-17fe824f/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@jixinzi](https://x.com/jixinzi) | [投稿](https://x.com/jixinzi/status/2130537025724142051) · [R2](https://awesome.raphael.app/materials/11d2681a-0d40-4ba5-bd8a-8bc3fb6d442a.jpg) |
-| 9 | 2026-12-09 | [夜色下的城市商场插画](cases/cms-be6edcfe/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@offxaii](https://x.com/offxaii) | [投稿](https://x.com/offxaii/status/2130545211311030473) · [R2](https://awesome.raphael.app/materials/240bf5d5-70d2-4e9d-9e13-f0d51d03a81c.jpg) |
-| 10 | 2026-12-09 | [湖畔古塔建筑海报](cases/cms-f6fa7220/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@jixinzi](https://x.com/jixinzi) | [投稿](https://x.com/jixinzi/status/2130537025724142051) · [R2](https://awesome.raphael.app/materials/0dc336d2-12a4-495f-b462-68437813ad5e.jpg) |
-| 11 | 2026-12-09 | [玻璃穹顶下的车站插画](cases/cms-f9d72686/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@offxaii](https://x.com/offxaii) | [投稿](https://x.com/offxaii/status/2130545211311030473) · [R2](https://awesome.raphael.app/materials/ecd3f2a3-90da-4e2a-a89f-66eb530f269c.jpg) |
-| 12 | 2026-12-09 | [上海天际线建筑海报](cases/cms-c3da4efb/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@jixinzi](https://x.com/jixinzi) | [投稿](https://x.com/jixinzi/status/2130537025724142051) · [R2](https://awesome.raphael.app/materials/5282feb5-88e6-4494-89f9-f04f3553246e.png) |
-| 13 | 2026-12-09 | [街角大楼的孔版印刷插画](cases/cms-45c34fe4/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@offxaii](https://x.com/offxaii) | [投稿](https://x.com/offxaii/status/2130545211311030473) · [R2](https://awesome.raphael.app/materials/1b41f1ce-92a2-4990-9703-c1c1b0a8be09.jpg) |
-| 14 | 2026-12-09 | [沙发上的抱狗人像俯拍](cases/cms-f2c3331d/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@hchunchun4](https://x.com/hchunchun4) | [投稿](https://x.com/hchunchun4/status/2130540862476288484) · [R2](https://awesome.raphael.app/materials/d174a170-3403-41ee-8fc7-cd9f19ccaf1c.jpg) |
-| 15 | 2026-12-09 | [砂锅粥圆桌改为垂直俯拍](cases/cms-efcf1071/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@maobao_ai](https://x.com/maobao_ai) | [投稿](https://x.com/maobao_ai/status/2130512358292509051) · [R2](https://awesome.raphael.app/materials/01c58e7e-4448-4b78-89ae-d9e62f145c13.jpg) |
-| 16 | 2026-12-09 | [耳机皮革精准换橙色](cases/cms-7d5f4adc/README.md) | 高精度・マルチターン編集 | `nano-banana-3` | [@maobao_ai](https://x.com/maobao_ai) | [投稿](https://x.com/maobao_ai/status/2130511732489797776) · [R2](https://awesome.raphael.app/materials/e303a880-e1c1-4a05-b211-d32696b7d783.jpg) |
-| 17 | 2026-12-09 | [高架轨道下的街道插画](cases/cms-5edcd479/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@offxaii](https://x.com/offxaii) | [投稿](https://x.com/offxaii/status/2130545211311030473) · [R2](https://awesome.raphael.app/materials/0c0d5340-f86d-4821-81f9-25dfaaed3b94.jpg) |
-| 18 | 2026-12-09 | [金黄刺绣服饰咖啡馆人像](cases/cms-ff680a3a/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@KhanWasdn](https://x.com/KhanWasdn) | [投稿](https://x.com/KhanWasdn/status/2130537541254390147) · [R2](https://awesome.raphael.app/materials/72cb0c69-40f7-4f69-b7d9-a60575aa1135.jpg) |
-| 19 | 2026-12-09 | [故宫雪中的织金马面裙](cases/cms-2a079389/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@0xbawan](https://x.com/0xbawan) | [投稿](https://x.com/0xbawan/status/2130481639793033574) · [R2](https://awesome.raphael.app/materials/52936e23-ede5-440a-ae45-16129534a8ca.jpg) |
-| 20 | 2026-12-09 | [灰粉色街区鸟瞰插画](cases/cms-c7fb5291/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@offxaii](https://x.com/offxaii) | [投稿](https://x.com/offxaii/status/2130545211311030473) · [R2](https://awesome.raphael.app/materials/f15ab85c-d03f-427d-a60f-b8154e3ab0e4.jpg) |
+| 1 | 2026-12-10 | [为迷你分身改衣的裁缝](cases/cms-de394a64/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aniyaintel](https://x.com/aniyaintel) | [投稿](https://x.com/aniyaintel/status/2130526893984403503) · [R2](https://awesome.raphael.app/materials/88f96ae4-8157-4908-9373-94e209ff32ba.jpg) |
+| 2 | 2026-12-10 | [千禧年风格三格时尚人像](cases/cms-8c45350d/README.md) | ポスター・文字表現 | `nano-banana-3` | [@john_my07](https://x.com/john_my07) | [投稿](https://x.com/john_my07/status/2130530293945929729) · [R2](https://awesome.raphael.app/materials/331e559e-3a38-4a03-8255-06434ef6fdee.jpg) |
+| 3 | 2026-12-10 | [公交站前开怀大笑的人像](cases/cms-94351730/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@Aimi_kute](https://x.com/Aimi_kute) | [投稿](https://x.com/Aimi_kute/status/2130533048978726927) · [R2](https://awesome.raphael.app/materials/ae282a36-4bda-4b3e-ab92-682e337dc3cd.jpg) |
+| 4 | 2026-12-10 | [写实与卡通角色的警局列队](cases/cms-e6449a70/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@chetaslua](https://x.com/chetaslua) | [投稿](https://x.com/chetaslua/status/2130344335061454889) · [R2](https://awesome.raphael.app/materials/bac0b6d9-653a-43d9-9fc4-4267e36ef78a.jpg) |
+| 5 | 2026-12-10 | [自由城地铁线路图](cases/cms-1e498c4a/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@thelensofpeet](https://x.com/thelensofpeet) | [投稿](https://x.com/thelensofpeet/status/2130389700317721013) · [R2](https://awesome.raphael.app/materials/69882a16-014c-44c7-9728-f7f31caa0a9b.jpg) |
+| 6 | 2026-12-10 | [ZIP 能量饮料品牌设计板](cases/cms-6cfda53b/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@Bohsco](https://x.com/Bohsco) | [投稿](https://x.com/Bohsco/status/2130507611695092069) · [R2](https://awesome.raphael.app/materials/496d4006-9e21-434d-978a-59f7274ec5bd.jpg) |
+| 7 | 2026-12-10 | [黑墨玻璃茶杯与浅色镜面倒影](cases/cms-8f1bde46/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@vectro](https://x.com/vectro) | [投稿](https://x.com/vectro/status/2130523745999565283) · [R2](https://awesome.raphael.app/materials/38fcaeae-0322-4009-a920-77324183ba27.jpg) |
+| 8 | 2026-12-10 | [红雀九帧像素动画与鸟鸣频谱](cases/cms-18ab2d2f/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [投稿](https://x.com/fofrAI/status/2130742061485711704) · [R2](https://awesome.raphael.app/materials/e1002f75-6876-4877-b05e-e5b4e3ade1a5.jpg) |
+| 9 | 2026-12-10 | [黑墨玻璃茶杯与深色镜面倒影](cases/cms-526f2598/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@vectro](https://x.com/vectro) | [投稿](https://x.com/vectro/status/2130523745999565283) · [R2](https://awesome.raphael.app/materials/37cf6613-c3f4-40fd-a3f5-209ddbcc25c0.jpg) |
+| 10 | 2026-12-10 | [法拉利车手领奖台香槟庆祝](cases/cms-7e502724/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@harboriis](https://x.com/harboriis) | [投稿](https://x.com/harboriis/status/2130917343127638468) · [R2](https://awesome.raphael.app/materials/3e96c2b3-3818-4b38-a56f-e1d69b9f1b3f.jpg) |
+| 11 | 2026-12-10 | [黄昏原野五格电影人像](cases/cms-8f4902e2/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@harboriis](https://x.com/harboriis) | [投稿](https://x.com/harboriis/status/2130532836033851774) · [R2](https://awesome.raphael.app/materials/a97bc80c-b3ff-48fc-8aa5-1aa2fe11d7e7.jpg) |
+| 12 | 2026-12-10 | [朱元璋登基的虚构 X 网页](cases/cms-ae0cd770/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@liyue_ai](https://x.com/liyue_ai) | [投稿](https://x.com/liyue_ai/status/2130496792487960952) · [R2](https://awesome.raphael.app/materials/41d8304d-590e-4b5e-aa39-0efafa3cb773.jpg) |
+| 13 | 2026-12-10 | [黑曜石与水花香水广告](cases/cms-b4ba932a/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@liyue_ai](https://x.com/liyue_ai) | [投稿](https://x.com/liyue_ai/status/2130577356385550501) · [R2](https://awesome.raphael.app/materials/0def6082-4bac-4a30-9c41-8054c83d8605.jpg) |
+| 14 | 2026-12-10 | [粉色丝绒卡座的夜间直闪人像](cases/cms-ebe43411/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@katedeyneka](https://x.com/katedeyneka) | [投稿](https://x.com/katedeyneka/status/2130373826408226819) · [R2](https://awesome.raphael.app/materials/1949f7c7-0094-43fd-8ce9-d648094d5cf7.jpg) |
+| 15 | 2026-12-10 | [冷萃咖啡海报四层拆分](cases/cms-86181e03/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@Khazix0918](https://x.com/Khazix0918) | [投稿](https://x.com/Khazix0918/status/2130472841195995418) · [R2](https://awesome.raphael.app/materials/bc4a1303-8568-405f-ad2d-388f99c58349.jpg) |
+| 16 | 2026-12-10 | [螺旋眼睛与坠落红裙海报（模型对照）](cases/cms-f73184f4/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Khazix0918](https://x.com/Khazix0918) | [投稿](https://x.com/Khazix0918/status/2130472841195995418) · [R2](https://awesome.raphael.app/materials/568b40da-22b1-46a8-ab78-69e71ee9077e.jpg) |
+| 17 | 2026-12-10 | [东京陡坡滑板赛璐珞插画（模型对照）](cases/cms-abee8ba9/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Khazix0918](https://x.com/Khazix0918) | [投稿](https://x.com/Khazix0918/status/2130472841195995418) · [R2](https://awesome.raphael.app/materials/254b798e-3ee1-47a2-8d87-52166e1ad637.jpg) |
+| 18 | 2026-12-10 | [克莱因蓝与橙红时装广告（模型对照）](cases/cms-d9525f86/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@Khazix0918](https://x.com/Khazix0918) | [投稿](https://x.com/Khazix0918/status/2130472841195995418) · [R2](https://awesome.raphael.app/materials/672446d3-4757-4e00-968b-7c8db8eeb8eb.jpg) |
+| 19 | 2026-12-10 | [香港茶餐厅雨夜直闪人像（模型对照）](cases/cms-a05e94f9/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Khazix0918](https://x.com/Khazix0918) | [投稿](https://x.com/Khazix0918/status/2130472841195995418) · [R2](https://awesome.raphael.app/materials/cd8159bf-9d97-465b-852d-286aa870630f.jpg) |
+| 20 | 2026-12-10 | [高定人像拆分出的人物图层](cases/cms-3920d6d0/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@ximanuki](https://x.com/ximanuki) | [投稿](https://x.com/ximanuki/status/2130356725471727760) · [R2](https://awesome.raphael.app/materials/9f94ff46-b0c0-4b9e-87ca-c575b54e35f2.jpg) |
 
-GitHub SSR 維持のため最新 20 / 35 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
+GitHub SSR 維持のため最新 20 / 58 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
 
 ## Nano Banana 3 プロンプト作成ガイド（Prompting Guide）
 
