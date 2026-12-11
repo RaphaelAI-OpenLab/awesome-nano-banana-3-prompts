@@ -8,7 +8,7 @@
 
 > Google **Nano Banana 3**（`gemini-nano-banana-3`）向けのプロンプト集・スターターテンプレート・作成ガイド。レイヤー分離、透過 PNG 切り抜き、API 編集可能 SVG、高精度マルチターン編集、HEX/フォント指定、複数参照一貫性、図解、深度・法線マップを体系化。
 
-**オンライン体験：** [Raphael AI](https://raphael.app/?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch&utm_content=ja)（[Nano Banana 2.1](https://raphael.app/nano-banana-2-1) · [Nano Banana Pro](https://raphael.app/nano-banana-pro) · [Nano Banana 2](https://raphael.app/nano-banana-2)）· **投稿：** [プロンプトを提案](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/issues/new?template=submit-prompt.yml) · **AI 向け索引：** [`llms.txt`](llms.txt)
+**Web ギャラリー：** [Raphael AI Nano Banana 3 プロンプト](https://raphael.app/ja/nano-banana-3-prompts?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch&utm_content=ja)（[Nano Banana 2.1](https://raphael.app/nano-banana-2-1) · [Nano Banana Pro](https://raphael.app/nano-banana-pro) · [Nano Banana 2](https://raphael.app/nano-banana-2)）· **投稿：** [プロンプトを提案](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/issues/new?template=submit-prompt.yml) · **AI 向け索引：** [`llms.txt`](llms.txt)
 
 ---
 

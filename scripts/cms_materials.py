@@ -152,8 +152,8 @@ def render_cms_detail(item: dict, config: dict, language: str) -> str:
         f"---",
         "",
         t(
-            f"Try AI image workflows on [Raphael AI]({try_url}). Attribution does not grant a media license; third-party images load via external R2 URLs and are outside this repository's MIT license. Need a correction or removal? [Open a report]({config['repo']['url']}/issues/new?template=report-problem.yml).",
-            f"前往 [Raphael AI]({try_url}) 体验 AI 生图工作流。标注来源不构成素材授权；第三方图片通过外部 R2 链接加载，不在本仓库 MIT 协议范围内。如需更正署名或下架，请[提交 Issue]({config['repo']['url']}/issues/new?template=report-problem.yml)。",
+            f"Browse more prompts in the [Raphael AI Nano Banana 3 gallery]({try_url}). Attribution does not grant a media license; third-party images load via external R2 URLs and are outside this repository's MIT license. Need a correction or removal? [Open a report]({config['repo']['url']}/issues/new?template=report-problem.yml).",
+            f"前往 [Raphael AI Nano Banana 3 提示词库]({try_url}) 浏览更多案例并在线生成。标注来源不构成素材授权；第三方图片通过外部 R2 链接加载，不在本仓库 MIT 协议范围内。如需更正署名或下架，请[提交 Issue]({config['repo']['url']}/issues/new?template=report-problem.yml)。",
         ),
         "",
     ]

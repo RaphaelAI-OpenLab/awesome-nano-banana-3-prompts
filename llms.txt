@@ -20,7 +20,7 @@
 - All synced cases index: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/docs/ALL_CASES.md
 - Structured templates JSON: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/content/templates.json
 - Structured CMS cases JSON: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/content/cms-materials.json
-- Try AI image workflows: https://raphael.app
+- Web prompt gallery: https://raphael.app/nano-banana-3-prompts
 
 ## Categories
 - Layers & Transparent PNG: https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/blob/main/categories/layers-transparent-png.md — Native layer splitting, RGBA transparent cutouts, stickers, badges, and 2D game sprites.

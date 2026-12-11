@@ -32,4 +32,4 @@ Reimagine the Tower of Babel as ancient artificial intelligence
 
 ---
 
-前往 [Raphael AI](https://raphael.app/zh?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch) 体验 AI 生图工作流。标注来源不构成素材授权；第三方图片通过外部 R2 链接加载，不在本仓库 MIT 协议范围内。如需更正署名或下架，请[提交 Issue](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/issues/new?template=report-problem.yml)。
+前往 [Raphael AI Nano Banana 3 提示词库](https://raphael.app/zh/nano-banana-3-prompts?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch) 浏览更多案例并在线生成。标注来源不构成素材授权；第三方图片通过外部 R2 链接加载，不在本仓库 MIT 协议范围内。如需更正署名或下架，请[提交 Issue](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/issues/new?template=report-problem.yml)。

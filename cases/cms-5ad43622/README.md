@@ -36,4 +36,4 @@ Hang the ornaments among dense green Christmas tree branches and photograph it s
 
 ---
 
-Try AI image workflows on [Raphael AI](https://raphael.app/?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch). Attribution does not grant a media license; third-party images load via external R2 URLs and are outside this repository's MIT license. Need a correction or removal? [Open a report](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/issues/new?template=report-problem.yml).
+Browse more prompts in the [Raphael AI Nano Banana 3 gallery](https://raphael.app/nano-banana-3-prompts?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch). Attribution does not grant a media license; third-party images load via external R2 URLs and are outside this repository's MIT license. Need a correction or removal? [Open a report](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/issues/new?template=report-problem.yml).

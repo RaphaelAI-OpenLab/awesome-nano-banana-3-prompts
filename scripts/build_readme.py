@@ -351,9 +351,9 @@ def render_root_readme(
     }[language]
 
     cta_line = {
-        "en": f"**Try AI image models:** [Raphael AI]({try_url}) ({family_md}) · **Submit:** [Share a prompt]({repo_url}/issues/new?template=submit-prompt.yml) · **Machine index:** [`llms.txt`](llms.txt)",
-        "zh-CN": f"**在线体验：** [Raphael AI]({try_url})（{family_md}）· **投稿：** [提交提示词]({repo_url}/issues/new?template=submit-prompt.yml) · **AI 索引：** [`llms.txt`](llms.txt)",
-        "ja-JP": f"**オンライン体験：** [Raphael AI]({try_url})（{family_md}）· **投稿：** [プロンプトを提案]({repo_url}/issues/new?template=submit-prompt.yml) · **AI 向け索引：** [`llms.txt`](llms.txt)",
+        "en": f"**Web gallery:** [Nano Banana 3 Prompts on Raphael AI]({try_url}) ({family_md}) · **Submit:** [Share a prompt]({repo_url}/issues/new?template=submit-prompt.yml) · **Machine index:** [`llms.txt`](llms.txt)",
+        "zh-CN": f"**网页提示词库：** [Raphael AI Nano Banana 3 提示词库]({try_url})（{family_md}）· **投稿：** [提交提示词]({repo_url}/issues/new?template=submit-prompt.yml) · **AI 索引：** [`llms.txt`](llms.txt)",
+        "ja-JP": f"**Web ギャラリー：** [Raphael AI Nano Banana 3 プロンプト]({try_url})（{family_md}）· **投稿：** [プロンプトを提案]({repo_url}/issues/new?template=submit-prompt.yml) · **AI 向け索引：** [`llms.txt`](llms.txt)",
     }[language]
 
     lines = [
@@ -747,7 +747,7 @@ def render_llms_txt(config: dict, templates: list[dict], cms_store: dict) -> str
         f"- All synced cases index: {repo_url}/blob/main/docs/ALL_CASES.md",
         f"- Structured templates JSON: {repo_url}/blob/main/content/templates.json",
         f"- Structured CMS cases JSON: {repo_url}/blob/main/content/cms-materials.json",
-        f"- Try AI image workflows: {config['site']['homepage_url']}",
+        f"- Web prompt gallery: {config['site']['homepage_url']}",
         "",
         "## Categories",
     ]

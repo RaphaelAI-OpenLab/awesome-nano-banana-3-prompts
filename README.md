@@ -8,7 +8,7 @@
 
 > Curated **Nano Banana 3** (`gemini-nano-banana-3`) prompts, copy-paste templates, and prompting guide — covering native layer splitting, transparent RGBA PNG cutouts, API editable layered SVG, precision multi-turn editing, HEX/font brand locking, multi-reference consistency, infographics, and depth/normal perception maps. Built as an evergreen hub for the Nano Banana 3 / Pro / 2.1 family.
 
-**Try AI image models:** [Raphael AI](https://raphael.app/?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch) ([Nano Banana 2.1](https://raphael.app/nano-banana-2-1) · [Nano Banana Pro](https://raphael.app/nano-banana-pro) · [Nano Banana 2](https://raphael.app/nano-banana-2)) · **Submit:** [Share a prompt](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/issues/new?template=submit-prompt.yml) · **Machine index:** [`llms.txt`](llms.txt)
+**Web gallery:** [Nano Banana 3 Prompts on Raphael AI](https://raphael.app/nano-banana-3-prompts?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch) ([Nano Banana 2.1](https://raphael.app/nano-banana-2-1) · [Nano Banana Pro](https://raphael.app/nano-banana-pro) · [Nano Banana 2](https://raphael.app/nano-banana-2)) · **Submit:** [Share a prompt](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/issues/new?template=submit-prompt.yml) · **Machine index:** [`llms.txt`](llms.txt)
 
 ---
 

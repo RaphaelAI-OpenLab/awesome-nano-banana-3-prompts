@@ -8,7 +8,7 @@
 
 > 精选 **Nano Banana 3**（`gemini-nano-banana-3`）提示词库、可复制起步模板与 Prompting Guide —— 覆盖原生图层拆解、RGBA 真透明 PNG 抠图、API 可编辑分层 SVG、精准多轮局部编辑、HEX 色号/字体品牌锁定、多图参考一致性、信息图排版与深度/法线视觉感知贴图。支持跨 Nano Banana 3 / Pro / 2.1 系列持续迭代。
 
-**在线体验：** [Raphael AI](https://raphael.app/zh?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch)（[Nano Banana 2.1](https://raphael.app/nano-banana-2-1) · [Nano Banana Pro](https://raphael.app/nano-banana-pro) · [Nano Banana 2](https://raphael.app/nano-banana-2)）· **投稿：** [提交提示词](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/issues/new?template=submit-prompt.yml) · **AI 索引：** [`llms.txt`](llms.txt)
+**网页提示词库：** [Raphael AI Nano Banana 3 提示词库](https://raphael.app/zh/nano-banana-3-prompts?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch)（[Nano Banana 2.1](https://raphael.app/nano-banana-2-1) · [Nano Banana Pro](https://raphael.app/nano-banana-pro) · [Nano Banana 2](https://raphael.app/nano-banana-2)）· **投稿：** [提交提示词](https://github.com/RaphaelAI-OpenLab/awesome-nano-banana-3-prompts/issues/new?template=submit-prompt.yml) · **AI 索引：** [`llms.txt`](llms.txt)
 
 ---
 

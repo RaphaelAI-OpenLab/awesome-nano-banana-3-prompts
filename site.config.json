@@ -23,11 +23,11 @@
   },
   "site": {
     "brand": "Raphael AI",
-    "homepage_url": "https://raphael.app",
+    "homepage_url": "https://raphael.app/nano-banana-3-prompts",
     "try_urls": {
-      "en": "https://raphael.app/?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch",
-      "zh-CN": "https://raphael.app/zh?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch",
-      "ja-JP": "https://raphael.app/?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch&utm_content=ja"
+      "en": "https://raphael.app/nano-banana-3-prompts?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch",
+      "zh-CN": "https://raphael.app/zh/nano-banana-3-prompts?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch",
+      "ja-JP": "https://raphael.app/ja/nano-banana-3-prompts?utm_source=github&utm_medium=repository&utm_campaign=nano_banana_3_launch&utm_content=ja"
     },
     "family_links": [
       {
@@ -42,12 +42,7 @@
         "label": "Nano Banana 2",
         "url": "https://raphael.app/nano-banana-2"
       }
-    ],
-    "planned_urls": {
-      "en": "https://raphael.app/nano-banana-3-prompts",
-      "zh-CN": "https://raphael.app/zh/nano-banana-3-prompts",
-      "note": "Returned HTTP 404 on 2026-12-09. Switch site.homepage_url and site.try_urls once these dedicated pages go live."
-    }
+    ]
   },
   "seo": {
     "root_languages": [
