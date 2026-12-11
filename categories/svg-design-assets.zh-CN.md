@@ -18,8 +18,13 @@ Design a clean 16:9 launch hero card structured for layered SVG export with live
 
 > 纯文本起步模板。带实时可编辑文字的分层 SVG 面向 API 工作流，已预留多语言本地化留白。
 
-## CMS 实测视觉案例（共 1 条）
+## CMS 实测视觉案例（共 6 条）
 
 | # | 日期 | 案例 | 版本 | 作者 | 来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-10 | [ZIP 能量饮料品牌设计板](../cases/cms-6cfda53b/README.zh-CN.md) | `nano-banana-3` | [@Bohsco](https://x.com/Bohsco) | [原帖](https://x.com/Bohsco/status/2130507611695092069) · [R2](https://awesome.raphael.app/materials/496d4006-9e21-434d-978a-59f7274ec5bd.jpg) |
+| 1 | 2026-12-11 | [收藏认证卡的低角度微距](../cases/cms-25a8ef29/README.zh-CN.md) | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130392130115850413) · [R2](https://awesome.raphael.app/materials/fd7505f5-8cc1-4f4c-8622-5fb41d16a9ef.jpg) |
+| 2 | 2026-12-11 | [伦敦街头复古旅行海报](../cases/cms-c9bd2b23/README.zh-CN.md) | `nano-banana-3` | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2130931625492156466) · [R2](https://awesome.raphael.app/materials/240e0f2c-65ea-4282-9fe9-6e66fe234d28.jpg) |
+| 3 | 2026-12-11 | [纽约街头复古旅行海报](../cases/cms-9eca9368/README.zh-CN.md) | `nano-banana-3` | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [原帖](https://x.com/Goodmanprotocol/status/2130931625492156466) · [R2](https://awesome.raphael.app/materials/29257d43-547a-42e2-8cf6-d09ea6aade4f.jpg) |
+| 4 | 2026-12-10 | [Lacoste 烫金收藏认证卡](../cases/cms-ad38ea4e/README.zh-CN.md) | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130392126273867793) · [R2](https://awesome.raphael.app/materials/c98a641f-512b-40ee-a2ca-aa29a84a973f.jpg) |
+| 5 | 2026-12-10 | [保时捷烫金收藏认证卡](../cases/cms-86539862/README.zh-CN.md) | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130392126273867793) · [R2](https://awesome.raphael.app/materials/7312764a-c542-402e-b105-16664a47c6e2.jpg) |
+| 6 | 2026-12-10 | [ZIP 能量饮料品牌设计板](../cases/cms-6cfda53b/README.zh-CN.md) | `nano-banana-3` | [@Bohsco](https://x.com/Bohsco) | [原帖](https://x.com/Bohsco/status/2130507611695092069) · [R2](https://awesome.raphael.app/materials/496d4006-9e21-434d-978a-59f7274ec5bd.jpg) |
