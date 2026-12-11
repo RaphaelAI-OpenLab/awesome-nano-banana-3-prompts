@@ -18,8 +18,9 @@ In [Reference Image 1: living room photo], replace only the blue velvet armchair
 
 > Text-only starter template. For multi-turn workflows, change one element per turn and end with a strict keep clause.
 
-## Synced Visual Cases (1 total)
+## Synced Visual Cases (2 total)
 
 | # | Date | Example | Variant | Author | Source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-09 | [耳机皮革精准换橙色](../cases/cms-7d5f4adc/README.md) | `nano-banana-3` | [@maobao_ai](https://x.com/maobao_ai) | [Post](https://x.com/maobao_ai/status/2130511732489797776) · [R2](https://awesome.raphael.app/materials/e303a880-e1c1-4a05-b211-d32696b7d783.jpg) |
+| 1 | 2026-12-11 | [《The Vermilion Mask》红黑漫画书脊](../cases/cms-a5001441/README.md) | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [Post](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/97810822-846b-4055-bf9e-5d9ef5c8cf41.jpg) |
+| 2 | 2026-12-09 | [耳机皮革精准换橙色](../cases/cms-7d5f4adc/README.md) | `nano-banana-3` | [@maobao_ai](https://x.com/maobao_ai) | [Post](https://x.com/maobao_ai/status/2130511732489797776) · [R2](https://awesome.raphael.app/materials/e303a880-e1c1-4a05-b211-d32696b7d783.jpg) |
