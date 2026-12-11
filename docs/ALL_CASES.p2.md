@@ -4,13 +4,15 @@
 
 [← Home](../README.md) · **English** · [简体中文](ALL_CASES.zh-CN.md)
 
-**102** synced CMS cases · Last sync (UTC): `2026-12-11T08:10:39Z` · Raw JSON: [`content/cms-materials.json`](../content/cms-materials.json)
+**104** synced CMS cases · Last sync (UTC): `2026-12-11T16:01:34Z` · Raw JSON: [`content/cms-materials.json`](../content/cms-materials.json)
 
 [← Previous](ALL_CASES.md) · Page 2 of 2
 
 | # | Date | Example | Category | Variant | Author | Source |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 101 | 2026-12-09 | [暗紫色奇幻韩漫分镜](../cases/cms-4ddc9246/README.md) | Characters & Multi-Ref Consistency | `nano-banana-3` | [@viyaan_mishra](https://x.com/viyaan_mishra) | [Post](https://x.com/viyaan_mishra/status/2130378417615077425) · [R2](https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg) |
-| 102 | 2026-12-09 | [甩发人像背景移除](../cases/cms-89943a27/README.md) | Layers & Transparent PNG | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [Post](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |
+| 101 | 2026-12-09 | [荒漠停车场里的成排汽车](../cases/cms-ade3871a/README.md) | Posters & Typography | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/cb0397de-ad0f-49d5-b4c6-4c7d527b8a74.jpg) |
+| 102 | 2026-12-09 | [广场上的共享滑板车塔](../cases/cms-0e930c7a/README.md) | Posters & Typography | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [Post](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/6dd02972-4969-4fa9-baf7-fad75c290aae.jpg) |
+| 103 | 2026-12-09 | [暗紫色奇幻韩漫分镜](../cases/cms-4ddc9246/README.md) | Characters & Multi-Ref Consistency | `nano-banana-3` | [@viyaan_mishra](https://x.com/viyaan_mishra) | [Post](https://x.com/viyaan_mishra/status/2130378417615077425) · [R2](https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg) |
+| 104 | 2026-12-09 | [甩发人像背景移除](../cases/cms-89943a27/README.md) | Layers & Transparent PNG | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [Post](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |
 
 [← Previous](ALL_CASES.md) · Page 2 of 2

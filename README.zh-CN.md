@@ -14,7 +14,7 @@
 
 | 起步文本模板 | CMS 实测视觉案例 | 最近 CMS 同步 (UTC) | 首页 SSR 体积上限 | 完整索引 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 102 | `2026-12-11T08:10:39Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
+| 8 | 104 | `2026-12-11T16:01:34Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
 
 ## 按能力分类浏览
 
@@ -26,14 +26,18 @@
 | [品牌、HEX 配色与商品包装](categories/brand-hex-packaging.zh-CN.md) | 1 | 5 | 锁定 HEX 色号与字体风格的商品包装、电商静物与商业广告。 |
 | [海报设计与精准文字排版](categories/posters-typography.zh-CN.md) | 1 | 33 | 杂志封面、活动海报、多语言营销 Banner 与高精度引号文案渲染。 |
 | [信息图、UI 样机与图解](categories/infographics-diagrams.zh-CN.md) | 1 | 7 | 结合真实世界知识的科普图解、Bento 信息图、剖面图与 UI 样机。 |
-| [角色与多图参考一致性](categories/characters-consistency.zh-CN.md) | 1 | 24 | 写实人像、多参考图身份/商品一致、分镜连拍与穿搭图集。 |
+| [角色与多图参考一致性](categories/characters-consistency.zh-CN.md) | 1 | 26 | 写实人像、多参考图身份/商品一致、分镜连拍与穿搭图集。 |
 | [3D 等距与空间感知贴图](categories/3d-isometric-perception.zh-CN.md) | 1 | 7 | 等距微缩场景、三视图以及零样本 2D 分割、深度图与 3D 法线贴图。 |
 
 <a id="cms-latest"></a>
 
-## 最新实测视觉案例（102）
+## 最新实测视觉案例（104）
 
 <table>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-8ed4de78/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/ef732645-a6be-476e-8980-5ec49b8f17cf.jpg" alt="黑底彩色石榴籽" width="360" /></a><br /><strong><a href="cases/cms-8ed4de78/README.zh-CN.md">黑底彩色石榴籽</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-11 · @pratishhhhh</sub><br /><sub>color each seed with a different solid color. make everything else solid black. use flat colors only, with no grad…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-8691a6e4/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/5473667b-725a-4aa3-b3a9-466988caade1.jpg" alt="2026 独立开发者入门套装" width="360" /></a><br /><strong><a href="cases/cms-8691a6e4/README.zh-CN.md">2026 独立开发者入门套装</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-11 · @EmmaHotakainen</sub><br /><sub>solo dev starter pack 2026.</sub></td>
+</tr>
 <tr>
 <td width="50%" valign="top"><a href="cases/cms-20e8a9e1/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/482db1ba-c72a-419c-b520-a1e1cc679e70.jpg" alt="浅蓝校舍群像漫画书脊" width="360" /></a><br /><strong><a href="cases/cms-20e8a9e1/README.zh-CN.md">浅蓝校舍群像漫画书脊</a></strong><br /><sub>海报设计与精准文字排版 · 2026-12-11 · @aimikoda</sub><br /><sub>Create a book spine design based on this poster. The title is rotated 90 degrees counterclockwise, reading from bo…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-eea23fc0/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/56ce7142-b06a-4b4c-8e5d-83c26386d30d.jpg" alt="《哈姆雷特》第三幕文字肖像海报" width="360" /></a><br /><strong><a href="cases/cms-eea23fc0/README.zh-CN.md">《哈姆雷特》第三幕文字肖像海报</a></strong><br /><sub>海报设计与精准文字排版 · 2026-12-11 · @emollick</sub><br /><sub>a stunning poster for hamlet, made completely out of the text in act 3 scene 1</sub></td>
@@ -42,36 +46,32 @@
 <td width="50%" valign="top"><a href="cases/cms-b2227085/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/1f27e64e-66bc-4ec9-88f2-ecb9a186d1a7.jpg" alt="厨房里的蓝、橙、红三色香蕉" width="360" /></a><br /><strong><a href="cases/cms-b2227085/README.zh-CN.md">厨房里的蓝、橙、红三色香蕉</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-11 · @fofrAI</sub><br /><sub>a photo of 3 bananas in a kitchen, one is blue, one is orange and one is red, written on the orange one are the wo…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-b1a06490/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/afc73ae9-dc0d-4b31-9b14-64f6efc13369.jpg" alt="夕阳下的火山黑沙滩巨浪（模型对照）" width="360" /></a><br /><strong><a href="cases/cms-b1a06490/README.zh-CN.md">夕阳下的火山黑沙滩巨浪（模型对照）</a></strong><br /><sub>信息图、UI 样机与图解 · 2026-12-11 · @ZondarkAI</sub><br /><sub>An astonishing, razor-sharp 16:9 high-speed seascape photograph freezing a colossal, towering 15-meter curling oce…</sub></td>
 </tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-358b32f5/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/89ececf0-db14-44b0-832e-54a5b61b00ab.jpg" alt="暖光法式书房人像" width="360" /></a><br /><strong><a href="cases/cms-358b32f5/README.zh-CN.md">暖光法式书房人像</a></strong><br /><sub>图层拆解与透明 PNG · 2026-12-11 · @xulijian1994</sub><br /><sub>写实电影摄影，温暖精致的法式复古室内书房场景，奶油白墙面、胡桃木书桌、黄铜台灯、柔软织物与少量鲜切小花点缀，柔和暖调室内灯光，一位丰满的气质优雅的年轻中国美女坐在木质书桌前，身着米白色针织开衫，双手自然放在桌面边缘，手指舒展、姿…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-801bb2c2/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/5b110d54-b95b-4342-8dc1-8984feccddb0.jpg" alt="烫金认证徽章的超微距" width="360" /></a><br /><strong><a href="cases/cms-801bb2c2/README.zh-CN.md">烫金认证徽章的超微距</a></strong><br /><sub>3D 等距与空间感知贴图 · 2026-12-11 · @AmirMushich</sub><br /><sub>Using the attached image as the exact physical reference, capture an extreme ultra-close-up macro probe photograph…</sub></td>
-</tr>
 </table>
 
 | # | 日期 | 案例 | 分类 | 版本 | 作者 | 来源 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-11 | [浅蓝校舍群像漫画书脊](cases/cms-20e8a9e1/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/482db1ba-c72a-419c-b520-a1e1cc679e70.jpg) |
-| 2 | 2026-12-11 | [《Devil’s Crest》冰蓝漫画书脊](cases/cms-9109c150/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/a4e41842-6897-41f5-95e8-8c7c82a1978a.jpg) |
-| 3 | 2026-12-11 | [《Tank Chair》荧黄漫画书脊](cases/cms-7f93ebbd/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/9ed1cb17-5ead-4a8d-bf2b-3170788ddce9.jpg) |
-| 4 | 2026-12-11 | [粉蓝撞色群像漫画书脊](cases/cms-f9c6eb20/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/907f4505-12a9-4dff-819b-f5f4fc6d384d.jpg) |
-| 5 | 2026-12-11 | [《Ghost-Crafting Mage》紫色漫画书脊](cases/cms-f2b1563f/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/fa3557f1-72c7-4d0d-a397-0805c9d1076f.jpg) |
-| 6 | 2026-12-11 | [《The Vermilion Mask》红黑漫画书脊](cases/cms-a5001441/README.zh-CN.md) | 精准局部与多轮编辑 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/97810822-846b-4055-bf9e-5d9ef5c8cf41.jpg) |
-| 7 | 2026-12-11 | [《Dreamland》橙黄漫画书脊](cases/cms-710ada60/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/fa21efff-d153-4d13-9473-ee8f36eb8b3b.jpg) |
-| 8 | 2026-12-11 | [太空佣兵主题漫画书脊](cases/cms-d4ea25d8/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/7f761940-3c31-4fee-ba18-395f490ad9be.jpg) |
-| 9 | 2026-12-11 | [《From Far Away》紫金漫画书脊](cases/cms-13a7d7de/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/684b1708-ca77-4020-978c-c13f1847f1e6.jpg) |
-| 10 | 2026-12-11 | [《Dragon Ball Super》紫色星空漫画书脊](cases/cms-b02a772c/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/92de099b-56c2-4903-8861-8ba16b0cade4.jpg) |
-| 11 | 2026-12-11 | [深青色圆形徽章漫画书脊](cases/cms-402cb4f8/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/8a14916a-569e-4d99-bcc0-d03fe9a4c44d.jpg) |
-| 12 | 2026-12-11 | [《凶乱令嬢》紫红漫画书脊](cases/cms-18a899d0/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/ab3d26b9-f94f-49a7-8670-1d46c77fb5c9.jpg) |
-| 13 | 2026-12-11 | [《Reincarnated as a Sword》米白漫画书脊](cases/cms-669ed790/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/9ee1e40e-4928-45f8-acd0-bc6536f98b30.jpg) |
-| 14 | 2026-12-11 | [森林绿植物边框漫画书脊](cases/cms-9fc84aab/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/3e06064c-f8aa-4d56-9b0d-c0095152950e.jpg) |
-| 15 | 2026-12-11 | [《Firefly Wedding》星夜漫画书脊](cases/cms-1da72210/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/a9d83a53-42f3-4115-bc4d-38a24506abf1.jpg) |
-| 16 | 2026-12-11 | [《I’m Looking for a Zombie》亮蓝漫画书脊](cases/cms-3f453a9e/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/ae5b5a39-8d16-4130-a24b-9e81563be735.jpg) |
-| 17 | 2026-12-11 | [《Heavy Knight》银蓝漫画书脊](cases/cms-973a91e8/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/4bf51167-09d4-4e3e-8e1c-b2603738c9cc.jpg) |
-| 18 | 2026-12-11 | [《Overgeared》红黑漫画书脊](cases/cms-e4d45697/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/df9840a3-6a24-49fd-b43d-79fe60d8c430.jpg) |
-| 19 | 2026-12-11 | [《哈姆雷特》第三幕文字肖像海报](cases/cms-eea23fc0/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@emollick](https://x.com/emollick) | [原帖](https://x.com/emollick/status/2131131371724959961) · [R2](https://awesome.raphael.app/materials/56ce7142-b06a-4b4c-8e5d-83c26386d30d.jpg) |
-| 20 | 2026-12-11 | [厨房里的蓝、橙、红三色香蕉](cases/cms-b2227085/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130349299880153094) · [R2](https://awesome.raphael.app/materials/1f27e64e-66bc-4ec9-88f2-ecb9a186d1a7.jpg) |
+| 1 | 2026-12-11 | [黑底彩色石榴籽](cases/cms-8ed4de78/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@pratishhhhh](https://x.com/pratishhhhh) | [原帖](https://x.com/pratishhhhh/status/2130380879981924682) · [R2](https://awesome.raphael.app/materials/ef732645-a6be-476e-8980-5ec49b8f17cf.jpg) |
+| 2 | 2026-12-11 | [2026 独立开发者入门套装](cases/cms-8691a6e4/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@EmmaHotakainen](https://x.com/EmmaHotakainen) | [原帖](https://x.com/EmmaHotakainen/status/2130423873846084029) · [R2](https://awesome.raphael.app/materials/5473667b-725a-4aa3-b3a9-466988caade1.jpg) |
+| 3 | 2026-12-11 | [浅蓝校舍群像漫画书脊](cases/cms-20e8a9e1/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/482db1ba-c72a-419c-b520-a1e1cc679e70.jpg) |
+| 4 | 2026-12-11 | [《Devil’s Crest》冰蓝漫画书脊](cases/cms-9109c150/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/a4e41842-6897-41f5-95e8-8c7c82a1978a.jpg) |
+| 5 | 2026-12-11 | [《Tank Chair》荧黄漫画书脊](cases/cms-7f93ebbd/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/9ed1cb17-5ead-4a8d-bf2b-3170788ddce9.jpg) |
+| 6 | 2026-12-11 | [粉蓝撞色群像漫画书脊](cases/cms-f9c6eb20/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/907f4505-12a9-4dff-819b-f5f4fc6d384d.jpg) |
+| 7 | 2026-12-11 | [《Ghost-Crafting Mage》紫色漫画书脊](cases/cms-f2b1563f/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/fa3557f1-72c7-4d0d-a397-0805c9d1076f.jpg) |
+| 8 | 2026-12-11 | [《The Vermilion Mask》红黑漫画书脊](cases/cms-a5001441/README.zh-CN.md) | 精准局部与多轮编辑 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/97810822-846b-4055-bf9e-5d9ef5c8cf41.jpg) |
+| 9 | 2026-12-11 | [《Dreamland》橙黄漫画书脊](cases/cms-710ada60/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/fa21efff-d153-4d13-9473-ee8f36eb8b3b.jpg) |
+| 10 | 2026-12-11 | [太空佣兵主题漫画书脊](cases/cms-d4ea25d8/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/7f761940-3c31-4fee-ba18-395f490ad9be.jpg) |
+| 11 | 2026-12-11 | [《From Far Away》紫金漫画书脊](cases/cms-13a7d7de/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/684b1708-ca77-4020-978c-c13f1847f1e6.jpg) |
+| 12 | 2026-12-11 | [《Dragon Ball Super》紫色星空漫画书脊](cases/cms-b02a772c/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/92de099b-56c2-4903-8861-8ba16b0cade4.jpg) |
+| 13 | 2026-12-11 | [深青色圆形徽章漫画书脊](cases/cms-402cb4f8/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/8a14916a-569e-4d99-bcc0-d03fe9a4c44d.jpg) |
+| 14 | 2026-12-11 | [《凶乱令嬢》紫红漫画书脊](cases/cms-18a899d0/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/ab3d26b9-f94f-49a7-8670-1d46c77fb5c9.jpg) |
+| 15 | 2026-12-11 | [《Reincarnated as a Sword》米白漫画书脊](cases/cms-669ed790/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/9ee1e40e-4928-45f8-acd0-bc6536f98b30.jpg) |
+| 16 | 2026-12-11 | [森林绿植物边框漫画书脊](cases/cms-9fc84aab/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/3e06064c-f8aa-4d56-9b0d-c0095152950e.jpg) |
+| 17 | 2026-12-11 | [《Firefly Wedding》星夜漫画书脊](cases/cms-1da72210/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/a9d83a53-42f3-4115-bc4d-38a24506abf1.jpg) |
+| 18 | 2026-12-11 | [《I’m Looking for a Zombie》亮蓝漫画书脊](cases/cms-3f453a9e/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/ae5b5a39-8d16-4130-a24b-9e81563be735.jpg) |
+| 19 | 2026-12-11 | [《Heavy Knight》银蓝漫画书脊](cases/cms-973a91e8/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/4bf51167-09d4-4e3e-8e1c-b2603738c9cc.jpg) |
+| 20 | 2026-12-11 | [《Overgeared》红黑漫画书脊](cases/cms-e4d45697/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/df9840a3-6a24-49fd-b43d-79fe60d8c430.jpg) |
 
-为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 102 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
+为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 104 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
 
 ## Nano Banana 3 提示词编写指南（Prompting Guide）
 
