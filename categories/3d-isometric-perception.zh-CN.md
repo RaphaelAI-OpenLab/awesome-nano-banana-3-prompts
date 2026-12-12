@@ -18,14 +18,15 @@ From [Reference Image 1: street-level architectural photo], output a strictly pi
 
 > 纯文本起步模板，用于 Nano Banana 3 的提示词驱动视觉感知能力；可将法线贴图替换为灰度深度图或 2D 实例分割掩码。
 
-## CMS 实测视觉案例（共 7 条）
+## CMS 实测视觉案例（共 8 条）
 
 | # | 日期 | 案例 | 版本 | 作者 | 来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-11 | [烫金认证徽章的超微距](../cases/cms-801bb2c2/README.zh-CN.md) | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130392134268203493) · [R2](https://awesome.raphael.app/materials/5b110d54-b95b-4342-8dc1-8984feccddb0.jpg) |
-| 2 | 2026-12-10 | [森林巨型手机上的微缩人物（短发）](../cases/cms-1c47594a/README.zh-CN.md) | `nano-banana-3` | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2130369406140391540) · [R2](https://awesome.raphael.app/materials/b525aa08-079c-4838-ada5-2a70bd472e23.jpg) |
-| 3 | 2026-12-10 | [森林巨型手机上的微缩人物（长发）](../cases/cms-ea8448f7/README.zh-CN.md) | `nano-banana-3` | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2130369406140391540) · [R2](https://awesome.raphael.app/materials/993f45d8-e1b9-480b-bec0-04f671590b48.jpg) |
-| 4 | 2026-12-10 | [反转深度图生成的峡谷地貌](../cases/cms-28bd64a2/README.zh-CN.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130455749734363175) · [R2](https://awesome.raphael.app/materials/3605dd47-d706-4c44-b259-31b6b2654c4b.jpg) |
-| 5 | 2026-12-09 | [秦淮灯影建筑海报](../cases/cms-17fe824f/README.zh-CN.md) | `nano-banana-3` | [@jixinzi](https://x.com/jixinzi) | [原帖](https://x.com/jixinzi/status/2130537025724142051) · [R2](https://awesome.raphael.app/materials/11d2681a-0d40-4ba5-bd8a-8bc3fb6d442a.jpg) |
-| 6 | 2026-12-09 | [湖畔古塔建筑海报](../cases/cms-f6fa7220/README.zh-CN.md) | `nano-banana-3` | [@jixinzi](https://x.com/jixinzi) | [原帖](https://x.com/jixinzi/status/2130537025724142051) · [R2](https://awesome.raphael.app/materials/0dc336d2-12a4-495f-b462-68437813ad5e.jpg) |
-| 7 | 2026-12-09 | [上海天际线建筑海报](../cases/cms-c3da4efb/README.zh-CN.md) | `nano-banana-3` | [@jixinzi](https://x.com/jixinzi) | [原帖](https://x.com/jixinzi/status/2130537025724142051) · [R2](https://awesome.raphael.app/materials/5282feb5-88e6-4494-89f9-f04f3553246e.png) |
+| 1 | 2026-12-12 | [金色斜阳下的近距离自拍](../cases/cms-66e7e925/README.zh-CN.md) | `nano-banana-3` | [@kaanakz](https://x.com/kaanakz) | [原帖](https://x.com/kaanakz/status/2130415468095955172) · [R2](https://awesome.raphael.app/materials/79fb24a6-610d-4207-b753-9ef5f0020384.jpg) |
+| 2 | 2026-12-11 | [烫金认证徽章的超微距](../cases/cms-801bb2c2/README.zh-CN.md) | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130392134268203493) · [R2](https://awesome.raphael.app/materials/5b110d54-b95b-4342-8dc1-8984feccddb0.jpg) |
+| 3 | 2026-12-10 | [森林巨型手机上的微缩人物（短发）](../cases/cms-1c47594a/README.zh-CN.md) | `nano-banana-3` | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2130369406140391540) · [R2](https://awesome.raphael.app/materials/b525aa08-079c-4838-ada5-2a70bd472e23.jpg) |
+| 4 | 2026-12-10 | [森林巨型手机上的微缩人物（长发）](../cases/cms-ea8448f7/README.zh-CN.md) | `nano-banana-3` | [@MrDasCreates](https://x.com/MrDasCreates) | [原帖](https://x.com/MrDasCreates/status/2130369406140391540) · [R2](https://awesome.raphael.app/materials/993f45d8-e1b9-480b-bec0-04f671590b48.jpg) |
+| 5 | 2026-12-10 | [反转深度图生成的峡谷地貌](../cases/cms-28bd64a2/README.zh-CN.md) | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130455749734363175) · [R2](https://awesome.raphael.app/materials/3605dd47-d706-4c44-b259-31b6b2654c4b.jpg) |
+| 6 | 2026-12-09 | [秦淮灯影建筑海报](../cases/cms-17fe824f/README.zh-CN.md) | `nano-banana-3` | [@jixinzi](https://x.com/jixinzi) | [原帖](https://x.com/jixinzi/status/2130537025724142051) · [R2](https://awesome.raphael.app/materials/11d2681a-0d40-4ba5-bd8a-8bc3fb6d442a.jpg) |
+| 7 | 2026-12-09 | [湖畔古塔建筑海报](../cases/cms-f6fa7220/README.zh-CN.md) | `nano-banana-3` | [@jixinzi](https://x.com/jixinzi) | [原帖](https://x.com/jixinzi/status/2130537025724142051) · [R2](https://awesome.raphael.app/materials/0dc336d2-12a4-495f-b462-68437813ad5e.jpg) |
+| 8 | 2026-12-09 | [上海天际线建筑海报](../cases/cms-c3da4efb/README.zh-CN.md) | `nano-banana-3` | [@jixinzi](https://x.com/jixinzi) | [原帖](https://x.com/jixinzi/status/2130537025724142051) · [R2](https://awesome.raphael.app/materials/5282feb5-88e6-4494-89f9-f04f3553246e.png) |
