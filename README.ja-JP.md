@@ -14,64 +14,64 @@
 
 | テキストテンプレート | CMS 同期事例 | 最終同期 (UTC) | README 上限 (SSR) | 全件一覧 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 109 | `2026-12-12T00:01:34Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
+| 8 | 117 | `2026-12-12T01:48:24Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
 
 ## カテゴリ別に探す
 
 | カテゴリ | テンプレート | 同期事例 | 主な内容 |
 | --- | ---: | ---: | --- |
 | [レイヤー分解・透過 PNG](categories/layers-transparent-png.md) | 1 | 20 | レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。 |
-| [編集可能 SVG・デザイン素材](categories/svg-design-assets.md) | 1 | 6 | API 経由の編集可能テキスト付き SVG、ベクターアイコン、ロゴ素材。 |
+| [編集可能 SVG・デザイン素材](categories/svg-design-assets.md) | 1 | 7 | API 経由の編集可能テキスト付き SVG、ベクターアイコン、ロゴ素材。 |
 | [高精度・マルチターン編集](categories/precision-editing.md) | 1 | 2 | 特定オブジェクト置換、リライティング、変更禁止句を使った反復編集。 |
 | [ブランド・HEX 指定・商品撮影](categories/brand-hex-packaging.md) | 1 | 5 | HEX カラー・フォント指定を活用したパッケージ、EC 商品写真、広告。 |
 | [ポスター・文字表現](categories/posters-typography.md) | 1 | 35 | 雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。 |
-| [インフォグラフィック・UI・図解](categories/infographics-diagrams.md) | 1 | 8 | 図解・解説インフォグラフィック、Bento レイアウト、断面図、UI モック。 |
-| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 26 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
+| [インフォグラフィック・UI・図解](categories/infographics-diagrams.md) | 1 | 9 | 図解・解説インフォグラフィック、Bento レイアウト、断面図、UI モック。 |
+| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 32 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
 | [3D・アイソメトリック・空間マップ](categories/3d-isometric-perception.md) | 1 | 7 | アイソメトリック表現、三面図、セグメンテーション・深度・法線マップ。 |
 
 <a id="cms-latest"></a>
 
-## 最新の同期ビジュアル事例（109）
+## 最新の同期ビジュアル事例（117）
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-f6a0b17b/README.md"><img src="https://awesome.raphael.app/materials/fbd8863f-d8b8-4b7c-ac8f-3ac04c9bd744.jpg" alt="金色逆光下伸手的装甲人物（模型对照）" width="360" /></a><br /><strong><a href="cases/cms-f6a0b17b/README.md">金色逆光下伸手的装甲人物（模型对照）</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-12 · @ZondarkAI</sub><br /><sub>1980s epic cinema still shot on 35mm Kodak film, extreme low-angle upward shot of Elon Musk gazing down with seren…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-4eb101dd/README.md"><img src="https://awesome.raphael.app/materials/a3747d92-fc3f-4411-bd87-3bc837060750.jpg" alt="蓝釉陶瓷杯三场景商品图" width="360" /></a><br /><strong><a href="cases/cms-4eb101dd/README.md">蓝釉陶瓷杯三场景商品图</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-11 · @TeslaFanNewsX</sub><br /><sub>Cut out my product, transparent background. Then 3 shots: white studio, oak table, window light. Keep the product…</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="cases/cms-c399ace8/README.md"><img src="https://awesome.raphael.app/materials/cb767d6a-5612-46d5-81ee-ed7cdd22798b.jpg" alt="办公室对话的 180 度反打镜头" width="360" /></a><br /><strong><a href="cases/cms-c399ace8/README.md">办公室对话的 180 度反打镜头</a></strong><br /><sub>インフォグラフィック・UI・図解 · 2026-12-11 · @ThePromptGeek</sub><br /><sub>create a reverse shot looking at the woman in image2 keeping the 180 continuity line rule in place. Make sure the…</sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="cases/cms-01709bfd/README.md"><img src="https://awesome.raphael.app/materials/f6cfb915-cd80-4cbb-b7ef-c9dfc9fed32b.jpg" alt="云海中的巨型香蕉海报" width="360" /></a><br /><strong><a href="cases/cms-01709bfd/README.md">云海中的巨型香蕉海报</a></strong><br /><sub>ポスター・文字表現 · 2026-12-11 · @SUPARLUXI</sub><br /><sub>生成一张 Nano Banana 3的介绍图，要求文字采用中文，再生成两张你最满意的海报。</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-8ed4de78/README.md"><img src="https://awesome.raphael.app/materials/ef732645-a6be-476e-8980-5ec49b8f17cf.jpg" alt="黑底彩色石榴籽" width="360" /></a><br /><strong><a href="cases/cms-8ed4de78/README.md">黑底彩色石榴籽</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-11 · @pratishhhhh</sub><br /><sub>color each seed with a different solid color. make everything else solid black. use flat colors only, with no grad…</sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-8ed4de78/README.md"><img src="https://awesome.raphael.app/materials/ef732645-a6be-476e-8980-5ec49b8f17cf.jpg" alt="黑底彩色石榴籽" width="360" /></a><br /><strong><a href="cases/cms-8ed4de78/README.md">黑底彩色石榴籽</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-11 · @pratishhhhh</sub><br /><sub>color each seed with a different solid color. make everything else solid black. use flat colors only, with no grad…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-8691a6e4/README.md"><img src="https://awesome.raphael.app/materials/5473667b-725a-4aa3-b3a9-466988caade1.jpg" alt="2026 独立开发者入门套装" width="360" /></a><br /><strong><a href="cases/cms-8691a6e4/README.md">2026 独立开发者入门套装</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-11 · @EmmaHotakainen</sub><br /><sub>solo dev starter pack 2026.</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-20e8a9e1/README.md"><img src="https://awesome.raphael.app/materials/482db1ba-c72a-419c-b520-a1e1cc679e70.jpg" alt="浅蓝校舍群像漫画书脊" width="360" /></a><br /><strong><a href="cases/cms-20e8a9e1/README.md">浅蓝校舍群像漫画书脊</a></strong><br /><sub>ポスター・文字表現 · 2026-12-11 · @aimikoda</sub><br /><sub>Create a book spine design based on this poster. The title is rotated 90 degrees counterclockwise, reading from bo…</sub></td>
 </tr>
 </table>
 
 | # | 日付 | 事例 | カテゴリ | モデル | 作成者 | 出典 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-11 | [蓝釉陶瓷杯三场景商品图](cases/cms-4eb101dd/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@TeslaFanNewsX](https://x.com/TeslaFanNewsX) | [投稿](https://x.com/TeslaFanNewsX/status/2130353009989234771) · [R2](https://awesome.raphael.app/materials/a3747d92-fc3f-4411-bd87-3bc837060750.jpg) |
-| 2 | 2026-12-11 | [办公室对话的 180 度反打镜头](cases/cms-c399ace8/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@ThePromptGeek](https://x.com/ThePromptGeek) | [投稿](https://x.com/ThePromptGeek/status/2130370182401184136) · [R2](https://awesome.raphael.app/materials/cb767d6a-5612-46d5-81ee-ed7cdd22798b.jpg) |
-| 3 | 2026-12-11 | [云海中的巨型香蕉海报](cases/cms-01709bfd/README.md) | ポスター・文字表現 | `nano-banana-3` | [@SUPARLUXI](https://x.com/SUPARLUXI) | [投稿](https://x.com/SUPARLUXI/status/2130370260339675551) · [R2](https://awesome.raphael.app/materials/f6cfb915-cd80-4cbb-b7ef-c9dfc9fed32b.jpg) |
-| 4 | 2026-12-11 | [金色香蕉图层海报](cases/cms-31a7e38e/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@SUPARLUXI](https://x.com/SUPARLUXI) | [投稿](https://x.com/SUPARLUXI/status/2130370260339675551) · [R2](https://awesome.raphael.app/materials/2174cdf5-bf84-4561-b47c-693f8b799ae3.jpg) |
-| 5 | 2026-12-11 | [Nano Banana 3 中文功能介绍图](cases/cms-b46f7030/README.md) | ポスター・文字表現 | `nano-banana-3` | [@SUPARLUXI](https://x.com/SUPARLUXI) | [投稿](https://x.com/SUPARLUXI/status/2130370260339675551) · [R2](https://awesome.raphael.app/materials/19ab3104-a9c5-442d-8dbf-9e52c379b19f.jpg) |
-| 6 | 2026-12-11 | [黑底彩色石榴籽](cases/cms-8ed4de78/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@pratishhhhh](https://x.com/pratishhhhh) | [投稿](https://x.com/pratishhhhh/status/2130380879981924682) · [R2](https://awesome.raphael.app/materials/ef732645-a6be-476e-8980-5ec49b8f17cf.jpg) |
-| 7 | 2026-12-11 | [2026 独立开发者入门套装](cases/cms-8691a6e4/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@EmmaHotakainen](https://x.com/EmmaHotakainen) | [投稿](https://x.com/EmmaHotakainen/status/2130423873846084029) · [R2](https://awesome.raphael.app/materials/5473667b-725a-4aa3-b3a9-466988caade1.jpg) |
-| 8 | 2026-12-11 | [浅蓝校舍群像漫画书脊](cases/cms-20e8a9e1/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/482db1ba-c72a-419c-b520-a1e1cc679e70.jpg) |
-| 9 | 2026-12-11 | [《Devil’s Crest》冰蓝漫画书脊](cases/cms-9109c150/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/a4e41842-6897-41f5-95e8-8c7c82a1978a.jpg) |
-| 10 | 2026-12-11 | [《Tank Chair》荧黄漫画书脊](cases/cms-7f93ebbd/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/9ed1cb17-5ead-4a8d-bf2b-3170788ddce9.jpg) |
-| 11 | 2026-12-11 | [粉蓝撞色群像漫画书脊](cases/cms-f9c6eb20/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/907f4505-12a9-4dff-819b-f5f4fc6d384d.jpg) |
-| 12 | 2026-12-11 | [《Ghost-Crafting Mage》紫色漫画书脊](cases/cms-f2b1563f/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/fa3557f1-72c7-4d0d-a397-0805c9d1076f.jpg) |
-| 13 | 2026-12-11 | [《The Vermilion Mask》红黑漫画书脊](cases/cms-a5001441/README.md) | 高精度・マルチターン編集 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/97810822-846b-4055-bf9e-5d9ef5c8cf41.jpg) |
-| 14 | 2026-12-11 | [《Dreamland》橙黄漫画书脊](cases/cms-710ada60/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/fa21efff-d153-4d13-9473-ee8f36eb8b3b.jpg) |
-| 15 | 2026-12-11 | [太空佣兵主题漫画书脊](cases/cms-d4ea25d8/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/7f761940-3c31-4fee-ba18-395f490ad9be.jpg) |
-| 16 | 2026-12-11 | [《From Far Away》紫金漫画书脊](cases/cms-13a7d7de/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/684b1708-ca77-4020-978c-c13f1847f1e6.jpg) |
-| 17 | 2026-12-11 | [《Dragon Ball Super》紫色星空漫画书脊](cases/cms-b02a772c/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/92de099b-56c2-4903-8861-8ba16b0cade4.jpg) |
-| 18 | 2026-12-11 | [深青色圆形徽章漫画书脊](cases/cms-402cb4f8/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/8a14916a-569e-4d99-bcc0-d03fe9a4c44d.jpg) |
-| 19 | 2026-12-11 | [《凶乱令嬢》紫红漫画书脊](cases/cms-18a899d0/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/ab3d26b9-f94f-49a7-8670-1d46c77fb5c9.jpg) |
-| 20 | 2026-12-11 | [《Reincarnated as a Sword》米白漫画书脊](cases/cms-669ed790/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/9ee1e40e-4928-45f8-acd0-bc6536f98b30.jpg) |
+| 1 | 2026-12-12 | [金色逆光下伸手的装甲人物（模型对照）](cases/cms-f6a0b17b/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/fbd8863f-d8b8-4b7c-ac8f-3ac04c9bd744.jpg) |
+| 2 | 2026-12-12 | [液态铬装甲的暗色电影肖像（模型对照）](cases/cms-9bc0927f/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/c1d9ced8-3222-4bf4-b0be-34d7d8cb96b2.jpg) |
+| 3 | 2026-12-12 | [暗光中的黑曜石装甲肖像（模型对照）](cases/cms-9a899422/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/46c05679-7bb7-457e-a3cf-e0d01219364e.jpg) |
+| 4 | 2026-12-12 | [欧式图书室里的烛光晚宴（模型对照）](cases/cms-6eb0e8be/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/526442ca-3eac-485f-a703-0cbd5b1c1620.jpg) |
+| 5 | 2026-12-12 | [冰岛冰川潟湖上空的黑洞（模型对照）](cases/cms-8dc7b8c0/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/bd4a28c1-cee1-4a22-b1ed-1fef2b85fc0d.jpg) |
+| 6 | 2026-12-12 | [从近地轨道俯瞰地球切面（模型对照）](cases/cms-f477b97e/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/85ca468b-1db2-414b-948e-2e9993487bfa.jpg) |
+| 7 | 2026-12-12 | [纳米布沙丘上的巨型自然奇观（模型对照）](cases/cms-fd32eb58/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/468044cc-552c-42a2-8ead-6662fe5fcc9d.jpg) |
+| 8 | 2026-12-12 | [暴雨后高架公路上的高速星球（模型对照）](cases/cms-fc2463ff/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/52ab964c-7d51-480c-a9fa-35bf8691f4b7.jpg) |
+| 9 | 2026-12-11 | [蓝釉陶瓷杯三场景商品图](cases/cms-4eb101dd/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@TeslaFanNewsX](https://x.com/TeslaFanNewsX) | [投稿](https://x.com/TeslaFanNewsX/status/2130353009989234771) · [R2](https://awesome.raphael.app/materials/a3747d92-fc3f-4411-bd87-3bc837060750.jpg) |
+| 10 | 2026-12-11 | [办公室对话的 180 度反打镜头](cases/cms-c399ace8/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@ThePromptGeek](https://x.com/ThePromptGeek) | [投稿](https://x.com/ThePromptGeek/status/2130370182401184136) · [R2](https://awesome.raphael.app/materials/cb767d6a-5612-46d5-81ee-ed7cdd22798b.jpg) |
+| 11 | 2026-12-11 | [云海中的巨型香蕉海报](cases/cms-01709bfd/README.md) | ポスター・文字表現 | `nano-banana-3` | [@SUPARLUXI](https://x.com/SUPARLUXI) | [投稿](https://x.com/SUPARLUXI/status/2130370260339675551) · [R2](https://awesome.raphael.app/materials/f6cfb915-cd80-4cbb-b7ef-c9dfc9fed32b.jpg) |
+| 12 | 2026-12-11 | [金色香蕉图层海报](cases/cms-31a7e38e/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@SUPARLUXI](https://x.com/SUPARLUXI) | [投稿](https://x.com/SUPARLUXI/status/2130370260339675551) · [R2](https://awesome.raphael.app/materials/2174cdf5-bf84-4561-b47c-693f8b799ae3.jpg) |
+| 13 | 2026-12-11 | [Nano Banana 3 中文功能介绍图](cases/cms-b46f7030/README.md) | ポスター・文字表現 | `nano-banana-3` | [@SUPARLUXI](https://x.com/SUPARLUXI) | [投稿](https://x.com/SUPARLUXI/status/2130370260339675551) · [R2](https://awesome.raphael.app/materials/19ab3104-a9c5-442d-8dbf-9e52c379b19f.jpg) |
+| 14 | 2026-12-11 | [黑底彩色石榴籽](cases/cms-8ed4de78/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@pratishhhhh](https://x.com/pratishhhhh) | [投稿](https://x.com/pratishhhhh/status/2130380879981924682) · [R2](https://awesome.raphael.app/materials/ef732645-a6be-476e-8980-5ec49b8f17cf.jpg) |
+| 15 | 2026-12-11 | [2026 独立开发者入门套装](cases/cms-8691a6e4/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@EmmaHotakainen](https://x.com/EmmaHotakainen) | [投稿](https://x.com/EmmaHotakainen/status/2130423873846084029) · [R2](https://awesome.raphael.app/materials/5473667b-725a-4aa3-b3a9-466988caade1.jpg) |
+| 16 | 2026-12-11 | [浅蓝校舍群像漫画书脊](cases/cms-20e8a9e1/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/482db1ba-c72a-419c-b520-a1e1cc679e70.jpg) |
+| 17 | 2026-12-11 | [《Devil’s Crest》冰蓝漫画书脊](cases/cms-9109c150/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/a4e41842-6897-41f5-95e8-8c7c82a1978a.jpg) |
+| 18 | 2026-12-11 | [《Tank Chair》荧黄漫画书脊](cases/cms-7f93ebbd/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/9ed1cb17-5ead-4a8d-bf2b-3170788ddce9.jpg) |
+| 19 | 2026-12-11 | [粉蓝撞色群像漫画书脊](cases/cms-f9c6eb20/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/907f4505-12a9-4dff-819b-f5f4fc6d384d.jpg) |
+| 20 | 2026-12-11 | [《Ghost-Crafting Mage》紫色漫画书脊](cases/cms-f2b1563f/README.md) | ポスター・文字表現 | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [投稿](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/fa3557f1-72c7-4d0d-a397-0805c9d1076f.jpg) |
 
-GitHub SSR 維持のため最新 20 / 109 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
+GitHub SSR 維持のため最新 20 / 117 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
 
 ## Nano Banana 3 プロンプト作成ガイド（Prompting Guide）
 
