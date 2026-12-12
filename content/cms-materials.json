@@ -2,9 +2,32 @@
   "collection": "nano_banana_3_materials",
   "cms_base_url": "https://raphael-cms.colorepistle.com",
   "media_base_url": "https://awesome.raphael.app/materials/",
-  "synced_at": "2026-12-12T16:01:31Z",
-  "total_cms_records": 127,
+  "synced_at": "2026-12-12T19:58:13Z",
+  "total_cms_records": 128,
   "items": [
+    {
+      "id": "cms-9dceb475",
+      "cms_id": "9dceb475-a94a-4e0a-a589-14cc032acc87",
+      "model_variant": "nano-banana-3",
+      "title": "白金薄纱与玫瑰花瓣的复古插画",
+      "prompt": "The head, face, and hair of the person in the uploaded reference image in a stunning airbrushed illustration in the classic mid-century pin-up style of Alberto Vargas, featuring glamorous 1940s-1950s beauty, posed in a playful contrapposto with a cocked hip. Diaphanous sheer white-and-gold robes cling teasingly to her voluptuous curves, with strategic draping highlighting an idealized hourglass figure and radiant skin. Sultry yet innocent expression with parted lips and come-hither eyes, warm Hollywood glamour lighting. Rich creamy ivories, golds, and soft pinks with flawless smooth gradients. Floating hearts and rose petals blend grace with playful, flirtatious allure in the iconic Vargas tradition.",
+      "category": "svg-design-assets",
+      "tags": [
+        "插画",
+        "参考图编辑",
+        "复古"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/b0d42898-1476-410a-a23a-983a76ef8fd6.jpg",
+      "r2_object_key": "materials/b0d42898-1476-410a-a23a-983a76ef8fd6.jpg",
+      "author": "@RockGrokAI",
+      "author_url": "https://x.com/RockGrokAI",
+      "source_url": "https://x.com/RockGrokAI/status/2130411793990262925",
+      "source_published_at": "2026-12-08",
+      "added_at": "2026-12-12",
+      "date_created": "2026-12-12T16:10:00.567Z",
+      "status": "ready",
+      "notes": "Nano Banana 3 为作者自述，未经独立核实。收录原帖第 2 张图（生成插画）；第 1 张为提示词所述的参考图。"
+    },
     {
       "id": "cms-85b2bb91",
       "cms_id": "85b2bb91-7374-4b4a-8f7b-37091bb5b163",
