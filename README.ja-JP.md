@@ -14,64 +14,64 @@
 
 | テキストテンプレート | CMS 同期事例 | 最終同期 (UTC) | README 上限 (SSR) | 全件一覧 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 131 | `2026-12-13T00:01:47Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
+| 8 | 141 | `2026-12-13T04:01:34Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
 
 ## カテゴリ別に探す
 
 | カテゴリ | テンプレート | 同期事例 | 主な内容 |
 | --- | ---: | ---: | --- |
-| [レイヤー分解・透過 PNG](categories/layers-transparent-png.md) | 1 | 20 | レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。 |
-| [編集可能 SVG・デザイン素材](categories/svg-design-assets.md) | 1 | 9 | API 経由の編集可能テキスト付き SVG、ベクターアイコン、ロゴ素材。 |
+| [レイヤー分解・透過 PNG](categories/layers-transparent-png.md) | 1 | 23 | レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。 |
+| [編集可能 SVG・デザイン素材](categories/svg-design-assets.md) | 1 | 11 | API 経由の編集可能テキスト付き SVG、ベクターアイコン、ロゴ素材。 |
 | [高精度・マルチターン編集](categories/precision-editing.md) | 1 | 2 | 特定オブジェクト置換、リライティング、変更禁止句を使った反復編集。 |
 | [ブランド・HEX 指定・商品撮影](categories/brand-hex-packaging.md) | 1 | 5 | HEX カラー・フォント指定を活用したパッケージ、EC 商品写真、広告。 |
 | [ポスター・文字表現](categories/posters-typography.md) | 1 | 35 | 雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。 |
-| [インフォグラフィック・UI・図解](categories/infographics-diagrams.md) | 1 | 10 | 図解・解説インフォグラフィック、Bento レイアウト、断面図、UI モック。 |
+| [インフォグラフィック・UI・図解](categories/infographics-diagrams.md) | 1 | 15 | 図解・解説インフォグラフィック、Bento レイアウト、断面図、UI モック。 |
 | [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 40 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
 | [3D・アイソメトリック・空間マップ](categories/3d-isometric-perception.md) | 1 | 10 | アイソメトリック表現、三面図、セグメンテーション・深度・法線マップ。 |
 
 <a id="cms-latest"></a>
 
-## 最新の同期ビジュアル事例（131）
+## 最新の同期ビジュアル事例（141）
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-ae2c58c8/README.md"><img src="https://awesome.raphael.app/materials/798a1180-0e06-47ab-9ab0-3e733f967b0c.jpg" alt="拉丝铝外壳的桌面音频设备" width="360" /></a><br /><strong><a href="cases/cms-ae2c58c8/README.md">拉丝铝外壳的桌面音频设备</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-12 · @AmirMushich</sub><br /><sub>Studio product photograph of a real physical precision-engineered acoustic hardware instrument resting flat on a s…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-06d991c3/README.md"><img src="https://awesome.raphael.app/materials/cb449ab1-73c1-48c2-bebb-ad2d81f39f80.jpg" alt="银白模块化音频插件界面" width="360" /></a><br /><strong><a href="cases/cms-06d991c3/README.md">银白模块化音频插件界面</a></strong><br /><sub>3D・アイソメトリック・空間マップ · 2026-12-12 · @AmirMushich</sub><br /><sub>Photorealistic industrial-design UI concept for a hardware audio plugin instrument called &quot;AXIOM — Acoustic Sound…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-65d1e06f/README.md"><img src="https://awesome.raphael.app/materials/d5be990d-bb00-4798-ab7c-62c3106d5f56.jpg" alt="半透明机械虎雕塑海报" width="360" /></a><br /><strong><a href="cases/cms-65d1e06f/README.md">半透明机械虎雕塑海报</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-13 · @Motion_Viz</sub><br /><sub>SUBJECT: [YOUR ANIMAL] [1. ART DIRECTION &amp; SUBJECT INTERPRETATION] Photorealistic studio product portrait of the S…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-4d76f777/README.md"><img src="https://awesome.raphael.app/materials/0bbfeae0-be30-4db3-83b2-80c889e6607f.jpg" alt="梅西半透明机械半身像" width="360" /></a><br /><strong><a href="cases/cms-4d76f777/README.md">梅西半透明机械半身像</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-13 · @Motion_Viz</sub><br /><sub>SUBJECT: [YOUR HUMAN / CHARACTER] [1. ART DIRECTION &amp; SUBJECT INTERPRETATION] Photorealistic studio sculptural por…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-4ba06132/README.md"><img src="https://awesome.raphael.app/materials/256d2708-6cda-44c9-ba01-cbbc251cbedf.jpg" alt="金色圣诞挂球里的灰猫" width="360" /></a><br /><strong><a href="cases/cms-4ba06132/README.md">金色圣诞挂球里的灰猫</a></strong><br /><sub>3D・アイソメトリック・空間マップ · 2026-12-12 · @googlejapan</sub><br /><sub>クリスマスの夜、ダッチアングルで無造作に撮ったレトロなフィルムスナップ写真。使い捨てカメラや高感度カラーネガフィルム風の粗い粒子感、強いダイレクトフラッシュによる白飛びと深い影、温かいアンバー〜オレンジ色のハレーション、浅い被写…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-9dceb475/README.md"><img src="https://awesome.raphael.app/materials/b0d42898-1476-410a-a23a-983a76ef8fd6.jpg" alt="白金薄纱与玫瑰花瓣的复古插画" width="360" /></a><br /><strong><a href="cases/cms-9dceb475/README.md">白金薄纱与玫瑰花瓣的复古插画</a></strong><br /><sub>編集可能 SVG・デザイン素材 · 2026-12-12 · @RockGrokAI</sub><br /><sub>The head, face, and hair of the person in the uploaded reference image in a stunning airbrushed illustration in th…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-b528637c/README.md"><img src="https://awesome.raphael.app/materials/0ff61ff9-75e8-48a1-89ec-c1f42daa5219.jpg" alt="半透明机械足球鞋海报" width="360" /></a><br /><strong><a href="cases/cms-b528637c/README.md">半透明机械足球鞋海报</a></strong><br /><sub>編集可能 SVG・デザイン素材 · 2026-12-13 · @Motion_Viz</sub><br /><sub>SUBJECT: [YOUR SPORT OR ATHLETIC GEAR] [1. ART DIRECTION &amp; SUBJECT INTERPRETATION] Photorealistic studio product p…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-e1e8141d/README.md"><img src="https://awesome.raphael.app/materials/6395b2de-3842-4b41-90a5-74144c58ac05.jpg" alt="透明机身的复古 Macintosh 海报" width="360" /></a><br /><strong><a href="cases/cms-e1e8141d/README.md">透明机身的复古 Macintosh 海报</a></strong><br /><sub>編集可能 SVG・デザイン素材 · 2026-12-13 · @Motion_Viz</sub><br /><sub>SUBJECT: [YOUR BRAND] [1. ART DIRECTION &amp; SUBJECT INTERPRETATION] Photorealistic studio brand portrait showcasing…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-85b2bb91/README.md"><img src="https://awesome.raphael.app/materials/f87417a9-6292-436b-843e-4532ea491145.jpg" alt="东京复古喫茶店的奶油苏打人像" width="360" /></a><br /><strong><a href="cases/cms-85b2bb91/README.md">东京复古喫茶店的奶油苏打人像</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-12 · @halukik_0520</sub><br /><sub>東京のレトロな喫茶店で、クリームソーダを前に座ってこちらを見て微笑む20代の日本人女性。スマホで撮ったような自然なスナップ写真。縦長（3:4）。</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-70327c9c/README.md"><img src="https://awesome.raphael.app/materials/13ace30b-1b8a-49ca-86f7-fd527743b548.jpg" alt="为漫画角色可可加红围巾" width="360" /></a><br /><strong><a href="cases/cms-70327c9c/README.md">为漫画角色可可加红围巾</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-12 · @amjustadam</sub><br /><sub>Make Coco have a red scarf around her neck.</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-8c789f88/README.md"><img src="https://awesome.raphael.app/materials/fddc95c5-a67c-480a-9504-db13e2ed2465.jpg" alt="透明复古 iPhone 概念海报" width="360" /></a><br /><strong><a href="cases/cms-8c789f88/README.md">透明复古 iPhone 概念海报</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-13 · @Motion_Viz</sub><br /><sub>SUBJECT: [YOUR PRODUCT] [1. ART DIRECTION &amp; SUBJECT INTERPRETATION] Photorealistic studio product portrait of the…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-2577ecb5/README.md"><img src="https://awesome.raphael.app/materials/fdae3bcf-9792-413a-8171-97fbfc69349e.jpg" alt="绿柄不锈钢细嘴壶概念图" width="360" /></a><br /><strong><a href="cases/cms-2577ecb5/README.md">绿柄不锈钢细嘴壶概念图</a></strong><br /><sub>インフォグラフィック・UI・図解 · 2026-12-13 · @AmirMushich</sub><br /><sub>[BRAND NAME]: A high-end, glossy concept art magazine editorial photograph of a unique, unexpected functional obje…</sub></td>
 </tr>
 </table>
 
 | # | 日付 | 事例 | カテゴリ | モデル | 作成者 | 出典 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-12 | [拉丝铝外壳的桌面音频设备](cases/cms-ae2c58c8/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2131041600805433465) · [R2](https://awesome.raphael.app/materials/798a1180-0e06-47ab-9ab0-3e733f967b0c.jpg) |
-| 2 | 2026-12-12 | [银白模块化音频插件界面](cases/cms-06d991c3/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2131041596648935622) · [R2](https://awesome.raphael.app/materials/cb449ab1-73c1-48c2-bebb-ad2d81f39f80.jpg) |
-| 3 | 2026-12-12 | [金色圣诞挂球里的灰猫](cases/cms-4ba06132/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@googlejapan](https://x.com/googlejapan) | [投稿](https://x.com/googlejapan/status/2131252639505547443) · [R2](https://awesome.raphael.app/materials/256d2708-6cda-44c9-ba01-cbbc251cbedf.jpg) |
-| 4 | 2026-12-12 | [白金薄纱与玫瑰花瓣的复古插画](cases/cms-9dceb475/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@RockGrokAI](https://x.com/RockGrokAI) | [投稿](https://x.com/RockGrokAI/status/2130411793990262925) · [R2](https://awesome.raphael.app/materials/b0d42898-1476-410a-a23a-983a76ef8fd6.jpg) |
-| 5 | 2026-12-12 | [东京复古喫茶店的奶油苏打人像](cases/cms-85b2bb91/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@halukik_0520](https://x.com/halukik_0520) | [投稿](https://x.com/halukik_0520/status/2130448042172289220) · [R2](https://awesome.raphael.app/materials/f87417a9-6292-436b-843e-4532ea491145.jpg) |
-| 6 | 2026-12-12 | [为漫画角色可可加红围巾](cases/cms-70327c9c/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@amjustadam](https://x.com/amjustadam) | [投稿](https://x.com/amjustadam/status/2130504073732395145) · [R2](https://awesome.raphael.app/materials/13ace30b-1b8a-49ca-86f7-fd527743b548.jpg) |
-| 7 | 2026-12-12 | [《尖帽子的魔法工房》漫画上色](cases/cms-7489ede3/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@amjustadam](https://x.com/amjustadam) | [投稿](https://x.com/amjustadam/status/2130504063359803575) · [R2](https://awesome.raphael.app/materials/a6c27f02-cc82-495f-837b-edc204acf992.jpg) |
-| 8 | 2026-12-12 | [《尖帽子的魔法工房》旧城双页漫画](cases/cms-56b80c8b/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@amjustadam](https://x.com/amjustadam) | [投稿](https://x.com/amjustadam/status/2130504052832096673) · [R2](https://awesome.raphael.app/materials/95e35e43-0047-4db1-8b76-7db5edcb42af.jpg) |
-| 9 | 2026-12-12 | [唱片封套里的递归照片](cases/cms-1d272b6f/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [投稿](https://x.com/fofrAI/status/2130355228239122825) · [R2](https://awesome.raphael.app/materials/6ed9fcb4-673e-487b-b214-6c4acb673044.jpg) |
-| 10 | 2026-12-12 | [风暴海岸上的白甲飞行员](cases/cms-6208729c/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@tirtaVEX](https://x.com/tirtaVEX) | [投稿](https://x.com/tirtaVEX/status/2130360895830380781) · [R2](https://awesome.raphael.app/materials/9bd73334-d5a4-4264-b5a3-79e48e9720dc.jpg) |
-| 11 | 2026-12-12 | [金色斜阳下的近距离自拍](cases/cms-66e7e925/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@kaanakz](https://x.com/kaanakz) | [投稿](https://x.com/kaanakz/status/2130415468095955172) · [R2](https://awesome.raphael.app/materials/79fb24a6-610d-4207-b753-9ef5f0020384.jpg) |
-| 12 | 2026-12-12 | [蓝色登山装灰背景影棚人像](cases/cms-e7ec9586/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@RockGrokAI](https://x.com/RockGrokAI) | [投稿](https://x.com/RockGrokAI/status/2130403291700043943) · [R2](https://awesome.raphael.app/materials/b1ecc3c6-dca4-419d-b25b-defe57a30d0a.jpg) |
-| 13 | 2026-12-12 | [绿缎长裙回眸影棚人像](cases/cms-5b420227/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@RockGrokAI](https://x.com/RockGrokAI) | [投稿](https://x.com/RockGrokAI/status/2130426753428431224) · [R2](https://awesome.raphael.app/materials/52ad0eb8-f939-4f77-8442-c48587e1d12c.jpg) |
-| 14 | 2026-12-12 | [杰森角色设定海报](cases/cms-934eafe5/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@craftian_keskin](https://x.com/craftian_keskin) | [投稿](https://x.com/craftian_keskin/status/2130381902729331107) · [R2](https://awesome.raphael.app/materials/2fd03588-8d0d-4d15-9759-a05cfadc713c.jpg) |
-| 15 | 2026-12-12 | [金色逆光下伸手的装甲人物（模型对照）](cases/cms-f6a0b17b/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/fbd8863f-d8b8-4b7c-ac8f-3ac04c9bd744.jpg) |
-| 16 | 2026-12-12 | [液态铬装甲的暗色电影肖像（模型对照）](cases/cms-9bc0927f/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/c1d9ced8-3222-4bf4-b0be-34d7d8cb96b2.jpg) |
-| 17 | 2026-12-12 | [暗光中的黑曜石装甲肖像（模型对照）](cases/cms-9a899422/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/46c05679-7bb7-457e-a3cf-e0d01219364e.jpg) |
-| 18 | 2026-12-12 | [欧式图书室里的烛光晚宴（模型对照）](cases/cms-6eb0e8be/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/526442ca-3eac-485f-a703-0cbd5b1c1620.jpg) |
-| 19 | 2026-12-12 | [冰岛冰川潟湖上空的黑洞（模型对照）](cases/cms-8dc7b8c0/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/bd4a28c1-cee1-4a22-b1ed-1fef2b85fc0d.jpg) |
-| 20 | 2026-12-12 | [从近地轨道俯瞰地球切面（模型对照）](cases/cms-f477b97e/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@ZondarkAI](https://x.com/ZondarkAI) | [投稿](https://x.com/ZondarkAI/status/2130381504899666001) · [R2](https://awesome.raphael.app/materials/85ca468b-1db2-414b-948e-2e9993487bfa.jpg) |
+| 1 | 2026-12-13 | [半透明机械虎雕塑海报](cases/cms-65d1e06f/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@Motion_Viz](https://x.com/Motion_Viz) | [投稿](https://x.com/Motion_Viz/status/2130669412592333010) · [R2](https://awesome.raphael.app/materials/d5be990d-bb00-4798-ab7c-62c3106d5f56.jpg) |
+| 2 | 2026-12-13 | [梅西半透明机械半身像](cases/cms-4d76f777/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@Motion_Viz](https://x.com/Motion_Viz) | [投稿](https://x.com/Motion_Viz/status/2130669406481191152) · [R2](https://awesome.raphael.app/materials/0bbfeae0-be30-4db3-83b2-80c889e6607f.jpg) |
+| 3 | 2026-12-13 | [半透明机械足球鞋海报](cases/cms-b528637c/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@Motion_Viz](https://x.com/Motion_Viz) | [投稿](https://x.com/Motion_Viz/status/2130669400462389655) · [R2](https://awesome.raphael.app/materials/0ff61ff9-75e8-48a1-89ec-c1f42daa5219.jpg) |
+| 4 | 2026-12-13 | [透明机身的复古 Macintosh 海报](cases/cms-e1e8141d/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@Motion_Viz](https://x.com/Motion_Viz) | [投稿](https://x.com/Motion_Viz/status/2130669394430980535) · [R2](https://awesome.raphael.app/materials/6395b2de-3842-4b41-90a5-74144c58ac05.jpg) |
+| 5 | 2026-12-13 | [透明复古 iPhone 概念海报](cases/cms-8c789f88/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@Motion_Viz](https://x.com/Motion_Viz) | [投稿](https://x.com/Motion_Viz/status/2130669388659626013) · [R2](https://awesome.raphael.app/materials/fddc95c5-a67c-480a-9504-db13e2ed2465.jpg) |
+| 6 | 2026-12-13 | [绿柄不锈钢细嘴壶概念图](cases/cms-2577ecb5/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2131158061243105457) · [R2](https://awesome.raphael.app/materials/fdae3bcf-9792-413a-8171-97fbfc69349e.jpg) |
+| 7 | 2026-12-13 | [黄色绗缝外壳手持对讲机概念图](cases/cms-68fe911a/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2131158061243105457) · [R2](https://awesome.raphael.app/materials/68faba5d-2eb7-4c0f-b0d1-1034435ceb2d.jpg) |
+| 8 | 2026-12-13 | [织物与浅木外壳的银色家电概念图](cases/cms-88af6099/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2131158061243105457) · [R2](https://awesome.raphael.app/materials/ba143590-e047-484f-8638-aeca14109395.jpg) |
+| 9 | 2026-12-13 | [棕色皮革手摇磨豆机概念图](cases/cms-bef27959/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2131158061243105457) · [R2](https://awesome.raphael.app/materials/2be13d15-fbba-4f69-a469-726c83e7c1c4.jpg) |
+| 10 | 2026-12-13 | [三条纹便携音箱概念图](cases/cms-37bde64a/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2131158061243105457) · [R2](https://awesome.raphael.app/materials/dbc690f2-c69d-485d-80c2-d1aa11c8d485.jpg) |
+| 11 | 2026-12-12 | [拉丝铝外壳的桌面音频设备](cases/cms-ae2c58c8/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2131041600805433465) · [R2](https://awesome.raphael.app/materials/798a1180-0e06-47ab-9ab0-3e733f967b0c.jpg) |
+| 12 | 2026-12-12 | [银白模块化音频插件界面](cases/cms-06d991c3/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2131041596648935622) · [R2](https://awesome.raphael.app/materials/cb449ab1-73c1-48c2-bebb-ad2d81f39f80.jpg) |
+| 13 | 2026-12-12 | [金色圣诞挂球里的灰猫](cases/cms-4ba06132/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@googlejapan](https://x.com/googlejapan) | [投稿](https://x.com/googlejapan/status/2131252639505547443) · [R2](https://awesome.raphael.app/materials/256d2708-6cda-44c9-ba01-cbbc251cbedf.jpg) |
+| 14 | 2026-12-12 | [白金薄纱与玫瑰花瓣的复古插画](cases/cms-9dceb475/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@RockGrokAI](https://x.com/RockGrokAI) | [投稿](https://x.com/RockGrokAI/status/2130411793990262925) · [R2](https://awesome.raphael.app/materials/b0d42898-1476-410a-a23a-983a76ef8fd6.jpg) |
+| 15 | 2026-12-12 | [东京复古喫茶店的奶油苏打人像](cases/cms-85b2bb91/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@halukik_0520](https://x.com/halukik_0520) | [投稿](https://x.com/halukik_0520/status/2130448042172289220) · [R2](https://awesome.raphael.app/materials/f87417a9-6292-436b-843e-4532ea491145.jpg) |
+| 16 | 2026-12-12 | [为漫画角色可可加红围巾](cases/cms-70327c9c/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@amjustadam](https://x.com/amjustadam) | [投稿](https://x.com/amjustadam/status/2130504073732395145) · [R2](https://awesome.raphael.app/materials/13ace30b-1b8a-49ca-86f7-fd527743b548.jpg) |
+| 17 | 2026-12-12 | [《尖帽子的魔法工房》漫画上色](cases/cms-7489ede3/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@amjustadam](https://x.com/amjustadam) | [投稿](https://x.com/amjustadam/status/2130504063359803575) · [R2](https://awesome.raphael.app/materials/a6c27f02-cc82-495f-837b-edc204acf992.jpg) |
+| 18 | 2026-12-12 | [《尖帽子的魔法工房》旧城双页漫画](cases/cms-56b80c8b/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@amjustadam](https://x.com/amjustadam) | [投稿](https://x.com/amjustadam/status/2130504052832096673) · [R2](https://awesome.raphael.app/materials/95e35e43-0047-4db1-8b76-7db5edcb42af.jpg) |
+| 19 | 2026-12-12 | [唱片封套里的递归照片](cases/cms-1d272b6f/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [投稿](https://x.com/fofrAI/status/2130355228239122825) · [R2](https://awesome.raphael.app/materials/6ed9fcb4-673e-487b-b214-6c4acb673044.jpg) |
+| 20 | 2026-12-12 | [风暴海岸上的白甲飞行员](cases/cms-6208729c/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@tirtaVEX](https://x.com/tirtaVEX) | [投稿](https://x.com/tirtaVEX/status/2130360895830380781) · [R2](https://awesome.raphael.app/materials/9bd73334-d5a4-4264-b5a3-79e48e9720dc.jpg) |
 
-GitHub SSR 維持のため最新 20 / 131 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
+GitHub SSR 維持のため最新 20 / 141 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
 
 ## Nano Banana 3 プロンプト作成ガイド（Prompting Guide）
 
