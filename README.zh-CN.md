@@ -14,7 +14,7 @@
 
 | 起步文本模板 | CMS 实测视觉案例 | 最近 CMS 同步 (UTC) | 首页 SSR 体积上限 | 完整索引 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 163 | `2026-12-13T08:51:12Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
+| 8 | 164 | `2026-12-13T16:01:37Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
 
 ## 按能力分类浏览
 
@@ -27,51 +27,51 @@
 | [海报设计与精准文字排版](categories/posters-typography.zh-CN.md) | 1 | 35 | 杂志封面、活动海报、多语言营销 Banner 与高精度引号文案渲染。 |
 | [信息图、UI 样机与图解](categories/infographics-diagrams.zh-CN.md) | 1 | 15 | 结合真实世界知识的科普图解、Bento 信息图、剖面图与 UI 样机。 |
 | [角色与多图参考一致性](categories/characters-consistency.zh-CN.md) | 1 | 41 | 写实人像、多参考图身份/商品一致、分镜连拍与穿搭图集。 |
-| [3D 等距与空间感知贴图](categories/3d-isometric-perception.zh-CN.md) | 1 | 13 | 等距微缩场景、三视图以及零样本 2D 分割、深度图与 3D 法线贴图。 |
+| [3D 等距与空间感知贴图](categories/3d-isometric-perception.zh-CN.md) | 1 | 14 | 等距微缩场景、三视图以及零样本 2D 分割、深度图与 3D 法线贴图。 |
 
 <a id="cms-latest"></a>
 
-## 最新实测视觉案例（163）
+## 最新实测视觉案例（164）
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-7e3a881f/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/7bb39b8c-7258-46f5-b39a-9a43e46f1c25.jpg" alt="AXIOM 黑金模块化音频插件界面" width="360" /></a><br /><strong><a href="cases/cms-7e3a881f/README.zh-CN.md">AXIOM 黑金模块化音频插件界面</a></strong><br /><sub>3D 等距与空间感知贴图 · 2026-12-13 · @AmirMushich</sub><br /><sub>Photorealistic industrial-design UI concept for a modular hardware audio plugin instrument called &quot;AXIOM — Acousti…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-b4faffb4/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/31579133-b075-47c1-baba-f7e017101436.jpg" alt="红银方瓶香水设计" width="360" /></a><br /><strong><a href="cases/cms-b4faffb4/README.zh-CN.md">红银方瓶香水设计</a></strong><br /><sub>品牌、HEX 配色与商品包装 · 2026-12-13 · @ShamsAmin56</sub><br /><sub>PRODUCT NAME: [Enter Product Name] CREATIVE DIRECTION: Create an original, innovative, hyper-premium product based…</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="cases/cms-e59e2436/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/2571fb78-f2a9-4a0f-8949-c5e3edf9d121.jpg" alt="施工至观景台的东京塔" width="360" /></a><br /><strong><a href="cases/cms-e59e2436/README.zh-CN.md">施工至观景台的东京塔</a></strong><br /><sub>3D 等距与空间感知贴图 · 2026-12-13 · @Preda2005</sub><br /><sub>An architectural blueprint of the Tokyo Tower placed on a weathered wooden drafting table, with a photorealistic m…</sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="cases/cms-1b451c3e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/239086d3-698a-466f-9554-da0c9ce7cffe.jpg" alt="蓝图上的在建东京晴空塔" width="360" /></a><br /><strong><a href="cases/cms-1b451c3e/README.zh-CN.md">蓝图上的在建东京晴空塔</a></strong><br /><sub>3D 等距与空间感知贴图 · 2026-12-13 · @Preda2005</sub><br /><sub>An architectural blueprint of the Tokyo Skytree placed on a weathered wooden drafting table, with a photorealistic…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-feed8f8b/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/0c35d05b-4ac3-4c07-b84c-54e651063ac2.jpg" alt="从蓝图升起的横滨地标塔" width="360" /></a><br /><strong><a href="cases/cms-feed8f8b/README.zh-CN.md">从蓝图升起的横滨地标塔</a></strong><br /><sub>3D 等距与空间感知贴图 · 2026-12-13 · @Preda2005</sub><br /><sub>An architectural blueprint of [YOUR BUILDING] placed on a weathered wooden drafting table, with a photorealistic m…</sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-feed8f8b/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/0c35d05b-4ac3-4c07-b84c-54e651063ac2.jpg" alt="从蓝图升起的横滨地标塔" width="360" /></a><br /><strong><a href="cases/cms-feed8f8b/README.zh-CN.md">从蓝图升起的横滨地标塔</a></strong><br /><sub>3D 等距与空间感知贴图 · 2026-12-13 · @Preda2005</sub><br /><sub>An architectural blueprint of [YOUR BUILDING] placed on a weathered wooden drafting table, with a photorealistic m…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-e81d3e2e/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/96ce7931-e5f8-4d55-bac8-3d249214f5de.jpg" alt="白色球鞋九宫格广告" width="360" /></a><br /><strong><a href="cases/cms-e81d3e2e/README.zh-CN.md">白色球鞋九宫格广告</a></strong><br /><sub>可编辑 SVG 与设计素材 · 2026-12-13 · @azed_ai</sub><br /><sub>Create an exceptional high-end commercial advertising campaign presented as a perfectly aligned 3×3 grid of nine e…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-19798f9b/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/396d7a70-12bc-4bad-938e-99019df176f7.jpg" alt="复古相机镜头里的韩国宫殿" width="360" /></a><br /><strong><a href="cases/cms-19798f9b/README.zh-CN.md">复古相机镜头里的韩国宫殿</a></strong><br /><sub>可编辑 SVG 与设计素材 · 2026-12-13 · @Naiknelofar788</sub><br /><sub>Create a breathtaking, hyper-realistic cinematic travel photograph featuring a beautiful vintage professional came…</sub></td>
 </tr>
 </table>
 
 | # | 日期 | 案例 | 分类 | 版本 | 作者 | 来源 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-13 | [红银方瓶香水设计](cases/cms-b4faffb4/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/31579133-b075-47c1-baba-f7e017101436.jpg) |
-| 2 | 2026-12-13 | [冰块造型纸巾盒](cases/cms-a17759b8/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/f2a61fbd-65be-41ec-8988-e7812613a13c.jpg) |
-| 3 | 2026-12-13 | [拉链造型红皮扶手椅](cases/cms-c886ef24/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/2d2526f8-b0c2-4344-95ee-ce06fa14f829.jpg) |
-| 4 | 2026-12-13 | [悬空杯与琥珀色液流雕塑](cases/cms-954ea64d/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/0b1815db-16fb-4db7-960b-f88c3b0f8aac.jpg) |
-| 5 | 2026-12-13 | [金色内壁的裂纹蛋壳摆件](cases/cms-172094db/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/eb165974-57d4-43ac-8d9d-fbbd3c66f613.jpg) |
-| 6 | 2026-12-13 | [融化的粉色挂钟](cases/cms-8de39dbb/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/084e170e-0256-421c-ae6b-b7f6cfbe1359.jpg) |
-| 7 | 2026-12-13 | [凝固水流造型的龙头摆件](cases/cms-3c38129b/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/14f12f8b-9f22-4a5b-9c8a-eae386c7dba9.jpg) |
-| 8 | 2026-12-13 | [金色火焰雕塑灯](cases/cms-459517c3/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/05a23c42-1700-40d4-8ab4-8505412c1af3.jpg) |
-| 9 | 2026-12-13 | [融化金属底座的卷纸架](cases/cms-55b2d2b5/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/c3941b1d-3f88-42dc-a31b-668a105f2b4b.jpg) |
-| 10 | 2026-12-13 | [施工至观景台的东京塔](cases/cms-e59e2436/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@Preda2005](https://x.com/Preda2005) | [原帖](https://x.com/Preda2005/status/2130798600330649670) · [R2](https://awesome.raphael.app/materials/2571fb78-f2a9-4a0f-8949-c5e3edf9d121.jpg) |
-| 11 | 2026-12-13 | [蓝图上的在建东京晴空塔](cases/cms-1b451c3e/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@Preda2005](https://x.com/Preda2005) | [原帖](https://x.com/Preda2005/status/2130792725008249204) · [R2](https://awesome.raphael.app/materials/239086d3-698a-466f-9554-da0c9ce7cffe.jpg) |
-| 12 | 2026-12-13 | [从蓝图升起的横滨地标塔](cases/cms-feed8f8b/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@Preda2005](https://x.com/Preda2005) | [原帖](https://x.com/Preda2005/status/2130792721384431774) · [R2](https://awesome.raphael.app/materials/0c35d05b-4ac3-4c07-b84c-54e651063ac2.jpg) |
-| 13 | 2026-12-13 | [白色球鞋九宫格广告](cases/cms-e81d3e2e/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@azed_ai](https://x.com/azed_ai) | [原帖](https://x.com/azed_ai/status/2131387535943495824) · [R2](https://awesome.raphael.app/materials/96ce7931-e5f8-4d55-bac8-3d249214f5de.jpg) |
-| 14 | 2026-12-13 | [复古相机镜头里的韩国宫殿](cases/cms-19798f9b/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2130528977622311152) · [R2](https://awesome.raphael.app/materials/396d7a70-12bc-4bad-938e-99019df176f7.jpg) |
-| 15 | 2026-12-13 | [伦敦塔桥复古旅游海报](cases/cms-201feda4/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2131260492417249537) · [R2](https://awesome.raphael.app/materials/9ece9a56-d6a7-4d35-8fd7-90c6b17171b5.jpg) |
-| 16 | 2026-12-13 | [复古相机镜头里的巴塞罗那](cases/cms-e13cafaf/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2130528977622311152) · [R2](https://awesome.raphael.app/materials/8fc9322b-861f-4f97-bf48-47676034279c.jpg) |
-| 17 | 2026-12-13 | [Léman Botanics 护肤品牌九宫格](cases/cms-ec393312/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@azed_ai](https://x.com/azed_ai) | [原帖](https://x.com/azed_ai/status/2130711561324945765) · [R2](https://awesome.raphael.app/materials/85052e0e-7904-4367-857c-32a196a92f01.jpg) |
-| 18 | 2026-12-13 | [比萨斜塔复古旅游海报](cases/cms-3017fb85/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2131260492417249537) · [R2](https://awesome.raphael.app/materials/47709b5c-2435-496e-b50b-e4b3b3ff6b4e.jpg) |
-| 19 | 2026-12-13 | [地下神庙像素冒险场景](cases/cms-cda524b5/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130805762167644368) · [R2](https://awesome.raphael.app/materials/a6a72fb0-4d52-404c-875a-56d9d5fa0662.jpg) |
-| 20 | 2026-12-13 | [富士山复古旅游海报](cases/cms-9bbb1b37/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2131260492417249537) · [R2](https://awesome.raphael.app/materials/3dd720ef-2c6c-4e2b-bfac-2198ffe5ee42.jpg) |
+| 1 | 2026-12-13 | [AXIOM 黑金模块化音频插件界面](cases/cms-7e3a881f/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2131041604844585457) · [R2](https://awesome.raphael.app/materials/7bb39b8c-7258-46f5-b39a-9a43e46f1c25.jpg) |
+| 2 | 2026-12-13 | [红银方瓶香水设计](cases/cms-b4faffb4/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/31579133-b075-47c1-baba-f7e017101436.jpg) |
+| 3 | 2026-12-13 | [冰块造型纸巾盒](cases/cms-a17759b8/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/f2a61fbd-65be-41ec-8988-e7812613a13c.jpg) |
+| 4 | 2026-12-13 | [拉链造型红皮扶手椅](cases/cms-c886ef24/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/2d2526f8-b0c2-4344-95ee-ce06fa14f829.jpg) |
+| 5 | 2026-12-13 | [悬空杯与琥珀色液流雕塑](cases/cms-954ea64d/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/0b1815db-16fb-4db7-960b-f88c3b0f8aac.jpg) |
+| 6 | 2026-12-13 | [金色内壁的裂纹蛋壳摆件](cases/cms-172094db/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/eb165974-57d4-43ac-8d9d-fbbd3c66f613.jpg) |
+| 7 | 2026-12-13 | [融化的粉色挂钟](cases/cms-8de39dbb/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/084e170e-0256-421c-ae6b-b7f6cfbe1359.jpg) |
+| 8 | 2026-12-13 | [凝固水流造型的龙头摆件](cases/cms-3c38129b/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/14f12f8b-9f22-4a5b-9c8a-eae386c7dba9.jpg) |
+| 9 | 2026-12-13 | [金色火焰雕塑灯](cases/cms-459517c3/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/05a23c42-1700-40d4-8ab4-8505412c1af3.jpg) |
+| 10 | 2026-12-13 | [融化金属底座的卷纸架](cases/cms-55b2d2b5/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@ShamsAmin56](https://x.com/ShamsAmin56) | [原帖](https://x.com/ShamsAmin56/status/2131398103211331888) · [R2](https://awesome.raphael.app/materials/c3941b1d-3f88-42dc-a31b-668a105f2b4b.jpg) |
+| 11 | 2026-12-13 | [施工至观景台的东京塔](cases/cms-e59e2436/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@Preda2005](https://x.com/Preda2005) | [原帖](https://x.com/Preda2005/status/2130798600330649670) · [R2](https://awesome.raphael.app/materials/2571fb78-f2a9-4a0f-8949-c5e3edf9d121.jpg) |
+| 12 | 2026-12-13 | [蓝图上的在建东京晴空塔](cases/cms-1b451c3e/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@Preda2005](https://x.com/Preda2005) | [原帖](https://x.com/Preda2005/status/2130792725008249204) · [R2](https://awesome.raphael.app/materials/239086d3-698a-466f-9554-da0c9ce7cffe.jpg) |
+| 13 | 2026-12-13 | [从蓝图升起的横滨地标塔](cases/cms-feed8f8b/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@Preda2005](https://x.com/Preda2005) | [原帖](https://x.com/Preda2005/status/2130792721384431774) · [R2](https://awesome.raphael.app/materials/0c35d05b-4ac3-4c07-b84c-54e651063ac2.jpg) |
+| 14 | 2026-12-13 | [白色球鞋九宫格广告](cases/cms-e81d3e2e/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@azed_ai](https://x.com/azed_ai) | [原帖](https://x.com/azed_ai/status/2131387535943495824) · [R2](https://awesome.raphael.app/materials/96ce7931-e5f8-4d55-bac8-3d249214f5de.jpg) |
+| 15 | 2026-12-13 | [复古相机镜头里的韩国宫殿](cases/cms-19798f9b/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2130528977622311152) · [R2](https://awesome.raphael.app/materials/396d7a70-12bc-4bad-938e-99019df176f7.jpg) |
+| 16 | 2026-12-13 | [伦敦塔桥复古旅游海报](cases/cms-201feda4/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2131260492417249537) · [R2](https://awesome.raphael.app/materials/9ece9a56-d6a7-4d35-8fd7-90c6b17171b5.jpg) |
+| 17 | 2026-12-13 | [复古相机镜头里的巴塞罗那](cases/cms-e13cafaf/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2130528977622311152) · [R2](https://awesome.raphael.app/materials/8fc9322b-861f-4f97-bf48-47676034279c.jpg) |
+| 18 | 2026-12-13 | [Léman Botanics 护肤品牌九宫格](cases/cms-ec393312/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@azed_ai](https://x.com/azed_ai) | [原帖](https://x.com/azed_ai/status/2130711561324945765) · [R2](https://awesome.raphael.app/materials/85052e0e-7904-4367-857c-32a196a92f01.jpg) |
+| 19 | 2026-12-13 | [比萨斜塔复古旅游海报](cases/cms-3017fb85/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2131260492417249537) · [R2](https://awesome.raphael.app/materials/47709b5c-2435-496e-b50b-e4b3b3ff6b4e.jpg) |
+| 20 | 2026-12-13 | [地下神庙像素冒险场景](cases/cms-cda524b5/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130805762167644368) · [R2](https://awesome.raphael.app/materials/a6a72fb0-4d52-404c-875a-56d9d5fa0662.jpg) |
 
-为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 163 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
+为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 164 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
 
 ## Nano Banana 3 提示词编写指南（Prompting Guide）
 

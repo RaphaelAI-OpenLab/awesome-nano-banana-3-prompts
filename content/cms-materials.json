@@ -2,9 +2,31 @@
   "collection": "nano_banana_3_materials",
   "cms_base_url": "https://raphael-cms.colorepistle.com",
   "media_base_url": "https://awesome.raphael.app/materials/",
-  "synced_at": "2026-12-13T08:51:12Z",
-  "total_cms_records": 163,
+  "synced_at": "2026-12-13T16:01:37Z",
+  "total_cms_records": 164,
   "items": [
+    {
+      "id": "cms-7e3a881f",
+      "cms_id": "7e3a881f-a7b4-4ebf-aa51-d64b72ee88b7",
+      "model_variant": "nano-banana-3",
+      "title": "AXIOM 黑金模块化音频插件界面",
+      "prompt": "Photorealistic industrial-design UI concept for a modular hardware audio plugin instrument called \"AXIOM — Acoustic Sound Instrument\".\nStrictly orthographic 90-degree top-down flat-lay view, zero perspective distortion, perfectly parallel horizontal and vertical edges, landscape 4:3 rectangular device centered on a clean neutral-grey studio backdrop.\nInspired by boutique modular synthesizers (Rtt-01 / Teenage Engineering): matte obsidian-black bead-blasted anodized aluminum interlocking blocks with crisp chamfered edges and tiny dark Torx corner screws, contrasted by vibrant saffron-amber anodized metal modular accent blocks.\nLayout:\nUpper-left & center: large flush glossy jet-black OLED screen with minimal amber-gold graphics: top zone shows \"AXIOM\", \"LOCAL\" amber dot, and terminal prompt \"Dry metal impact with a short dusty tail\"; main screen area shows a crisp glowing amber-orange spectrogram heatmap with thin hairline grid and \"1.10 s\" readout.\nRight vertical column of matte-black sculpted keys: recessed concave circular buttons with crisp white icons for \"PLAY\" (amber triangle), \"A/B\", and \"WAV\".\nBottom modular deck: left saffron-amber anodized metal block holding a large matte-black-topped knurled trigger dial/button labeled \"GENERATE\" with a glowing amber LED; adjacent saffron-amber tactile pad for preset switching (\"CLICK / IMPACT / TEXTURE\"); three matte-black modular blocks with precision dark-anodized knurled rotary knobs with amber indicator lines labeled \"LENGTH\", \"GAIN\", \"SPACE\".\nSoft diffused studio lighting from top-left, tactile concave wells, satin anodized sheen, iconic boutique synth product photography.",
+      "category": "3d-isometric-perception",
+      "tags": [
+        "界面设计",
+        "音频插件"
+      ],
+      "image_url": "https://awesome.raphael.app/materials/7bb39b8c-7258-46f5-b39a-9a43e46f1c25.jpg",
+      "r2_object_key": "materials/7bb39b8c-7258-46f5-b39a-9a43e46f1c25.jpg",
+      "author": "@AmirMushich",
+      "author_url": "https://x.com/AmirMushich",
+      "source_url": "https://x.com/AmirMushich/status/2131041604844585457",
+      "source_published_at": "2026-12-10",
+      "added_at": "2026-12-13",
+      "date_created": "2026-12-13T12:05:19.831Z",
+      "status": "ready",
+      "notes": "Google Nano Banana 3 为作者自述，未经独立核实。图片和完整提示词均出自作者的 Prompt 3 回复：https://x.com/AmirMushich/status/2131041604844585457 。作者在主帖说明该组设计的模型：https://x.com/AmirMushich/status/2131041592395911545 。"
+    },
     {
       "id": "cms-b4faffb4",
       "cms_id": "b4faffb4-11dc-4a6f-a2d6-e80dc2713040",
