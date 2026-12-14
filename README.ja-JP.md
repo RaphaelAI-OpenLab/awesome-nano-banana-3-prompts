@@ -14,7 +14,7 @@
 
 | テキストテンプレート | CMS 同期事例 | 最終同期 (UTC) | README 上限 (SSR) | 全件一覧 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 185 | `2026-12-14T16:01:45Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
+| 8 | 186 | `2026-12-14T20:01:33Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
 
 ## カテゴリ別に探す
 
@@ -26,52 +26,52 @@
 | [ブランド・HEX 指定・商品撮影](categories/brand-hex-packaging.md) | 1 | 18 | HEX カラー・フォント指定を活用したパッケージ、EC 商品写真、広告。 |
 | [ポスター・文字表現](categories/posters-typography.md) | 1 | 37 | 雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。 |
 | [インフォグラフィック・UI・図解](categories/infographics-diagrams.md) | 1 | 15 | 図解・解説インフォグラフィック、Bento レイアウト、断面図、UI モック。 |
-| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 45 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
+| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 46 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
 | [3D・アイソメトリック・空間マップ](categories/3d-isometric-perception.md) | 1 | 15 | アイソメトリック表現、三面図、セグメンテーション・深度・法線マップ。 |
 
 <a id="cms-latest"></a>
 
-## 最新の同期ビジュアル事例（185）
+## 最新の同期ビジュアル事例（186）
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-fa9daaec/README.md"><img src="https://awesome.raphael.app/materials/91c693b9-269d-4e4a-84f9-5ffef1c5bb9a.jpg" alt="粉裙女子与黑猫的古典肖像" width="360" /></a><br /><strong><a href="cases/cms-fa9daaec/README.md">粉裙女子与黑猫的古典肖像</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-14 · @AIwithkhan</sub><br /><sub>A captivating portrait of a young woman with short, sleek black hair and a straight fringe, looking directly at th…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-eb648096/README.md"><img src="https://awesome.raphael.app/materials/08a20739-b7dc-43a0-89c1-d2db973b4afa.jpg" alt="夜海灯塔复古丝网版画" width="360" /></a><br /><strong><a href="cases/cms-eb648096/README.md">夜海灯塔复古丝网版画</a></strong><br /><sub>ポスター・文字表現 · 2026-12-14 · @hakmgpt</sub><br /><sub>A spectacular vintage screen-print illustration of a tall colorful lighthouse standing alone on a dark rocky islan…</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="cases/cms-f0f16abe/README.md"><img src="https://awesome.raphael.app/materials/295239b4-6039-4e94-8709-5808f63d2d2e.jpg" alt="《沙丘》浮世绘复古电影海报" width="360" /></a><br /><strong><a href="cases/cms-f0f16abe/README.md">《沙丘》浮世绘复古电影海报</a></strong><br /><sub>ポスター・文字表現 · 2026-12-14 · @michaelrabone</sub><br /><sub>Dune movie poster in ukiyo-e cuphead 1920s vintage cartoon style</sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="cases/cms-9dee96ac/README.md"><img src="https://awesome.raphael.app/materials/0b80ee39-1577-451d-bdb7-fe28d08dc78d.jpg" alt="Vayen 滑雪时尚广告·双手扶帽" width="360" /></a><br /><strong><a href="cases/cms-9dee96ac/README.md">Vayen 滑雪时尚广告·双手扶帽</a></strong><br /><sub>ブランド・HEX 指定・商品撮影 · 2026-12-14 · @Ziha_ai</sub><br /><sub>Create an ultra-realistic luxury winter fashion beauty campaign featuring a young adult woman with fair skin, deli…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-0b28abd0/README.md"><img src="https://awesome.raphael.app/materials/683b7c58-b685-40cd-8108-d21c964ad48b.jpg" alt="广角直闪抓拍·跃起的虎斑猫" width="360" /></a><br /><strong><a href="cases/cms-0b28abd0/README.md">广角直闪抓拍·跃起的虎斑猫</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-14 · @VibeEverything</sub><br /><sub>A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward toward t…</sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-0b28abd0/README.md"><img src="https://awesome.raphael.app/materials/683b7c58-b685-40cd-8108-d21c964ad48b.jpg" alt="广角直闪抓拍·跃起的虎斑猫" width="360" /></a><br /><strong><a href="cases/cms-0b28abd0/README.md">广角直闪抓拍·跃起的虎斑猫</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-14 · @VibeEverything</sub><br /><sub>A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward toward t…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-ff2e0db1/README.md"><img src="https://awesome.raphael.app/materials/0b54d610-6b24-4d43-af51-583973baa278.jpg" alt="四道亚洲名菜的增强现实食材拆解图" width="360" /></a><br /><strong><a href="cases/cms-ff2e0db1/README.md">四道亚洲名菜的增强现实食材拆解图</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-14 · @Gdgtify</sub><br /><sub>2x2 grid, do this for 4 famous asian meals scene: &quot;AR Culinary Deconstruction&quot; target_variable: &quot;$DISH_NAME&quot; envir…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-5eafbc04/README.md"><img src="https://awesome.raphael.app/materials/de2f8cb1-39cd-44eb-b08e-d6611529f41a.jpg" alt="透明玻璃 PlayStation 5 主机" width="360" /></a><br /><strong><a href="cases/cms-5eafbc04/README.md">透明玻璃 PlayStation 5 主机</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-14 · @egeberkina</sub><br /><sub>{ &quot;task&quot;: &quot;ultra_minimal_glass_object_photography&quot;, &quot;object&quot;: &quot;[OBJECT]&quot;, &quot;output&quot;: { &quot;type&quot;: &quot;single_image&quot;, &quot;res…</sub></td>
 </tr>
 </table>
 
 | # | 日付 | 事例 | カテゴリ | モデル | 作成者 | 出典 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-14 | [夜海灯塔复古丝网版画](cases/cms-eb648096/README.md) | ポスター・文字表現 | `nano-banana-3` | [@hakmgpt](https://x.com/hakmgpt) | [投稿](https://x.com/hakmgpt/status/2130184563087347898) · [R2](https://awesome.raphael.app/materials/08a20739-b7dc-43a0-89c1-d2db973b4afa.jpg) |
-| 2 | 2026-12-14 | [《沙丘》浮世绘复古电影海报](cases/cms-f0f16abe/README.md) | ポスター・文字表現 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2132054773616836926) · [R2](https://awesome.raphael.app/materials/295239b4-6039-4e94-8709-5808f63d2d2e.jpg) |
-| 3 | 2026-12-14 | [Vayen 滑雪时尚广告·双手扶帽](cases/cms-9dee96ac/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@Ziha_ai](https://x.com/Ziha_ai) | [投稿](https://x.com/Ziha_ai/status/2131595199172551026) · [R2](https://awesome.raphael.app/materials/0b80ee39-1577-451d-bdb7-fe28d08dc78d.jpg) |
-| 4 | 2026-12-14 | [Vayen 滑雪时尚广告·正面特写](cases/cms-f7218617/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@Ziha_ai](https://x.com/Ziha_ai) | [投稿](https://x.com/Ziha_ai/status/2131595199172551026) · [R2](https://awesome.raphael.app/materials/5f6dba5f-a657-4d4c-8d70-0991176df880.jpg) |
-| 5 | 2026-12-14 | [Vayen 滑雪时尚广告·侧脸特写](cases/cms-1aced0d5/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@Ziha_ai](https://x.com/Ziha_ai) | [投稿](https://x.com/Ziha_ai/status/2131595199172551026) · [R2](https://awesome.raphael.app/materials/02a32cee-d86d-442f-8b8c-1de1c2e315ba.jpg) |
-| 6 | 2026-12-14 | [广角直闪抓拍·跃起的虎斑猫](cases/cms-0b28abd0/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@VibeEverything](https://x.com/VibeEverything) | [投稿](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/683b7c58-b685-40cd-8108-d21c964ad48b.jpg) |
-| 7 | 2026-12-14 | [四道亚洲名菜的增强现实食材拆解图](cases/cms-ff2e0db1/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@Gdgtify](https://x.com/Gdgtify) | [投稿](https://x.com/Gdgtify/status/2131405647035990087) · [R2](https://awesome.raphael.app/materials/0b54d610-6b24-4d43-af51-583973baa278.jpg) |
-| 8 | 2026-12-14 | [Vayen 滑雪时尚广告·手托领口](cases/cms-6fa7739f/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@Ziha_ai](https://x.com/Ziha_ai) | [投稿](https://x.com/Ziha_ai/status/2131595199172551026) · [R2](https://awesome.raphael.app/materials/2423d3b5-b786-4f4a-a759-a6bc94427c59.jpg) |
-| 9 | 2026-12-14 | [透明玻璃 PlayStation 5 主机](cases/cms-5eafbc04/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/de2f8cb1-39cd-44eb-b08e-d6611529f41a.jpg) |
-| 10 | 2026-12-14 | [透明玻璃 PlayStation 4 主机](cases/cms-dfe94e0d/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/3ff098e8-072a-4e3d-8d86-d4366d821621.jpg) |
-| 11 | 2026-12-14 | [透明玻璃 PlayStation Vita 掌机](cases/cms-c91f7fd1/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/fc5310c4-23a6-41b4-8d62-82567d721d18.jpg) |
-| 12 | 2026-12-14 | [透明玻璃 PlayStation 3 主机](cases/cms-ffc00861/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/3c63488e-2a2d-48ec-9660-f49f7d26e03d.jpg) |
-| 13 | 2026-12-14 | [透明玻璃 PSP 掌机](cases/cms-18fdcbb7/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/0340bda7-c854-4951-8ade-d3cecf26d1ad.jpg) |
-| 14 | 2026-12-14 | [透明玻璃 PlayStation 2 主机](cases/cms-a527b11b/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/3a178ced-96a1-4928-8933-5b9bf84fde33.jpg) |
-| 15 | 2026-12-14 | [透明玻璃 PlayStation 初代主机](cases/cms-5fd931f8/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/3413b6fb-ab3e-4ad7-9d7b-55bb242f5d76.jpg) |
-| 16 | 2026-12-14 | [角色插画的水彩风转换](cases/cms-954b72fe/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@munou_ac](https://x.com/munou_ac) | [投稿](https://x.com/munou_ac/status/2130619323387613452) · [R2](https://awesome.raphael.app/materials/b76f321d-0b15-4c64-b1ff-13c2dcb00a86.jpg) |
-| 17 | 2026-12-13 | [LIPO AURA 脂质体精华广告首屏](cases/cms-711676e1/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@tas_buppan](https://x.com/tas_buppan) | [投稿](https://x.com/tas_buppan/status/2130676710354059674) · [R2](https://awesome.raphael.app/materials/36128ea9-020c-464e-ab22-edce5bcbfb18.jpg) |
-| 18 | 2026-12-13 | [沙漠里的蛇（3D 渲染）](cases/cms-00da9509/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@aditya4f](https://x.com/aditya4f) | [投稿](https://x.com/aditya4f/status/2130361532446081089) · [R2](https://awesome.raphael.app/materials/45ce0710-8551-456d-8998-1ccd15b83a54.jpg) |
-| 19 | 2026-12-13 | [沙漠里的蛇（2D 插画）](cases/cms-25eb2f97/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@aditya4f](https://x.com/aditya4f) | [投稿](https://x.com/aditya4f/status/2130361532446081089) · [R2](https://awesome.raphael.app/materials/9e4dcfb4-1f33-4730-b55a-6d56cbeb2f73.jpg) |
-| 20 | 2026-12-13 | [沙漠里的蛇（涂鸦）](cases/cms-ad0abdda/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@aditya4f](https://x.com/aditya4f) | [投稿](https://x.com/aditya4f/status/2130361532446081089) · [R2](https://awesome.raphael.app/materials/e6ac5a52-6285-4211-a843-18360cded5c4.jpg) |
+| 1 | 2026-12-14 | [粉裙女子与黑猫的古典肖像](cases/cms-fa9daaec/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@AIwithkhan](https://x.com/AIwithkhan) | [投稿](https://x.com/AIwithkhan/status/2132054810958438754) · [R2](https://awesome.raphael.app/materials/91c693b9-269d-4e4a-84f9-5ffef1c5bb9a.jpg) |
+| 2 | 2026-12-14 | [夜海灯塔复古丝网版画](cases/cms-eb648096/README.md) | ポスター・文字表現 | `nano-banana-3` | [@hakmgpt](https://x.com/hakmgpt) | [投稿](https://x.com/hakmgpt/status/2130184563087347898) · [R2](https://awesome.raphael.app/materials/08a20739-b7dc-43a0-89c1-d2db973b4afa.jpg) |
+| 3 | 2026-12-14 | [《沙丘》浮世绘复古电影海报](cases/cms-f0f16abe/README.md) | ポスター・文字表現 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2132054773616836926) · [R2](https://awesome.raphael.app/materials/295239b4-6039-4e94-8709-5808f63d2d2e.jpg) |
+| 4 | 2026-12-14 | [Vayen 滑雪时尚广告·双手扶帽](cases/cms-9dee96ac/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@Ziha_ai](https://x.com/Ziha_ai) | [投稿](https://x.com/Ziha_ai/status/2131595199172551026) · [R2](https://awesome.raphael.app/materials/0b80ee39-1577-451d-bdb7-fe28d08dc78d.jpg) |
+| 5 | 2026-12-14 | [Vayen 滑雪时尚广告·正面特写](cases/cms-f7218617/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@Ziha_ai](https://x.com/Ziha_ai) | [投稿](https://x.com/Ziha_ai/status/2131595199172551026) · [R2](https://awesome.raphael.app/materials/5f6dba5f-a657-4d4c-8d70-0991176df880.jpg) |
+| 6 | 2026-12-14 | [Vayen 滑雪时尚广告·侧脸特写](cases/cms-1aced0d5/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@Ziha_ai](https://x.com/Ziha_ai) | [投稿](https://x.com/Ziha_ai/status/2131595199172551026) · [R2](https://awesome.raphael.app/materials/02a32cee-d86d-442f-8b8c-1de1c2e315ba.jpg) |
+| 7 | 2026-12-14 | [广角直闪抓拍·跃起的虎斑猫](cases/cms-0b28abd0/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@VibeEverything](https://x.com/VibeEverything) | [投稿](https://x.com/VibeEverything/status/2132040258556694547) · [R2](https://awesome.raphael.app/materials/683b7c58-b685-40cd-8108-d21c964ad48b.jpg) |
+| 8 | 2026-12-14 | [四道亚洲名菜的增强现实食材拆解图](cases/cms-ff2e0db1/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@Gdgtify](https://x.com/Gdgtify) | [投稿](https://x.com/Gdgtify/status/2131405647035990087) · [R2](https://awesome.raphael.app/materials/0b54d610-6b24-4d43-af51-583973baa278.jpg) |
+| 9 | 2026-12-14 | [Vayen 滑雪时尚广告·手托领口](cases/cms-6fa7739f/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@Ziha_ai](https://x.com/Ziha_ai) | [投稿](https://x.com/Ziha_ai/status/2131595199172551026) · [R2](https://awesome.raphael.app/materials/2423d3b5-b786-4f4a-a759-a6bc94427c59.jpg) |
+| 10 | 2026-12-14 | [透明玻璃 PlayStation 5 主机](cases/cms-5eafbc04/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/de2f8cb1-39cd-44eb-b08e-d6611529f41a.jpg) |
+| 11 | 2026-12-14 | [透明玻璃 PlayStation 4 主机](cases/cms-dfe94e0d/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/3ff098e8-072a-4e3d-8d86-d4366d821621.jpg) |
+| 12 | 2026-12-14 | [透明玻璃 PlayStation Vita 掌机](cases/cms-c91f7fd1/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/fc5310c4-23a6-41b4-8d62-82567d721d18.jpg) |
+| 13 | 2026-12-14 | [透明玻璃 PlayStation 3 主机](cases/cms-ffc00861/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/3c63488e-2a2d-48ec-9660-f49f7d26e03d.jpg) |
+| 14 | 2026-12-14 | [透明玻璃 PSP 掌机](cases/cms-18fdcbb7/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/0340bda7-c854-4951-8ade-d3cecf26d1ad.jpg) |
+| 15 | 2026-12-14 | [透明玻璃 PlayStation 2 主机](cases/cms-a527b11b/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/3a178ced-96a1-4928-8933-5b9bf84fde33.jpg) |
+| 16 | 2026-12-14 | [透明玻璃 PlayStation 初代主机](cases/cms-5fd931f8/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [投稿](https://x.com/egeberkina/status/2130610035050901701) · [R2](https://awesome.raphael.app/materials/3413b6fb-ab3e-4ad7-9d7b-55bb242f5d76.jpg) |
+| 17 | 2026-12-14 | [角色插画的水彩风转换](cases/cms-954b72fe/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@munou_ac](https://x.com/munou_ac) | [投稿](https://x.com/munou_ac/status/2130619323387613452) · [R2](https://awesome.raphael.app/materials/b76f321d-0b15-4c64-b1ff-13c2dcb00a86.jpg) |
+| 18 | 2026-12-13 | [LIPO AURA 脂质体精华广告首屏](cases/cms-711676e1/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@tas_buppan](https://x.com/tas_buppan) | [投稿](https://x.com/tas_buppan/status/2130676710354059674) · [R2](https://awesome.raphael.app/materials/36128ea9-020c-464e-ab22-edce5bcbfb18.jpg) |
+| 19 | 2026-12-13 | [沙漠里的蛇（3D 渲染）](cases/cms-00da9509/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@aditya4f](https://x.com/aditya4f) | [投稿](https://x.com/aditya4f/status/2130361532446081089) · [R2](https://awesome.raphael.app/materials/45ce0710-8551-456d-8998-1ccd15b83a54.jpg) |
+| 20 | 2026-12-13 | [沙漠里的蛇（2D 插画）](cases/cms-25eb2f97/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@aditya4f](https://x.com/aditya4f) | [投稿](https://x.com/aditya4f/status/2130361532446081089) · [R2](https://awesome.raphael.app/materials/9e4dcfb4-1f33-4730-b55a-6d56cbeb2f73.jpg) |
 
-GitHub SSR 維持のため最新 20 / 185 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
+GitHub SSR 維持のため最新 20 / 186 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
 
 ## Nano Banana 3 プロンプト作成ガイド（Prompting Guide）
 
