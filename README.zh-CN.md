@@ -14,64 +14,64 @@
 
 | 起步文本模板 | CMS 实测视觉案例 | 最近 CMS 同步 (UTC) | 首页 SSR 体积上限 | 完整索引 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 237 | `2026-12-17T06:25:02Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
+| 8 | 242 | `2026-12-17T15:17:58Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
 
 ## 按能力分类浏览
 
 | 分类 | 文本模板 | 实测案例 | 覆盖方向 |
 | --- | ---: | ---: | --- |
 | [图层拆解与透明 PNG](categories/layers-transparent-png.zh-CN.md) | 1 | 38 | 原生图层分离、RGBA 真透明抠图、贴纸、徽标与 2D 游戏精灵。 |
-| [可编辑 SVG 与设计素材](categories/svg-design-assets.zh-CN.md) | 1 | 23 | 支持实时可编辑文字的分层 SVG、矢量图标、Logo 与品牌图形。 |
+| [可编辑 SVG 与设计素材](categories/svg-design-assets.zh-CN.md) | 1 | 24 | 支持实时可编辑文字的分层 SVG、矢量图标、Logo 与品牌图形。 |
 | [精准局部与多轮编辑](categories/precision-editing.zh-CN.md) | 1 | 2 | 单对象/局部替换、重打光、材质修改与严格 Keep Clause 稳定迭代。 |
-| [品牌、HEX 配色与商品包装](categories/brand-hex-packaging.zh-CN.md) | 1 | 29 | 锁定 HEX 色号与字体风格的商品包装、电商静物与商业广告。 |
+| [品牌、HEX 配色与商品包装](categories/brand-hex-packaging.zh-CN.md) | 1 | 30 | 锁定 HEX 色号与字体风格的商品包装、电商静物与商业广告。 |
 | [海报设计与精准文字排版](categories/posters-typography.zh-CN.md) | 1 | 44 | 杂志封面、活动海报、多语言营销 Banner 与高精度引号文案渲染。 |
 | [信息图、UI 样机与图解](categories/infographics-diagrams.zh-CN.md) | 1 | 19 | 结合真实世界知识的科普图解、Bento 信息图、剖面图与 UI 样机。 |
-| [角色与多图参考一致性](categories/characters-consistency.zh-CN.md) | 1 | 67 | 写实人像、多参考图身份/商品一致、分镜连拍与穿搭图集。 |
+| [角色与多图参考一致性](categories/characters-consistency.zh-CN.md) | 1 | 70 | 写实人像、多参考图身份/商品一致、分镜连拍与穿搭图集。 |
 | [3D 等距与空间感知贴图](categories/3d-isometric-perception.zh-CN.md) | 1 | 15 | 等距微缩场景、三视图以及零样本 2D 分割、深度图与 3D 法线贴图。 |
 
 <a id="cms-latest"></a>
 
-## 最新实测视觉案例（237）
+## 最新实测视觉案例（242）
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-088e2484/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/cd50e21a-6719-4e76-a4af-4e2e36b5a72c.jpg" alt="凌晨两点的土豆与红色按钮" width="360" /></a><br /><strong><a href="cases/cms-088e2484/README.zh-CN.md">凌晨两点的土豆与红色按钮</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-17 · @argofowl</sub><br /><sub>a raw 2 am phone flash snapshot of a messy desk, a potato with real glasses taped on, a red buzzer labeled REVOKE…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-4bde712c/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/fcbfa8f0-dde3-4f35-a572-a1ee95c4c31c.jpg" alt="橡木桌上的土豆与黄铜镜" width="360" /></a><br /><strong><a href="cases/cms-4bde712c/README.zh-CN.md">橡木桌上的土豆与黄铜镜</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-17 · @argofowl</sub><br /><sub>an oak desk lit only from the left, a brass mirror, a POTATO ARMY sticky note, a hand holding a potato in front of…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-8a1f1845/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/a74af323-7036-43b9-a2f6-610f6e184769.jpg" alt="月光试衣间里的飞蛾裁缝" width="360" /></a><br /><strong><a href="cases/cms-8a1f1845/README.zh-CN.md">月光试衣间里的飞蛾裁缝</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-17 · @Diplomeme</sub><br /><sub>Retro cel animation style, a bespectacled moth tailor caught nibbling the crescent-shaped hem of a velvet cape in…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-f8b1f54d/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/e9e4137a-ba9d-400b-81bc-d8844487cf96.jpg" alt="回到最初的蓝" width="360" /></a><br /><strong><a href="cases/cms-f8b1f54d/README.zh-CN.md">回到最初的蓝</a></strong><br /><sub>品牌、HEX 配色与商品包装 · 2026-12-17 · @lemomo_ai</sub><br /><sub>Minimalist sci-fi art poster in the style of a flat painterly animated short: huge empty swimming pool in pure cob…</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-9aa48f75/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/49a11447-e5bb-4196-a4ba-febf2e68c19d.jpg" alt="奶油蒜香蘑菇意面食谱图" width="360" /></a><br /><strong><a href="cases/cms-9aa48f75/README.zh-CN.md">奶油蒜香蘑菇意面食谱图</a></strong><br /><sub>可编辑 SVG 与设计素材 · 2026-12-17 · @egeberkina</sub><br /><sub>Create step-by-step recipe infographic for creamy garlic mushroom pasta, top-down view, minimal style on white bac…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-65b59273/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/9984566f-7cb8-4eb9-aed6-278481e388ce.jpg" alt="北方小城的清晨早餐摊（模型对照）" width="360" /></a><br /><strong><a href="cases/cms-65b59273/README.zh-CN.md">北方小城的清晨早餐摊（模型对照）</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-17 · @xxuln1</sub><br /><sub>清晨六点半，中国北方小城街边的早餐摊，手机随手拍的真实照片。摊主阿姨正掀开蒸笼，白色热气往上冒。摊位前挂着一块手写粉笔小黑板，上面从上到下清楚写着： 今日早点 肉包 2元 豆腐脑 4元 油条 1.5元 茶叶蛋 2元 小米粥 3元…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-a4d24bc0/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/cb6e35f2-2387-4173-8347-1988da0cf0a8.jpg" alt="镜面房间里的碎蓝椅（模型对照）" width="360" /></a><br /><strong><a href="cases/cms-a4d24bc0/README.zh-CN.md">镜面房间里的碎蓝椅（模型对照）</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-17 · @argofowl</sub><br /><sub>A bright room where every wall, floor, and ceiling is made of mirrors, with a pile of smashed blue plastic patio c…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-de4b3468/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/7b6f91e2-2c9b-4089-85a1-06b27a8bfac2.jpg" alt="戴护目镜的土豆吉祥物（模型对照）" width="360" /></a><br /><strong><a href="cases/cms-de4b3468/README.zh-CN.md">戴护目镜的土豆吉祥物（模型对照）</a></strong><br /><sub>图层拆解与透明 PNG · 2026-12-17 · @argofowl</sub><br /><sub>a 3d potato mascot on a truly transparent background, in clear glass safety goggles, a tiny blue patio chair under…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-5330d374/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/7048220b-98e5-4adf-a2fc-270eba7c7881.jpg" alt="烧杯里的半颗土豆（模型对照）" width="360" /></a><br /><strong><a href="cases/cms-5330d374/README.zh-CN.md">烧杯里的半颗土豆（模型对照）</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-17 · @argofowl</sub><br /><sub>half a potato in a glass beaker of water on pitch black, harsh left light, an upside-down blue chair at the bottom</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-0a2a0ab7/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/b00d9798-50c9-407f-84aa-ecfb817f132f.jpg" alt="曼哈顿上空的蓝鲸（模型对照）" width="360" /></a><br /><strong><a href="cases/cms-0a2a0ab7/README.zh-CN.md">曼哈顿上空的蓝鲸（模型对照）</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-17 · @0xileri</sub><br /><sub>A full-size blue whale swimming slowly through the clouds above Manhattan at golden hour, its enormous shadow fall…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-bb7979c9/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/91359645-21dd-4505-9791-8829e01ebd4c.jpg" alt="1970 年代的灯芯绒西装与猫" width="360" /></a><br /><strong><a href="cases/cms-bb7979c9/README.zh-CN.md">1970 年代的灯芯绒西装与猫</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-16 · @SahilPanhotra</sub><br /><sub>Transform my attached character into an ultra-realistic 1970s-style photograph. Dress him in authentic 70s fashion…</sub></td>
 </tr>
 </table>
 
 | # | 日期 | 案例 | 分类 | 版本 | 作者 | 来源 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-17 | [北方小城的清晨早餐摊（模型对照）](cases/cms-65b59273/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@xxuln1](https://x.com/xxuln1) | [原帖](https://x.com/xxuln1/status/2130486265703465150) · [R2](https://awesome.raphael.app/materials/9984566f-7cb8-4eb9-aed6-278481e388ce.jpg) |
-| 2 | 2026-12-17 | [镜面房间里的碎蓝椅（模型对照）](cases/cms-a4d24bc0/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490559324442892) · [R2](https://awesome.raphael.app/materials/cb6e35f2-2387-4173-8347-1988da0cf0a8.jpg) |
-| 3 | 2026-12-17 | [戴护目镜的土豆吉祥物（模型对照）](cases/cms-de4b3468/README.zh-CN.md) | 图层拆解与透明 PNG | `nano-banana-3` | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490563577434391) · [R2](https://awesome.raphael.app/materials/7b6f91e2-2c9b-4089-85a1-06b27a8bfac2.jpg) |
-| 4 | 2026-12-17 | [烧杯里的半颗土豆（模型对照）](cases/cms-5330d374/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490543255998889) · [R2](https://awesome.raphael.app/materials/7048220b-98e5-4adf-a2fc-270eba7c7881.jpg) |
-| 5 | 2026-12-17 | [曼哈顿上空的蓝鲸（模型对照）](cases/cms-0a2a0ab7/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/b00d9798-50c9-407f-84aa-ecfb817f132f.jpg) |
-| 6 | 2026-12-17 | [倒流的瀑布（模型对照）](cases/cms-3d7d50f0/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/c6655596-4851-4621-b3ac-53714819b174.jpg) |
-| 7 | 2026-12-16 | [1970 年代的灯芯绒西装与猫](cases/cms-bb7979c9/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@SahilPanhotra](https://x.com/SahilPanhotra) | [原帖](https://x.com/SahilPanhotra/status/2130349850973933890) · [R2](https://awesome.raphael.app/materials/91359645-21dd-4505-9791-8829e01ebd4c.jpg) |
-| 8 | 2026-12-16 | [阿尔卑斯雪山暮色中的眨眼人像](cases/cms-5729ce9c/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@simonecanciello](https://x.com/simonecanciello) | [原帖](https://x.com/simonecanciello/status/2130379137022075200) · [R2](https://awesome.raphael.app/materials/9b74dbef-8351-4fbb-b73f-439d0e0154c0.jpg) |
-| 9 | 2026-12-16 | [九尾猫的皮夹克与亮粉色金币](cases/cms-d7e1ba57/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@ApeXCrypto22](https://x.com/ApeXCrypto22) | [原帖](https://x.com/ApeXCrypto22/status/2130540193509757178) · [R2](https://awesome.raphael.app/materials/0c74ec89-1300-47f1-9b8c-0ad8e26a52cf.jpg) |
-| 10 | 2026-12-16 | [Nano Banana 3 发布创意海报](cases/cms-3703724f/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@0xbawan](https://x.com/0xbawan) | [原帖](https://x.com/0xbawan/status/2130493321730781360) · [R2](https://awesome.raphael.app/materials/c5d71170-f112-484b-aa2a-ea7ea693a150.jpg) |
-| 11 | 2026-12-16 | [日光下的像素风按摩浴池](cases/cms-9af917d1/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130983838427791651) · [R2](https://awesome.raphael.app/materials/86701153-ffc8-4dee-b551-0f91f56075f3.jpg) |
-| 12 | 2026-12-16 | [夜色中的像素风按摩浴池](cases/cms-ff8826ce/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130983581275029829) · [R2](https://awesome.raphael.app/materials/dc23888a-8f1c-4335-a89f-e482ca9ce3c9.jpg) |
-| 13 | 2026-12-16 | [八十年代街机厅里的小狗装角色](cases/cms-8571f043/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130982004640342094) · [R2](https://awesome.raphael.app/materials/06c9afc9-720e-44a5-9bcb-489e02dd198a.jpg) |
-| 14 | 2026-12-16 | [阿拉斯加洞穴中的外星飞船](cases/cms-e8d7d529/README.zh-CN.md) | 信息图、UI 样机与图解 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130980999810916693) · [R2](https://awesome.raphael.app/materials/f88a3eff-8b04-44eb-b919-ae798b6a7c8c.jpg) |
-| 15 | 2026-12-16 | [夜色下的威尼斯图书馆](cases/cms-cf18c29e/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130979978086916595) · [R2](https://awesome.raphael.app/materials/39ca0bc7-a9f2-48fd-8e6b-6124bfced6a9.jpg) |
-| 16 | 2026-12-16 | [丛林考古遗址像素场景](cases/cms-2ed3ad16/README.zh-CN.md) | 信息图、UI 样机与图解 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130978833486499879) · [R2](https://awesome.raphael.app/materials/44d55de7-1fa9-4862-b2f9-dabebf2c9a6a.jpg) |
-| 17 | 2026-12-16 | [提基灯笼照亮的火山墓园](cases/cms-733450e1/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130975461794517094) · [R2](https://awesome.raphael.app/materials/2e6eeeb5-5d2d-439f-a9f4-66b79a3a8b55.jpg) |
-| 18 | 2026-12-16 | [16 色像素风教堂内景](cases/cms-1c1f5a67/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130974831050891358) · [R2](https://awesome.raphael.app/materials/4fafeb20-a456-4dbe-af1c-f3f80aa01954.jpg) |
-| 19 | 2026-12-16 | [横版游戏角色动作图](cases/cms-09089a2c/README.zh-CN.md) | 信息图、UI 样机与图解 | `nano-banana-3` | [@fmontes](https://x.com/fmontes) | [原帖](https://x.com/fmontes/status/2130476669245022403) · [R2](https://awesome.raphael.app/materials/44e149cf-8c68-46be-bcce-00ccd51f4e95.jpg) |
-| 20 | 2026-12-16 | [密歇根体育场风格化航拍](cases/cms-26d8cb9d/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@potsie](https://x.com/potsie) | [原帖](https://x.com/potsie/status/2130398493890248735) · [R2](https://awesome.raphael.app/materials/65f4c82b-92de-4fcf-ad1e-5c5956a80711.jpg) |
+| 1 | 2026-12-17 | [凌晨两点的土豆与红色按钮](cases/cms-088e2484/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490555352432713) · [R2](https://awesome.raphael.app/materials/cd50e21a-6719-4e76-a4af-4e2e36b5a72c.jpg) |
+| 2 | 2026-12-17 | [橡木桌上的土豆与黄铜镜](cases/cms-4bde712c/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490547102212158) · [R2](https://awesome.raphael.app/materials/fcbfa8f0-dde3-4f35-a572-a1ee95c4c31c.jpg) |
+| 3 | 2026-12-17 | [月光试衣间里的飞蛾裁缝](cases/cms-8a1f1845/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@Diplomeme](https://x.com/Diplomeme) | [原帖](https://x.com/Diplomeme/status/2131321772717006900) · [R2](https://awesome.raphael.app/materials/a74af323-7036-43b9-a2f6-610f6e184769.jpg) |
+| 4 | 2026-12-17 | [回到最初的蓝](cases/cms-f8b1f54d/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@lemomo_ai](https://x.com/lemomo_ai) | [原帖](https://x.com/lemomo_ai/status/2130544286194385396) · [R2](https://awesome.raphael.app/materials/e9e4137a-ba9d-400b-81bc-d8844487cf96.jpg) |
+| 5 | 2026-12-17 | [奶油蒜香蘑菇意面食谱图](cases/cms-9aa48f75/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@egeberkina](https://x.com/egeberkina) | [原帖](https://x.com/egeberkina/status/2130686860368150661) · [R2](https://awesome.raphael.app/materials/49a11447-e5bb-4196-a4ba-febf2e68c19d.jpg) |
+| 6 | 2026-12-17 | [北方小城的清晨早餐摊（模型对照）](cases/cms-65b59273/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@xxuln1](https://x.com/xxuln1) | [原帖](https://x.com/xxuln1/status/2130486265703465150) · [R2](https://awesome.raphael.app/materials/9984566f-7cb8-4eb9-aed6-278481e388ce.jpg) |
+| 7 | 2026-12-17 | [镜面房间里的碎蓝椅（模型对照）](cases/cms-a4d24bc0/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490559324442892) · [R2](https://awesome.raphael.app/materials/cb6e35f2-2387-4173-8347-1988da0cf0a8.jpg) |
+| 8 | 2026-12-17 | [戴护目镜的土豆吉祥物（模型对照）](cases/cms-de4b3468/README.zh-CN.md) | 图层拆解与透明 PNG | `nano-banana-3` | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490563577434391) · [R2](https://awesome.raphael.app/materials/7b6f91e2-2c9b-4089-85a1-06b27a8bfac2.jpg) |
+| 9 | 2026-12-17 | [烧杯里的半颗土豆（模型对照）](cases/cms-5330d374/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490543255998889) · [R2](https://awesome.raphael.app/materials/7048220b-98e5-4adf-a2fc-270eba7c7881.jpg) |
+| 10 | 2026-12-17 | [曼哈顿上空的蓝鲸（模型对照）](cases/cms-0a2a0ab7/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/b00d9798-50c9-407f-84aa-ecfb817f132f.jpg) |
+| 11 | 2026-12-17 | [倒流的瀑布（模型对照）](cases/cms-3d7d50f0/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/c6655596-4851-4621-b3ac-53714819b174.jpg) |
+| 12 | 2026-12-16 | [1970 年代的灯芯绒西装与猫](cases/cms-bb7979c9/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@SahilPanhotra](https://x.com/SahilPanhotra) | [原帖](https://x.com/SahilPanhotra/status/2130349850973933890) · [R2](https://awesome.raphael.app/materials/91359645-21dd-4505-9791-8829e01ebd4c.jpg) |
+| 13 | 2026-12-16 | [阿尔卑斯雪山暮色中的眨眼人像](cases/cms-5729ce9c/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@simonecanciello](https://x.com/simonecanciello) | [原帖](https://x.com/simonecanciello/status/2130379137022075200) · [R2](https://awesome.raphael.app/materials/9b74dbef-8351-4fbb-b73f-439d0e0154c0.jpg) |
+| 14 | 2026-12-16 | [九尾猫的皮夹克与亮粉色金币](cases/cms-d7e1ba57/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@ApeXCrypto22](https://x.com/ApeXCrypto22) | [原帖](https://x.com/ApeXCrypto22/status/2130540193509757178) · [R2](https://awesome.raphael.app/materials/0c74ec89-1300-47f1-9b8c-0ad8e26a52cf.jpg) |
+| 15 | 2026-12-16 | [Nano Banana 3 发布创意海报](cases/cms-3703724f/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@0xbawan](https://x.com/0xbawan) | [原帖](https://x.com/0xbawan/status/2130493321730781360) · [R2](https://awesome.raphael.app/materials/c5d71170-f112-484b-aa2a-ea7ea693a150.jpg) |
+| 16 | 2026-12-16 | [日光下的像素风按摩浴池](cases/cms-9af917d1/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130983838427791651) · [R2](https://awesome.raphael.app/materials/86701153-ffc8-4dee-b551-0f91f56075f3.jpg) |
+| 17 | 2026-12-16 | [夜色中的像素风按摩浴池](cases/cms-ff8826ce/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130983581275029829) · [R2](https://awesome.raphael.app/materials/dc23888a-8f1c-4335-a89f-e482ca9ce3c9.jpg) |
+| 18 | 2026-12-16 | [八十年代街机厅里的小狗装角色](cases/cms-8571f043/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130982004640342094) · [R2](https://awesome.raphael.app/materials/06c9afc9-720e-44a5-9bcb-489e02dd198a.jpg) |
+| 19 | 2026-12-16 | [阿拉斯加洞穴中的外星飞船](cases/cms-e8d7d529/README.zh-CN.md) | 信息图、UI 样机与图解 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130980999810916693) · [R2](https://awesome.raphael.app/materials/f88a3eff-8b04-44eb-b919-ae798b6a7c8c.jpg) |
+| 20 | 2026-12-16 | [夜色下的威尼斯图书馆](cases/cms-cf18c29e/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@javilopen](https://x.com/javilopen) | [原帖](https://x.com/javilopen/status/2130979978086916595) · [R2](https://awesome.raphael.app/materials/39ca0bc7-a9f2-48fd-8e6b-6124bfced6a9.jpg) |
 
-为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 237 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
+为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 242 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
 
 ## Nano Banana 3 提示词编写指南（Prompting Guide）
 
