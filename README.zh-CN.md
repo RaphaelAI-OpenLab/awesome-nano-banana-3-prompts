@@ -14,26 +14,30 @@
 
 | 起步文本模板 | CMS 实测视觉案例 | 最近 CMS 同步 (UTC) | 首页 SSR 体积上限 | 完整索引 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 261 | `2026-12-17T20:42:25Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
+| 8 | 266 | `2026-12-18T05:46:30Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
 
 ## 按能力分类浏览
 
 | 分类 | 文本模板 | 实测案例 | 覆盖方向 |
 | --- | ---: | ---: | --- |
 | [图层拆解与透明 PNG](categories/layers-transparent-png.zh-CN.md) | 1 | 38 | 原生图层分离、RGBA 真透明抠图、贴纸、徽标与 2D 游戏精灵。 |
-| [可编辑 SVG 与设计素材](categories/svg-design-assets.zh-CN.md) | 1 | 24 | 支持实时可编辑文字的分层 SVG、矢量图标、Logo 与品牌图形。 |
+| [可编辑 SVG 与设计素材](categories/svg-design-assets.zh-CN.md) | 1 | 26 | 支持实时可编辑文字的分层 SVG、矢量图标、Logo 与品牌图形。 |
 | [精准局部与多轮编辑](categories/precision-editing.zh-CN.md) | 1 | 2 | 单对象/局部替换、重打光、材质修改与严格 Keep Clause 稳定迭代。 |
-| [品牌、HEX 配色与商品包装](categories/brand-hex-packaging.zh-CN.md) | 1 | 30 | 锁定 HEX 色号与字体风格的商品包装、电商静物与商业广告。 |
+| [品牌、HEX 配色与商品包装](categories/brand-hex-packaging.zh-CN.md) | 1 | 31 | 锁定 HEX 色号与字体风格的商品包装、电商静物与商业广告。 |
 | [海报设计与精准文字排版](categories/posters-typography.zh-CN.md) | 1 | 45 | 杂志封面、活动海报、多语言营销 Banner 与高精度引号文案渲染。 |
-| [信息图、UI 样机与图解](categories/infographics-diagrams.zh-CN.md) | 1 | 21 | 结合真实世界知识的科普图解、Bento 信息图、剖面图与 UI 样机。 |
+| [信息图、UI 样机与图解](categories/infographics-diagrams.zh-CN.md) | 1 | 22 | 结合真实世界知识的科普图解、Bento 信息图、剖面图与 UI 样机。 |
 | [角色与多图参考一致性](categories/characters-consistency.zh-CN.md) | 1 | 86 | 写实人像、多参考图身份/商品一致、分镜连拍与穿搭图集。 |
-| [3D 等距与空间感知贴图](categories/3d-isometric-perception.zh-CN.md) | 1 | 15 | 等距微缩场景、三视图以及零样本 2D 分割、深度图与 3D 法线贴图。 |
+| [3D 等距与空间感知贴图](categories/3d-isometric-perception.zh-CN.md) | 1 | 16 | 等距微缩场景、三视图以及零样本 2D 分割、深度图与 3D 法线贴图。 |
 
 <a id="cms-latest"></a>
 
-## 最新实测视觉案例（261）
+## 最新实测视觉案例（266）
 
 <table>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-f4622269/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/4afa5784-13db-4c15-9e98-0948d706dc69.jpg" alt="雪夜灯笼石桥网站首图（模型对照）" width="360" /></a><br /><strong><a href="cases/cms-f4622269/README.zh-CN.md">雪夜灯笼石桥网站首图（模型对照）</a></strong><br /><sub>可编辑 SVG 与设计素材 · 2026-12-18 · @MengTo</sub><br /><sub>A new landing page hero in the style of the reference: a cinematic, game-like landscape at full bleed, a huge cond…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-bb71d5dc/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/7d18dd47-4d32-4224-b5b6-8c0abe7b9015.jpg" alt="MINI Cooper S「SMALL LOUD」汽车海报" width="360" /></a><br /><strong><a href="cases/cms-bb71d5dc/README.zh-CN.md">MINI Cooper S「SMALL LOUD」汽车海报</a></strong><br /><sub>品牌、HEX 配色与商品包装 · 2026-12-18 · @Just_sharon7</sub><br /><sub>{ &quot;project&quot;: { &quot;title&quot;: &quot;SMALL LOUD&quot;, &quot;type&quot;: &quot;Premium Automotive Campaign Poster&quot;, &quot;brand&quot;: &quot;MINI&quot;, &quot;vehicle&quot;: &quot;M…</sub></td>
+</tr>
 <tr>
 <td width="50%" valign="top"><a href="cases/cms-55104382/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/4c108c07-d85e-48d8-bc2f-e570bfb58b8a.jpg" alt="金色水珠微距美妆人像" width="360" /></a><br /><strong><a href="cases/cms-55104382/README.zh-CN.md">金色水珠微距美妆人像</a></strong><br /><sub>海报设计与精准文字排版 · 2026-12-17 · @Ozayrr_irl</sub><br /><sub>Extreme macro beauty portrait of a young woman with natural freckles and vivid green eyes looking directly into th…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-1d2fd8f8/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/6dc34769-c32d-4b0d-82f5-b27306086a24.jpg" alt="聚光灯下的流水钢琴" width="360" /></a><br /><strong><a href="cases/cms-1d2fd8f8/README.zh-CN.md">聚光灯下的流水钢琴</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-17 · @0xileri</sub><br /><sub>A grand piano made entirely of clear flowing water, holding its shape, on a dark concert stage under a spotlight,…</sub></td>
@@ -42,36 +46,32 @@
 <td width="50%" valign="top"><a href="cases/cms-088e2484/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/cd50e21a-6719-4e76-a4af-4e2e36b5a72c.jpg" alt="凌晨两点的土豆与红色按钮" width="360" /></a><br /><strong><a href="cases/cms-088e2484/README.zh-CN.md">凌晨两点的土豆与红色按钮</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-17 · @argofowl</sub><br /><sub>a raw 2 am phone flash snapshot of a messy desk, a potato with real glasses taped on, a red buzzer labeled REVOKE…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-4bde712c/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/fcbfa8f0-dde3-4f35-a572-a1ee95c4c31c.jpg" alt="橡木桌上的土豆与黄铜镜" width="360" /></a><br /><strong><a href="cases/cms-4bde712c/README.zh-CN.md">橡木桌上的土豆与黄铜镜</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-17 · @argofowl</sub><br /><sub>an oak desk lit only from the left, a brass mirror, a POTATO ARMY sticky note, a hand holding a potato in front of…</sub></td>
 </tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-8a1f1845/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/a74af323-7036-43b9-a2f6-610f6e184769.jpg" alt="月光试衣间里的飞蛾裁缝" width="360" /></a><br /><strong><a href="cases/cms-8a1f1845/README.zh-CN.md">月光试衣间里的飞蛾裁缝</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-17 · @Diplomeme</sub><br /><sub>Retro cel animation style, a bespectacled moth tailor caught nibbling the crescent-shaped hem of a velvet cape in…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-f8b1f54d/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/e9e4137a-ba9d-400b-81bc-d8844487cf96.jpg" alt="回到最初的蓝" width="360" /></a><br /><strong><a href="cases/cms-f8b1f54d/README.zh-CN.md">回到最初的蓝</a></strong><br /><sub>品牌、HEX 配色与商品包装 · 2026-12-17 · @lemomo_ai</sub><br /><sub>Minimalist sci-fi art poster in the style of a flat painterly animated short: huge empty swimming pool in pure cob…</sub></td>
-</tr>
 </table>
 
 | # | 日期 | 案例 | 分类 | 版本 | 作者 | 来源 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-17 | [金色水珠微距美妆人像](cases/cms-55104382/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Ozayrr_irl](https://x.com/Ozayrr_irl) | [原帖](https://x.com/Ozayrr_irl/status/2131662628673978786) · [R2](https://awesome.raphael.app/materials/4c108c07-d85e-48d8-bc2f-e570bfb58b8a.jpg) |
-| 2 | 2026-12-17 | [聚光灯下的流水钢琴](cases/cms-1d2fd8f8/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/6dc34769-c32d-4b0d-82f5-b27306086a24.jpg) |
-| 3 | 2026-12-17 | [涩谷十字路口的随身雨云](cases/cms-1043f806/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/54ae83e8-314f-41a4-a825-0a6abeaa057f.jpg) |
-| 4 | 2026-12-17 | [在太空边缘钓鱼的宇航员](cases/cms-2be5a430/README.zh-CN.md) | 信息图、UI 样机与图解 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/3e94d265-2dec-4b40-ae7c-88140733b272.jpg) |
-| 5 | 2026-12-17 | [卡帕多西亚上空的水母热气球](cases/cms-961da86b/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/99ba4884-6192-4bf5-8985-171c324d790f.jpg) |
-| 6 | 2026-12-17 | [白瓷茶杯里的雷暴](cases/cms-3bd5b24d/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/141ca34c-a103-4661-a461-35a424ba7f68.jpg) |
-| 7 | 2026-12-17 | [有狮子影子的小狗](cases/cms-e10b9bf6/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/7582813e-415f-40c3-8ab1-74bbf4bac8a3.jpg) |
-| 8 | 2026-12-17 | [朝向第二个太阳的向日葵](cases/cms-9142b765/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/db5b7bba-fd60-4c45-b84f-71af65a4bc98.jpg) |
-| 9 | 2026-12-17 | [在冻结的海浪里滑冰](cases/cms-44f0db41/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/f622a116-dca2-4f2b-8a8c-9f5afd49c302.jpg) |
-| 10 | 2026-12-17 | [肥皂泡里的热带雨林](cases/cms-166114f8/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/5cffe1e0-104b-41a1-988b-5b8e20e8df50.jpg) |
-| 11 | 2026-12-17 | [驶出博物馆油画的蒸汽火车](cases/cms-d8ae35bd/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/77ec068b-6ac7-4213-811c-b14a92ec5389.jpg) |
-| 12 | 2026-12-17 | [图书馆上空的书群](cases/cms-0c037d2c/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/a621ce52-9cab-44c7-b77d-0163981074ac.jpg) |
-| 13 | 2026-12-17 | [悬在月牙尖上的秋千](cases/cms-3202e644/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/efbb3ced-8b56-461f-b3f7-1f4df553e74e.jpg) |
-| 14 | 2026-12-17 | [暮色中的巨型火柴森林](cases/cms-30cc1489/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/1aac23d6-79df-4290-9ebf-f5ee6aad70e2.jpg) |
-| 15 | 2026-12-17 | [渔夫与彩绘玻璃鱼](cases/cms-c47be544/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/c2f24862-05e7-45e7-a2ef-9b50ef8b55ce.jpg) |
-| 16 | 2026-12-17 | [融化怀表铺成的沙漠](cases/cms-40d075d8/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/7c88e4c5-4a79-445e-b296-f3693a4f175b.jpg) |
-| 17 | 2026-12-17 | [漂浮在巨龟背上的城市](cases/cms-ba4deb4a/README.zh-CN.md) | 信息图、UI 样机与图解 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/6d7977d7-123b-4783-8611-2f8474c28bff.jpg) |
-| 18 | 2026-12-17 | [厨房麦片碗旁的微型灯塔](cases/cms-7933f920/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/a0347767-4270-4414-893d-6678bf652c26.jpg) |
-| 19 | 2026-12-17 | [哥特教堂里的闪电楼梯](cases/cms-11bc0534/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/58a3ea83-a494-4e4e-928f-d16c2e781ddb.jpg) |
-| 20 | 2026-12-17 | [凌晨两点的土豆与红色按钮](cases/cms-088e2484/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@argofowl](https://x.com/argofowl) | [原帖](https://x.com/argofowl/status/2130490555352432713) · [R2](https://awesome.raphael.app/materials/cd50e21a-6719-4e76-a4af-4e2e36b5a72c.jpg) |
+| 1 | 2026-12-18 | [雪夜灯笼石桥网站首图（模型对照）](cases/cms-f4622269/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@MengTo](https://x.com/MengTo) | [原帖](https://x.com/MengTo/status/2131343683006190064) · [R2](https://awesome.raphael.app/materials/4afa5784-13db-4c15-9e98-0948d706dc69.jpg) |
+| 2 | 2026-12-18 | [黄铜机械手的装帧工作室网站首图（模型对照）](cases/cms-0648424c/README.zh-CN.md) | 信息图、UI 样机与图解 | `nano-banana-3` | [@MengTo](https://x.com/MengTo) | [原帖](https://x.com/MengTo/status/2131343683006190064) · [R2](https://awesome.raphael.app/materials/581564d2-e697-4f4c-bb78-c356dd300710.jpg) |
+| 3 | 2026-12-18 | [月光下的深海浮标网站首图（模型对照）](cases/cms-c80c9699/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@MengTo](https://x.com/MengTo) | [原帖](https://x.com/MengTo/status/2131343683006190064) · [R2](https://awesome.raphael.app/materials/f95cc8d9-6ca3-41a4-ac06-5cfa738c45d3.jpg) |
+| 4 | 2026-12-18 | [雪松林中的白瓷机器人网站首图（模型对照）](cases/cms-74f4059b/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@MengTo](https://x.com/MengTo) | [原帖](https://x.com/MengTo/status/2131343683006190064) · [R2](https://awesome.raphael.app/materials/343e0bcf-37f2-4b5c-8071-d3df68e7ddd5.jpg) |
+| 5 | 2026-12-18 | [MINI Cooper S「SMALL LOUD」汽车海报](cases/cms-bb71d5dc/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2130750261769773226) · [R2](https://awesome.raphael.app/materials/7d18dd47-4d32-4224-b5b6-8c0abe7b9015.jpg) |
+| 6 | 2026-12-17 | [金色水珠微距美妆人像](cases/cms-55104382/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Ozayrr_irl](https://x.com/Ozayrr_irl) | [原帖](https://x.com/Ozayrr_irl/status/2131662628673978786) · [R2](https://awesome.raphael.app/materials/4c108c07-d85e-48d8-bc2f-e570bfb58b8a.jpg) |
+| 7 | 2026-12-17 | [聚光灯下的流水钢琴](cases/cms-1d2fd8f8/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/6dc34769-c32d-4b0d-82f5-b27306086a24.jpg) |
+| 8 | 2026-12-17 | [涩谷十字路口的随身雨云](cases/cms-1043f806/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/54ae83e8-314f-41a4-a825-0a6abeaa057f.jpg) |
+| 9 | 2026-12-17 | [在太空边缘钓鱼的宇航员](cases/cms-2be5a430/README.zh-CN.md) | 信息图、UI 样机与图解 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/3e94d265-2dec-4b40-ae7c-88140733b272.jpg) |
+| 10 | 2026-12-17 | [卡帕多西亚上空的水母热气球](cases/cms-961da86b/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/99ba4884-6192-4bf5-8985-171c324d790f.jpg) |
+| 11 | 2026-12-17 | [白瓷茶杯里的雷暴](cases/cms-3bd5b24d/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/141ca34c-a103-4661-a461-35a424ba7f68.jpg) |
+| 12 | 2026-12-17 | [有狮子影子的小狗](cases/cms-e10b9bf6/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/7582813e-415f-40c3-8ab1-74bbf4bac8a3.jpg) |
+| 13 | 2026-12-17 | [朝向第二个太阳的向日葵](cases/cms-9142b765/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/db5b7bba-fd60-4c45-b84f-71af65a4bc98.jpg) |
+| 14 | 2026-12-17 | [在冻结的海浪里滑冰](cases/cms-44f0db41/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/f622a116-dca2-4f2b-8a8c-9f5afd49c302.jpg) |
+| 15 | 2026-12-17 | [肥皂泡里的热带雨林](cases/cms-166114f8/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/5cffe1e0-104b-41a1-988b-5b8e20e8df50.jpg) |
+| 16 | 2026-12-17 | [驶出博物馆油画的蒸汽火车](cases/cms-d8ae35bd/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/77ec068b-6ac7-4213-811c-b14a92ec5389.jpg) |
+| 17 | 2026-12-17 | [图书馆上空的书群](cases/cms-0c037d2c/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/a621ce52-9cab-44c7-b77d-0163981074ac.jpg) |
+| 18 | 2026-12-17 | [悬在月牙尖上的秋千](cases/cms-3202e644/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/efbb3ced-8b56-461f-b3f7-1f4df553e74e.jpg) |
+| 19 | 2026-12-17 | [暮色中的巨型火柴森林](cases/cms-30cc1489/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/1aac23d6-79df-4290-9ebf-f5ee6aad70e2.jpg) |
+| 20 | 2026-12-17 | [渔夫与彩绘玻璃鱼](cases/cms-c47be544/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@0xileri](https://x.com/0xileri) | [原帖](https://x.com/0xileri/status/2132122231438458925) · [R2](https://awesome.raphael.app/materials/c2f24862-05e7-45e7-a2ef-9b50ef8b55ce.jpg) |
 
-为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 261 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
+为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 266 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
 
 ## Nano Banana 3 提示词编写指南（Prompting Guide）
 
