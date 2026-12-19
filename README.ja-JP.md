@@ -14,64 +14,64 @@
 
 | テキストテンプレート | CMS 同期事例 | 最終同期 (UTC) | README 上限 (SSR) | 全件一覧 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 285 | `2026-12-19T05:37:23Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
+| 8 | 298 | `2026-12-19T14:29:01Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
 
 ## カテゴリ別に探す
 
 | カテゴリ | テンプレート | 同期事例 | 主な内容 |
 | --- | ---: | ---: | --- |
-| [レイヤー分解・透過 PNG](categories/layers-transparent-png.md) | 1 | 39 | レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。 |
-| [編集可能 SVG・デザイン素材](categories/svg-design-assets.md) | 1 | 28 | API 経由の編集可能テキスト付き SVG、ベクターアイコン、ロゴ素材。 |
+| [レイヤー分解・透過 PNG](categories/layers-transparent-png.md) | 1 | 41 | レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。 |
+| [編集可能 SVG・デザイン素材](categories/svg-design-assets.md) | 1 | 29 | API 経由の編集可能テキスト付き SVG、ベクターアイコン、ロゴ素材。 |
 | [高精度・マルチターン編集](categories/precision-editing.md) | 1 | 3 | 特定オブジェクト置換、リライティング、変更禁止句を使った反復編集。 |
 | [ブランド・HEX 指定・商品撮影](categories/brand-hex-packaging.md) | 1 | 36 | HEX カラー・フォント指定を活用したパッケージ、EC 商品写真、広告。 |
-| [ポスター・文字表現](categories/posters-typography.md) | 1 | 49 | 雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。 |
+| [ポスター・文字表現](categories/posters-typography.md) | 1 | 51 | 雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。 |
 | [インフォグラフィック・UI・図解](categories/infographics-diagrams.md) | 1 | 23 | 図解・解説インフォグラフィック、Bento レイアウト、断面図、UI モック。 |
-| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 91 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
+| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 99 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
 | [3D・アイソメトリック・空間マップ](categories/3d-isometric-perception.md) | 1 | 16 | アイソメトリック表現、三面図、セグメンテーション・深度・法線マップ。 |
 
 <a id="cms-latest"></a>
 
-## 最新の同期ビジュアル事例（285）
+## 最新の同期ビジュアル事例（298）
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-c48600f3/README.md"><img src="https://awesome.raphael.app/materials/c85610b5-4aee-4ca4-a150-8d8929708b66.jpg" alt="腕表换钛灰表壳与 04:20 指针" width="360" /></a><br /><strong><a href="cases/cms-c48600f3/README.md">腕表换钛灰表壳与 04:20 指针</a></strong><br /><sub>高精度・マルチターン編集 · 2026-12-19 · @kimmonismus</sub><br /><sub>- Swap the brass case for slate titanium (#6E7A85) - Move the hands from 10:10 to 04:20</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-f4ff14b3/README.md"><img src="https://awesome.raphael.app/materials/db2d9a90-2ec5-40f1-9efa-245afac91ee8.jpg" alt="四个当代议题的负空间插画" width="360" /></a><br /><strong><a href="cases/cms-f4ff14b3/README.md">四个当代议题的负空间插画</a></strong><br /><sub>編集可能 SVG・デザイン素材 · 2026-12-19 · @Gdgtify</sub><br /><sub>$ SUbject : class Minimalist_Visual_Pun: def __init__(self, narrative=&quot;[$NARRATIVE]&quot;): self. style = &quot;Noma Bar edi…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-3dc497cf/README.md"><img src="https://awesome.raphael.app/materials/bcf32a6c-2c1b-4fbf-8f3e-01e9ea479f32.jpg" alt="壁炉与圣诞树旁的胶片人像 7" width="360" /></a><br /><strong><a href="cases/cms-3dc497cf/README.md">壁炉与圣诞树旁的胶片人像 7</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-19 · @michaelrabone</sub><br /><sub>Photo taken with disposable camera, woman with long wavy hair, sitting in front of roaring fireplace and Christmas…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-555f6c04/README.md"><img src="https://awesome.raphael.app/materials/01496b20-7a05-48c2-8f92-ca7a278bd344.jpg" alt="霓虹雨巷里的黄西装与透明伞" width="360" /></a><br /><strong><a href="cases/cms-555f6c04/README.md">霓虹雨巷里的黄西装与透明伞</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-19 · @createwithabs</sub><br /><sub>Photorealistic portrait of a man in a mustard-yellow suit holding a clear umbrella in a neon-lit rainy alley at ni…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-46e51886/README.md"><img src="https://awesome.raphael.app/materials/edc8d8e8-11c5-4f18-b5ad-3b2ab564a1ef.jpg" alt="雨夜油纸伞下的武侠人像" width="360" /></a><br /><strong><a href="cases/cms-46e51886/README.md">雨夜油纸伞下的武侠人像</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-18 · @Goodmanprotocol</sub><br /><sub>Create an ultra-realistic, cinematic fantasy portrait of a beautiful young East Asian woman dressed in traditional…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-8e30678e/README.md"><img src="https://awesome.raphael.app/materials/e585a5bc-d07b-4951-9c12-57f792acaef9.jpg" alt="阿尔卑斯雪道鱼眼滑雪人像" width="360" /></a><br /><strong><a href="cases/cms-8e30678e/README.md">阿尔卑斯雪道鱼眼滑雪人像</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-18 · @Goodmanprotocol</sub><br /><sub>Create an ultra-photorealistic winter sports photograph of a young woman standing on a snowy ski slope, captured f…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-9ebbeb94/README.md"><img src="https://awesome.raphael.app/materials/5848ab1c-781d-4a43-8829-8970113a18df.jpg" alt="落日球场的巨型高尔夫球广告" width="360" /></a><br /><strong><a href="cases/cms-9ebbeb94/README.md">落日球场的巨型高尔夫球广告</a></strong><br /><sub>編集可能 SVG・デザイン素材 · 2026-12-19 · @aniyaintel</sub><br /><sub>Luxury golf fashion campaign at golden hour on a premium golf course, athletic female golfer in elegant beige mono…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-2e1a3dc3/README.md"><img src="https://awesome.raphael.app/materials/5a7cdc3f-e555-4ce8-804d-a94ea9d72ca2.jpg" alt="积水大理石厅里的钴蓝大衣" width="360" /></a><br /><strong><a href="cases/cms-2e1a3dc3/README.md">积水大理石厅里的钴蓝大衣</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-19 · @createwithabs</sub><br /><sub>Photorealistic portrait of an adult man in a cobalt-blue tailored coat in a flooded marble hall, glowing paper boa…</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="cases/cms-0740a3ff/README.md"><img src="https://awesome.raphael.app/materials/16598d1c-8362-4416-bf92-5a7f89967488.jpg" alt="巨型球拍白棚网球海报" width="360" /></a><br /><strong><a href="cases/cms-0740a3ff/README.md">巨型球拍白棚网球海报</a></strong><br /><sub>ブランド・HEX 指定・商品撮影 · 2026-12-18 · @AIwithkhan</sub><br /><sub>A clean high-fashion sports editorial featuring a confident female tennis athlete in an all-white luxury tennis ou…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-fde86e0f/README.md"><img src="https://awesome.raphael.app/materials/47e8d094-ca36-49a7-8ca5-865c499151cc.jpg" alt="微缩裁缝与报纸丝绸礼服" width="360" /></a><br /><strong><a href="cases/cms-fde86e0f/README.md">微缩裁缝与报纸丝绸礼服</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-18 · @Maercihh</sub><br /><sub>A studio conceptual fashion photograph on a warm sand-beige seamless background with soft directional lighting and…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-1bd632ed/README.md"><img src="https://awesome.raphael.app/materials/1d2538c4-c625-44c0-b63a-e62c77a4dd51.jpg" alt="雪林红围巾三联人像" width="360" /></a><br /><strong><a href="cases/cms-1bd632ed/README.md">雪林红围巾三联人像</a></strong><br /><sub>ポスター・文字表現 · 2026-12-19 · @Ziha_ai</sub><br /><sub>Create a cinematic, ultra-realistic winter fashion photography collage in a vertical 3:4 format, divided into thre…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-4a791a2c/README.md"><img src="https://awesome.raphael.app/materials/772626c1-f582-4ce9-8fe6-9adbd306c20e.jpg" alt="厚底球鞋黑白线稿" width="360" /></a><br /><strong><a href="cases/cms-4a791a2c/README.md">厚底球鞋黑白线稿</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-19 · @Airijinpei</sub><br /><sub>create a stylish, highly detailed black-and-white fashion illustration of a pair of trendy chunky sneakers, inspir…</sub></td>
 </tr>
 </table>
 
 | # | 日付 | 事例 | カテゴリ | モデル | 作成者 | 出典 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-19 | [腕表换钛灰表壳与 04:20 指针](cases/cms-c48600f3/README.md) | 高精度・マルチターン編集 | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [投稿](https://x.com/kimmonismus/status/2130349132070125705) · [R2](https://awesome.raphael.app/materials/c85610b5-4aee-4ca4-a150-8d8929708b66.jpg) |
-| 2 | 2026-12-19 | [四个当代议题的负空间插画](cases/cms-f4ff14b3/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@Gdgtify](https://x.com/Gdgtify) | [投稿](https://x.com/Gdgtify/status/2130524590753648762) · [R2](https://awesome.raphael.app/materials/db2d9a90-2ec5-40f1-9efa-245afac91ee8.jpg) |
-| 3 | 2026-12-19 | [四个历史事件的负空间剪影](cases/cms-5631a959/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@Gdgtify](https://x.com/Gdgtify) | [投稿](https://x.com/Gdgtify/status/2130524590753648762) · [R2](https://awesome.raphael.app/materials/f49b090f-03ae-4290-bc67-7082bb5d47ce.jpg) |
-| 4 | 2026-12-18 | [雨夜油纸伞下的武侠人像](cases/cms-46e51886/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [投稿](https://x.com/Goodmanprotocol/status/2130639669029413253) · [R2](https://awesome.raphael.app/materials/edc8d8e8-11c5-4f18-b5ad-3b2ab564a1ef.jpg) |
-| 5 | 2026-12-18 | [阿尔卑斯雪道鱼眼滑雪人像](cases/cms-8e30678e/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [投稿](https://x.com/Goodmanprotocol/status/2132170853156868172) · [R2](https://awesome.raphael.app/materials/e585a5bc-d07b-4951-9c12-57f792acaef9.jpg) |
-| 6 | 2026-12-18 | [巨型球拍白棚网球海报](cases/cms-0740a3ff/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@AIwithkhan](https://x.com/AIwithkhan) | [投稿](https://x.com/AIwithkhan/status/2130676690930262091) · [R2](https://awesome.raphael.app/materials/16598d1c-8362-4416-bf92-5a7f89967488.jpg) |
-| 7 | 2026-12-18 | [微缩裁缝与报纸丝绸礼服](cases/cms-fde86e0f/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@Maercihh](https://x.com/Maercihh) | [投稿](https://x.com/Maercihh/status/2131008548499009836) · [R2](https://awesome.raphael.app/materials/47e8d094-ca36-49a7-8ca5-865c499151cc.jpg) |
-| 8 | 2026-12-18 | [沿撕纸边缘攀登的 2027 海报](cases/cms-4409ed78/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@Maercihh](https://x.com/Maercihh) | [投稿](https://x.com/Maercihh/status/2131008548499009836) · [R2](https://awesome.raphael.app/materials/959b521d-d13f-4f0d-9112-d2dab96f9385.jpg) |
-| 9 | 2026-12-18 | [燃烧报纸遮面的人像海报](cases/cms-dffe0ff2/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Maercihh](https://x.com/Maercihh) | [投稿](https://x.com/Maercihh/status/2131008548499009836) · [R2](https://awesome.raphael.app/materials/e0473d45-e2c9-467d-9989-aebfbc42e91c.jpg) |
-| 10 | 2026-12-18 | [酒红压纹上的金色双 C 徽章](cases/cms-b756874d/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2133324405975449865) · [R2](https://awesome.raphael.app/materials/2d1fdd9b-a9aa-4cb6-9170-755d9f9503e7.jpg) |
-| 11 | 2026-12-18 | [深蓝压纹上的洋基队徽](cases/cms-a339e093/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2133324405975449865) · [R2](https://awesome.raphael.app/materials/13629f59-1ed2-45e2-95d6-d4b54e4f1c12.jpg) |
-| 12 | 2026-12-18 | [铜棕浮雕上的 Claude 徽章](cases/cms-1e35294f/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2133324405975449865) · [R2](https://awesome.raphael.app/materials/5d121a8a-45c8-498a-9818-5c415307b351.jpg) |
-| 13 | 2026-12-18 | [墨绿压纹上的四叶徽章](cases/cms-5fd25b61/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2133324405975449865) · [R2](https://awesome.raphael.app/materials/e453ebca-6134-4f22-bc6f-823b5b74d587.jpg) |
-| 14 | 2026-12-18 | [《敦刻尔克》浮世绘复古海报](cases/cms-0f31eeca/README.md) | ポスター・文字表現 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2132777709101277624) · [R2](https://awesome.raphael.app/materials/34f41088-2f53-477d-9082-8606f507da94.jpg) |
-| 15 | 2026-12-18 | [停在麦当劳停车场的企业号星舰](cases/cms-b4a77691/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2132838120299315574) · [R2](https://awesome.raphael.app/materials/34aeb045-44d5-4907-9674-f0c50eea5dca.jpg) |
-| 16 | 2026-12-18 | [公元 33 年的耶路撒冷受难场景](cases/cms-467861d2/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@minchoi](https://x.com/minchoi) | [投稿](https://x.com/minchoi/status/2131246077324005687) · [R2](https://awesome.raphael.app/materials/e6ab4b18-ac87-4b19-ac0d-047858a3f66e.jpg) |
-| 17 | 2026-12-18 | [午饭后围坐沙发喝茶](cases/cms-0f075c89/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@Faeiz4Ai](https://x.com/Faeiz4Ai) | [投稿](https://x.com/Faeiz4Ai/status/2131723571831447781) · [R2](https://awesome.raphael.app/materials/a03a60f5-16d8-4e3e-ac03-d08644c19ec7.jpg) |
-| 18 | 2026-12-18 | [《怪形》与《八恶人》混搭电影海报 · 横版](cases/cms-59affead/README.md) | ポスター・文字表現 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2130603421812105249) · [R2](https://awesome.raphael.app/materials/ace0c074-2cba-46a7-a411-1e9521113b19.jpg) |
-| 19 | 2026-12-18 | [《怪形》与《八恶人》混搭电影海报 · 竖版](cases/cms-b54d2252/README.md) | ポスター・文字表現 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2130603421812105249) · [R2](https://awesome.raphael.app/materials/0c94a44a-5fd6-46ac-b8a5-fecedd724054.jpg) |
-| 20 | 2026-12-18 | [雪夜灯笼石桥网站首图（模型对照）](cases/cms-f4622269/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@MengTo](https://x.com/MengTo) | [投稿](https://x.com/MengTo/status/2131343683006190064) · [R2](https://awesome.raphael.app/materials/4afa5784-13db-4c15-9e98-0948d706dc69.jpg) |
+| 1 | 2026-12-19 | [壁炉与圣诞树旁的胶片人像 7](cases/cms-3dc497cf/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2131011051785277469) · [R2](https://awesome.raphael.app/materials/bcf32a6c-2c1b-4fbf-8f3e-01e9ea479f32.jpg) |
+| 2 | 2026-12-19 | [壁炉与圣诞树旁的胶片人像 6](cases/cms-14dda4d2/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2131011051785277469) · [R2](https://awesome.raphael.app/materials/1964f439-bbc5-4d42-9b5b-24184b47a4b4.jpg) |
+| 3 | 2026-12-19 | [壁炉与圣诞树旁的胶片人像 5](cases/cms-a2dfeb66/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2131011051785277469) · [R2](https://awesome.raphael.app/materials/3167d4ca-2ddb-462e-bfae-9e1972fea092.jpg) |
+| 4 | 2026-12-19 | [壁炉与圣诞树旁的胶片人像 4](cases/cms-a96db982/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2131011051785277469) · [R2](https://awesome.raphael.app/materials/f445febd-4d3a-40f4-ac7c-0beff75bc0f6.jpg) |
+| 5 | 2026-12-19 | [壁炉与圣诞树旁的胶片人像 3](cases/cms-44fee4fc/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2131011051785277469) · [R2](https://awesome.raphael.app/materials/def1ea67-f89b-410f-a7e1-3acf70071b47.jpg) |
+| 6 | 2026-12-19 | [壁炉与圣诞树旁的胶片人像 2](cases/cms-cdd96a8c/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2131011051785277469) · [R2](https://awesome.raphael.app/materials/6f23f222-9693-45fc-ad67-0b7dddf343cf.jpg) |
+| 7 | 2026-12-19 | [壁炉与圣诞树旁的胶片人像 1](cases/cms-51b5c730/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@michaelrabone](https://x.com/michaelrabone) | [投稿](https://x.com/michaelrabone/status/2131011051785277469) · [R2](https://awesome.raphael.app/materials/a505635a-f320-483c-b73b-a5d83a3781e7.jpg) |
+| 8 | 2026-12-19 | [霓虹雨巷里的黄西装与透明伞](cases/cms-555f6c04/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@createwithabs](https://x.com/createwithabs) | [投稿](https://x.com/createwithabs/status/2133193973628096638) · [R2](https://awesome.raphael.app/materials/01496b20-7a05-48c2-8f92-ca7a278bd344.jpg) |
+| 9 | 2026-12-19 | [落日球场的巨型高尔夫球广告](cases/cms-9ebbeb94/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@aniyaintel](https://x.com/aniyaintel) | [投稿](https://x.com/aniyaintel/status/2133465864813019551) · [R2](https://awesome.raphael.app/materials/5848ab1c-781d-4a43-8829-8970113a18df.jpg) |
+| 10 | 2026-12-19 | [积水大理石厅里的钴蓝大衣](cases/cms-2e1a3dc3/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@createwithabs](https://x.com/createwithabs) | [投稿](https://x.com/createwithabs/status/2133550468613967903) · [R2](https://awesome.raphael.app/materials/5a7cdc3f-e555-4ce8-804d-a94ea9d72ca2.jpg) |
+| 11 | 2026-12-19 | [雪林红围巾三联人像](cases/cms-1bd632ed/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Ziha_ai](https://x.com/Ziha_ai) | [投稿](https://x.com/Ziha_ai/status/2133499298793111922) · [R2](https://awesome.raphael.app/materials/1d2538c4-c625-44c0-b63a-e62c77a4dd51.jpg) |
+| 12 | 2026-12-19 | [厚底球鞋黑白线稿](cases/cms-4a791a2c/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@Airijinpei](https://x.com/Airijinpei) | [投稿](https://x.com/Airijinpei/status/2133533830317580387) · [R2](https://awesome.raphael.app/materials/772626c1-f582-4ce9-8fe6-9adbd306c20e.jpg) |
+| 13 | 2026-12-19 | [皮椅上的黑白男装人像](cases/cms-7c204aee/README.md) | ポスター・文字表現 | `nano-banana-3` | [@iamsoulAI](https://x.com/iamsoulAI) | [投稿](https://x.com/iamsoulAI/status/2133640338371985774) · [R2](https://awesome.raphael.app/materials/2eaf58c7-5865-4256-9338-83437082038d.jpg) |
+| 14 | 2026-12-19 | [腕表换钛灰表壳与 04:20 指针](cases/cms-c48600f3/README.md) | 高精度・マルチターン編集 | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [投稿](https://x.com/kimmonismus/status/2130349132070125705) · [R2](https://awesome.raphael.app/materials/c85610b5-4aee-4ca4-a150-8d8929708b66.jpg) |
+| 15 | 2026-12-19 | [四个当代议题的负空间插画](cases/cms-f4ff14b3/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@Gdgtify](https://x.com/Gdgtify) | [投稿](https://x.com/Gdgtify/status/2130524590753648762) · [R2](https://awesome.raphael.app/materials/db2d9a90-2ec5-40f1-9efa-245afac91ee8.jpg) |
+| 16 | 2026-12-19 | [四个历史事件的负空间剪影](cases/cms-5631a959/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@Gdgtify](https://x.com/Gdgtify) | [投稿](https://x.com/Gdgtify/status/2130524590753648762) · [R2](https://awesome.raphael.app/materials/f49b090f-03ae-4290-bc67-7082bb5d47ce.jpg) |
+| 17 | 2026-12-18 | [雨夜油纸伞下的武侠人像](cases/cms-46e51886/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [投稿](https://x.com/Goodmanprotocol/status/2130639669029413253) · [R2](https://awesome.raphael.app/materials/edc8d8e8-11c5-4f18-b5ad-3b2ab564a1ef.jpg) |
+| 18 | 2026-12-18 | [阿尔卑斯雪道鱼眼滑雪人像](cases/cms-8e30678e/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@Goodmanprotocol](https://x.com/Goodmanprotocol) | [投稿](https://x.com/Goodmanprotocol/status/2132170853156868172) · [R2](https://awesome.raphael.app/materials/e585a5bc-d07b-4951-9c12-57f792acaef9.jpg) |
+| 19 | 2026-12-18 | [巨型球拍白棚网球海报](cases/cms-0740a3ff/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@AIwithkhan](https://x.com/AIwithkhan) | [投稿](https://x.com/AIwithkhan/status/2130676690930262091) · [R2](https://awesome.raphael.app/materials/16598d1c-8362-4416-bf92-5a7f89967488.jpg) |
+| 20 | 2026-12-18 | [微缩裁缝与报纸丝绸礼服](cases/cms-fde86e0f/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@Maercihh](https://x.com/Maercihh) | [投稿](https://x.com/Maercihh/status/2131008548499009836) · [R2](https://awesome.raphael.app/materials/47e8d094-ca36-49a7-8ca5-865c499151cc.jpg) |
 
-GitHub SSR 維持のため最新 20 / 285 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
+GitHub SSR 維持のため最新 20 / 298 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
 
 ## Nano Banana 3 プロンプト作成ガイド（Prompting Guide）
 
