@@ -4,14 +4,16 @@
 
 [← 返回首页](../README.zh-CN.md) · [English](ALL_CASES.md) · **简体中文**
 
-共 **303** 条 CMS 同步案例 · 最近同步（UTC）：`2026-12-19T19:55:51Z` · 原始数据：[`content/cms-materials.json`](../content/cms-materials.json)
+共 **305** 条 CMS 同步案例 · 最近同步（UTC）：`2026-12-19T23:19:19Z` · 原始数据：[`content/cms-materials.json`](../content/cms-materials.json)
 
 [← 上一页](ALL_CASES.p3.zh-CN.md) · 第 4 / 4 页
 
 | # | 日期 | 案例 | 分类 | 版本 | 作者 | 来源 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 301 | 2026-12-09 | [广场上的共享滑板车塔](../cases/cms-0e930c7a/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/6dd02972-4969-4fa9-baf7-fad75c290aae.jpg) |
-| 302 | 2026-12-09 | [暗紫色奇幻韩漫分镜](../cases/cms-4ddc9246/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@viyaan_mishra](https://x.com/viyaan_mishra) | [原帖](https://x.com/viyaan_mishra/status/2130378417615077425) · [R2](https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg) |
-| 303 | 2026-12-09 | [甩发人像背景移除](../cases/cms-89943a27/README.zh-CN.md) | 图层拆解与透明 PNG | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [原帖](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |
+| 301 | 2026-12-09 | [机场跑道上的客厅布景](../cases/cms-bbc3d1ee/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/ef330904-fcaa-4c31-b069-c3c912bed073.jpg) |
+| 302 | 2026-12-09 | [荒漠停车场里的成排汽车](../cases/cms-ade3871a/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/cb0397de-ad0f-49d5-b4c6-4c7d527b8a74.jpg) |
+| 303 | 2026-12-09 | [广场上的共享滑板车塔](../cases/cms-0e930c7a/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@fofrAI](https://x.com/fofrAI) | [原帖](https://x.com/fofrAI/status/2130381776535347616) · [R2](https://awesome.raphael.app/materials/6dd02972-4969-4fa9-baf7-fad75c290aae.jpg) |
+| 304 | 2026-12-09 | [暗紫色奇幻韩漫分镜](../cases/cms-4ddc9246/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@viyaan_mishra](https://x.com/viyaan_mishra) | [原帖](https://x.com/viyaan_mishra/status/2130378417615077425) · [R2](https://awesome.raphael.app/materials/4da6eec8-495d-4508-ae3a-132cc3802d6f.jpg) |
+| 305 | 2026-12-09 | [甩发人像背景移除](../cases/cms-89943a27/README.zh-CN.md) | 图层拆解与透明 PNG | `nano-banana-3` | [@patrickassale](https://x.com/patrickassale) | [原帖](https://x.com/patrickassale/status/2130371677091750151) · [R2](https://awesome.raphael.app/materials/815696bd-0fd0-48ae-a6db-6191636d4f28.jpg) |
 
 [← 上一页](ALL_CASES.p3.zh-CN.md) · 第 4 / 4 页
