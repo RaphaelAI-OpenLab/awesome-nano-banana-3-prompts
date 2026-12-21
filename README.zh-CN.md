@@ -14,14 +14,14 @@
 
 | 起步文本模板 | CMS 实测视觉案例 | 最近 CMS 同步 (UTC) | 首页 SSR 体积上限 | 完整索引 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 324 | `2026-12-21T05:17:41Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
+| 8 | 325 | `2026-12-21T08:07:36Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
 
 ## 按能力分类浏览
 
 | 分类 | 文本模板 | 实测案例 | 覆盖方向 |
 | --- | ---: | ---: | --- |
 | [图层拆解与透明 PNG](categories/layers-transparent-png.zh-CN.md) | 1 | 47 | 原生图层分离、RGBA 真透明抠图、贴纸、徽标与 2D 游戏精灵。 |
-| [可编辑 SVG 与设计素材](categories/svg-design-assets.zh-CN.md) | 1 | 38 | 支持实时可编辑文字的分层 SVG、矢量图标、Logo 与品牌图形。 |
+| [可编辑 SVG 与设计素材](categories/svg-design-assets.zh-CN.md) | 1 | 39 | 支持实时可编辑文字的分层 SVG、矢量图标、Logo 与品牌图形。 |
 | [精准局部与多轮编辑](categories/precision-editing.zh-CN.md) | 1 | 4 | 单对象/局部替换、重打光、材质修改与严格 Keep Clause 稳定迭代。 |
 | [品牌、HEX 配色与商品包装](categories/brand-hex-packaging.zh-CN.md) | 1 | 39 | 锁定 HEX 色号与字体风格的商品包装、电商静物与商业广告。 |
 | [海报设计与精准文字排版](categories/posters-typography.zh-CN.md) | 1 | 52 | 杂志封面、活动海报、多语言营销 Banner 与高精度引号文案渲染。 |
@@ -31,47 +31,47 @@
 
 <a id="cms-latest"></a>
 
-## 最新实测视觉案例（324）
+## 最新实测视觉案例（325）
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-79828f09/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/87e1e086-74cc-4c85-b589-b6be7b4c2c92.jpg" alt="炭灰影棚三视图角色参考" width="360" /></a><br /><strong><a href="cases/cms-79828f09/README.zh-CN.md">炭灰影棚三视图角色参考</a></strong><br /><sub>可编辑 SVG 与设计素材 · 2026-12-21 · @VibeEverything</sub><br /><sub>Create one photorealistic 16:9 character reference sheet from two references. REFERENCES Image 1: identity only (f…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-00dd0c2d/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/cfc7bef7-07cb-4e31-b78d-2d33662e346f.jpg" alt="复古手提箱里的瑞士微缩铁路" width="360" /></a><br /><strong><a href="cases/cms-00dd0c2d/README.zh-CN.md">复古手提箱里的瑞士微缩铁路</a></strong><br /><sub>3D 等距与空间感知贴图 · 2026-12-21 · @eyishazyer</sub><br /><sub>Build a miniature Swiss railway landscape inside this open vintage suitcase. Fill the lower compartment with green…</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="cases/cms-adb1099a/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/a3cc90d3-b5ee-47ba-a682-81a9c43c63ae.jpg" alt="浴缸里的透明机械鸭" width="360" /></a><br /><strong><a href="cases/cms-adb1099a/README.zh-CN.md">浴缸里的透明机械鸭</a></strong><br /><sub>图层拆解与透明 PNG · 2026-12-21 · @eyishazyer</sub><br /><sub>Transform the yellow rubber duck into a transparent mechanical toy. Reveal miniature brass gears, springs, rotatin…</sub></td>
-</tr>
-<tr>
 <td width="50%" valign="top"><a href="cases/cms-ecdf4549/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/918fc3de-ef5f-4277-8fd1-826bbf43df11.jpg" alt="灰粉色《Lost in Time》黑胶唱片封套" width="360" /></a><br /><strong><a href="cases/cms-ecdf4549/README.zh-CN.md">灰粉色《Lost in Time》黑胶唱片封套</a></strong><br /><sub>品牌、HEX 配色与商品包装 · 2026-12-21 · @eyishazyer</sub><br /><sub>Redesign only the vinyl record sleeve in this photograph. Replace the existing black background with dusty pink #D…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-10e0a50c/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/0e5526d1-d8a5-4fec-8f91-bc70e9a1d73c.jpg" alt="拉丝不锈钢椅与酒红皮坐垫" width="360" /></a><br /><strong><a href="cases/cms-10e0a50c/README.zh-CN.md">拉丝不锈钢椅与酒红皮坐垫</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-21 · @eyishazyer</sub><br /><sub>Replace the wooden material of this chair with brushed stainless steel. Add a dark burgundy leather cushion to the…</sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-10e0a50c/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/0e5526d1-d8a5-4fec-8f91-bc70e9a1d73c.jpg" alt="拉丝不锈钢椅与酒红皮坐垫" width="360" /></a><br /><strong><a href="cases/cms-10e0a50c/README.zh-CN.md">拉丝不锈钢椅与酒红皮坐垫</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-21 · @eyishazyer</sub><br /><sub>Replace the wooden material of this chair with brushed stainless steel. Add a dark burgundy leather cushion to the…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-df761e10/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/6145754b-9fb2-484d-9aae-7d1def42fac0.jpg" alt="橄榄绿山标背包改款" width="360" /></a><br /><strong><a href="cases/cms-df761e10/README.zh-CN.md">橄榄绿山标背包改款</a></strong><br /><sub>品牌、HEX 配色与商品包装 · 2026-12-21 · @eyishazyer</sub><br /><sub>Change the red nylon fabric of this backpack to muted olive green #556B2F. Replace the black zippers and carrying…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-573fc923/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/48b025ed-54a6-4e31-9828-8b067086d126.jpg" alt="杂乱车库改成工具间" width="360" /></a><br /><strong><a href="cases/cms-573fc923/README.zh-CN.md">杂乱车库改成工具间</a></strong><br /><sub>精准局部与多轮编辑 · 2026-12-21 · @eyishazyer</sub><br /><sub>Remove the cardboard boxes, rubbish bags and scattered objects from this garage. Replace the cluttered wooden work…</sub></td>
 </tr>
 </table>
 
 | # | 日期 | 案例 | 分类 | 版本 | 作者 | 来源 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-21 | [复古手提箱里的瑞士微缩铁路](cases/cms-00dd0c2d/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344082450681997) · [R2](https://awesome.raphael.app/materials/cfc7bef7-07cb-4e31-b78d-2d33662e346f.jpg) |
-| 2 | 2026-12-21 | [浴缸里的透明机械鸭](cases/cms-adb1099a/README.zh-CN.md) | 图层拆解与透明 PNG | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344077056626722) · [R2](https://awesome.raphael.app/materials/a3cc90d3-b5ee-47ba-a682-81a9c43c63ae.jpg) |
-| 3 | 2026-12-21 | [灰粉色《Lost in Time》黑胶唱片封套](cases/cms-ecdf4549/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344072560509064) · [R2](https://awesome.raphael.app/materials/918fc3de-ef5f-4277-8fd1-826bbf43df11.jpg) |
-| 4 | 2026-12-21 | [拉丝不锈钢椅与酒红皮坐垫](cases/cms-10e0a50c/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344067925873137) · [R2](https://awesome.raphael.app/materials/0e5526d1-d8a5-4fec-8f91-bc70e9a1d73c.jpg) |
-| 5 | 2026-12-21 | [橄榄绿山标背包改款](cases/cms-df761e10/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344063752503513) · [R2](https://awesome.raphael.app/materials/6145754b-9fb2-484d-9aae-7d1def42fac0.jpg) |
-| 6 | 2026-12-21 | [杂乱车库改成工具间](cases/cms-573fc923/README.zh-CN.md) | 精准局部与多轮编辑 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344059239424088) · [R2](https://awesome.raphael.app/materials/48b025ed-54a6-4e31-9828-8b067086d126.jpg) |
-| 7 | 2026-12-21 | [枝头青蛙变成琥珀玻璃](cases/cms-41cf2430/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344054864736613) · [R2](https://awesome.raphael.app/materials/396cfe0f-4db4-4916-9701-0db87575f730.jpg) |
-| 8 | 2026-12-20 | [窗边奶油色毛衣自拍](cases/cms-682ae3c6/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@magsimich](https://x.com/magsimich) | [原帖](https://x.com/magsimich/status/2130360735909974362) · [R2](https://awesome.raphael.app/materials/34c0b85d-bf20-4b77-aff4-7cda5575252d.jpg) |
-| 9 | 2026-12-20 | [秋日公园四格生活拼贴](cases/cms-505ae368/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2132000750179844294) · [R2](https://awesome.raphael.app/materials/ebc85b56-f36e-4a55-88da-ff420591c961.jpg) |
-| 10 | 2026-12-20 | [杭州纸上微缩城](cases/cms-c0b2ea3e/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@boss_leo_liu](https://x.com/boss_leo_liu) | [原帖](https://x.com/boss_leo_liu/status/2133176572861718625) · [R2](https://awesome.raphael.app/materials/30548972-0663-44d6-b22d-60c0b7339882.jpg) |
-| 11 | 2026-12-20 | [北京纸上微缩城](cases/cms-b75e9d30/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@boss_leo_liu](https://x.com/boss_leo_liu) | [原帖](https://x.com/boss_leo_liu/status/2133176572861718625) · [R2](https://awesome.raphael.app/materials/5153c76a-f7f1-467b-b912-f45b994f4653.jpg) |
-| 12 | 2026-12-20 | [公寓门口的冰咖啡街拍](cases/cms-44ff7c0c/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@sammgrowth](https://x.com/sammgrowth) | [原帖](https://x.com/sammgrowth/status/2130974799258362202) · [R2](https://awesome.raphael.app/materials/7af36a34-51e3-447f-9885-4896ac6b34c6.jpg) |
-| 13 | 2026-12-20 | [红白运动鞋气垫微距](cases/cms-e7399810/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/a9d59109-d1c0-4516-b91f-30c1cc3ef762.jpg) |
-| 14 | 2026-12-20 | [Wilson 网球拍拍框微距](cases/cms-c8ced17b/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/fb967327-500f-4068-bcaa-2c5290b00eb4.jpg) |
-| 15 | 2026-12-20 | [CAT 黄色液压缸微距](cases/cms-fa1e69e2/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/23bcdff9-68ba-4509-ae1b-afb1fbb9436a.jpg) |
-| 16 | 2026-12-20 | [苹果手机镜头边框微距](cases/cms-9100a636/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/1d6fba3f-7755-439d-b2c7-cc1c196f700c.jpg) |
-| 17 | 2026-12-20 | [DHL 黄色快递纸箱微距](cases/cms-790bc785/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/787d2c7a-96e5-4915-979e-b5266be00bb4.jpg) |
-| 18 | 2026-12-20 | [梅赛德斯-奔驰立标微距](cases/cms-7d0cc4bc/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/edd2846b-3648-403b-bafc-9061fce44c87.jpg) |
-| 19 | 2026-12-20 | [腕表滚花表冠微距](cases/cms-88a2a71c/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/0ecd59b4-5398-4a55-b198-e3f39d2ff80b.jpg) |
-| 20 | 2026-12-19 | [DHL 深棕烫金收藏认证卡](cases/cms-f55b1901/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130392121224081425) · [R2](https://awesome.raphael.app/materials/c500cf48-2709-4ab9-830c-2a17bb595259.jpg) |
+| 1 | 2026-12-21 | [炭灰影棚三视图角色参考](cases/cms-79828f09/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@VibeEverything](https://x.com/VibeEverything) | [原帖](https://x.com/VibeEverything/status/2133179304234398081) · [R2](https://awesome.raphael.app/materials/87e1e086-74cc-4c85-b589-b6be7b4c2c92.jpg) |
+| 2 | 2026-12-21 | [复古手提箱里的瑞士微缩铁路](cases/cms-00dd0c2d/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344082450681997) · [R2](https://awesome.raphael.app/materials/cfc7bef7-07cb-4e31-b78d-2d33662e346f.jpg) |
+| 3 | 2026-12-21 | [浴缸里的透明机械鸭](cases/cms-adb1099a/README.zh-CN.md) | 图层拆解与透明 PNG | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344077056626722) · [R2](https://awesome.raphael.app/materials/a3cc90d3-b5ee-47ba-a682-81a9c43c63ae.jpg) |
+| 4 | 2026-12-21 | [灰粉色《Lost in Time》黑胶唱片封套](cases/cms-ecdf4549/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344072560509064) · [R2](https://awesome.raphael.app/materials/918fc3de-ef5f-4277-8fd1-826bbf43df11.jpg) |
+| 5 | 2026-12-21 | [拉丝不锈钢椅与酒红皮坐垫](cases/cms-10e0a50c/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344067925873137) · [R2](https://awesome.raphael.app/materials/0e5526d1-d8a5-4fec-8f91-bc70e9a1d73c.jpg) |
+| 6 | 2026-12-21 | [橄榄绿山标背包改款](cases/cms-df761e10/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344063752503513) · [R2](https://awesome.raphael.app/materials/6145754b-9fb2-484d-9aae-7d1def42fac0.jpg) |
+| 7 | 2026-12-21 | [杂乱车库改成工具间](cases/cms-573fc923/README.zh-CN.md) | 精准局部与多轮编辑 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344059239424088) · [R2](https://awesome.raphael.app/materials/48b025ed-54a6-4e31-9828-8b067086d126.jpg) |
+| 8 | 2026-12-21 | [枝头青蛙变成琥珀玻璃](cases/cms-41cf2430/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344054864736613) · [R2](https://awesome.raphael.app/materials/396cfe0f-4db4-4916-9701-0db87575f730.jpg) |
+| 9 | 2026-12-20 | [窗边奶油色毛衣自拍](cases/cms-682ae3c6/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@magsimich](https://x.com/magsimich) | [原帖](https://x.com/magsimich/status/2130360735909974362) · [R2](https://awesome.raphael.app/materials/34c0b85d-bf20-4b77-aff4-7cda5575252d.jpg) |
+| 10 | 2026-12-20 | [秋日公园四格生活拼贴](cases/cms-505ae368/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Naiknelofar788](https://x.com/Naiknelofar788) | [原帖](https://x.com/Naiknelofar788/status/2132000750179844294) · [R2](https://awesome.raphael.app/materials/ebc85b56-f36e-4a55-88da-ff420591c961.jpg) |
+| 11 | 2026-12-20 | [杭州纸上微缩城](cases/cms-c0b2ea3e/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@boss_leo_liu](https://x.com/boss_leo_liu) | [原帖](https://x.com/boss_leo_liu/status/2133176572861718625) · [R2](https://awesome.raphael.app/materials/30548972-0663-44d6-b22d-60c0b7339882.jpg) |
+| 12 | 2026-12-20 | [北京纸上微缩城](cases/cms-b75e9d30/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@boss_leo_liu](https://x.com/boss_leo_liu) | [原帖](https://x.com/boss_leo_liu/status/2133176572861718625) · [R2](https://awesome.raphael.app/materials/5153c76a-f7f1-467b-b912-f45b994f4653.jpg) |
+| 13 | 2026-12-20 | [公寓门口的冰咖啡街拍](cases/cms-44ff7c0c/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@sammgrowth](https://x.com/sammgrowth) | [原帖](https://x.com/sammgrowth/status/2130974799258362202) · [R2](https://awesome.raphael.app/materials/7af36a34-51e3-447f-9885-4896ac6b34c6.jpg) |
+| 14 | 2026-12-20 | [红白运动鞋气垫微距](cases/cms-e7399810/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/a9d59109-d1c0-4516-b91f-30c1cc3ef762.jpg) |
+| 15 | 2026-12-20 | [Wilson 网球拍拍框微距](cases/cms-c8ced17b/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/fb967327-500f-4068-bcaa-2c5290b00eb4.jpg) |
+| 16 | 2026-12-20 | [CAT 黄色液压缸微距](cases/cms-fa1e69e2/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/23bcdff9-68ba-4509-ae1b-afb1fbb9436a.jpg) |
+| 17 | 2026-12-20 | [苹果手机镜头边框微距](cases/cms-9100a636/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/1d6fba3f-7755-439d-b2c7-cc1c196f700c.jpg) |
+| 18 | 2026-12-20 | [DHL 黄色快递纸箱微距](cases/cms-790bc785/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/787d2c7a-96e5-4915-979e-b5266be00bb4.jpg) |
+| 19 | 2026-12-20 | [梅赛德斯-奔驰立标微距](cases/cms-7d0cc4bc/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/edd2846b-3648-403b-bafc-9061fce44c87.jpg) |
+| 20 | 2026-12-20 | [腕表滚花表冠微距](cases/cms-88a2a71c/README.zh-CN.md) | 可编辑 SVG 与设计素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [原帖](https://x.com/AmirMushich/status/2130427864667615647) · [R2](https://awesome.raphael.app/materials/0ecd59b4-5398-4a55-b198-e3f39d2ff80b.jpg) |
 
-为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 324 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
+为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 325 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
 
 ## Nano Banana 3 提示词编写指南（Prompting Guide）
 
