@@ -18,10 +18,11 @@ In [Reference Image 1: living room photo], replace only the blue velvet armchair
 
 > 纯文本起步模板。多轮编辑时建议每轮只改一个元素，并用明确的非改动清单收尾。
 
-## CMS 实测视觉案例（共 3 条）
+## CMS 实测视觉案例（共 4 条）
 
 | # | 日期 | 案例 | 版本 | 作者 | 来源 |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-19 | [腕表换钛灰表壳与 04:20 指针](../cases/cms-c48600f3/README.zh-CN.md) | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [原帖](https://x.com/kimmonismus/status/2130349132070125705) · [R2](https://awesome.raphael.app/materials/c85610b5-4aee-4ca4-a150-8d8929708b66.jpg) |
-| 2 | 2026-12-11 | [《The Vermilion Mask》红黑漫画书脊](../cases/cms-a5001441/README.zh-CN.md) | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/97810822-846b-4055-bf9e-5d9ef5c8cf41.jpg) |
-| 3 | 2026-12-09 | [耳机皮革精准换橙色](../cases/cms-7d5f4adc/README.zh-CN.md) | `nano-banana-3` | [@maobao_ai](https://x.com/maobao_ai) | [原帖](https://x.com/maobao_ai/status/2130511732489797776) · [R2](https://awesome.raphael.app/materials/e303a880-e1c1-4a05-b211-d32696b7d783.jpg) |
+| 1 | 2026-12-21 | [杂乱车库改成工具间](../cases/cms-573fc923/README.zh-CN.md) | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [原帖](https://x.com/eyishazyer/status/2131344059239424088) · [R2](https://awesome.raphael.app/materials/48b025ed-54a6-4e31-9828-8b067086d126.jpg) |
+| 2 | 2026-12-19 | [腕表换钛灰表壳与 04:20 指针](../cases/cms-c48600f3/README.zh-CN.md) | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [原帖](https://x.com/kimmonismus/status/2130349132070125705) · [R2](https://awesome.raphael.app/materials/c85610b5-4aee-4ca4-a150-8d8929708b66.jpg) |
+| 3 | 2026-12-11 | [《The Vermilion Mask》红黑漫画书脊](../cases/cms-a5001441/README.zh-CN.md) | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [原帖](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/97810822-846b-4055-bf9e-5d9ef5c8cf41.jpg) |
+| 4 | 2026-12-09 | [耳机皮革精准换橙色](../cases/cms-7d5f4adc/README.zh-CN.md) | `nano-banana-3` | [@maobao_ai](https://x.com/maobao_ai) | [原帖](https://x.com/maobao_ai/status/2130511732489797776) · [R2](https://awesome.raphael.app/materials/e303a880-e1c1-4a05-b211-d32696b7d783.jpg) |
