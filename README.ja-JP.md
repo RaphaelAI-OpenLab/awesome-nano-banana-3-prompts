@@ -14,64 +14,64 @@
 
 | テキストテンプレート | CMS 同期事例 | 最終同期 (UTC) | README 上限 (SSR) | 全件一覧 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 337 | `2026-12-22T19:34:14Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
+| 8 | 341 | `2026-12-23T00:40:01Z` | `96 KB` | [全件インデックス](docs/ALL_CASES.md) |
 
 ## カテゴリ別に探す
 
 | カテゴリ | テンプレート | 同期事例 | 主な内容 |
 | --- | ---: | ---: | --- |
-| [レイヤー分解・透過 PNG](categories/layers-transparent-png.md) | 1 | 48 | レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。 |
+| [レイヤー分解・透過 PNG](categories/layers-transparent-png.md) | 1 | 49 | レイヤー分離、透過背景の切り抜き、ステッカー、バッジ、2D スプライト。 |
 | [編集可能 SVG・デザイン素材](categories/svg-design-assets.md) | 1 | 41 | API 経由の編集可能テキスト付き SVG、ベクターアイコン、ロゴ素材。 |
 | [高精度・マルチターン編集](categories/precision-editing.md) | 1 | 4 | 特定オブジェクト置換、リライティング、変更禁止句を使った反復編集。 |
 | [ブランド・HEX 指定・商品撮影](categories/brand-hex-packaging.md) | 1 | 40 | HEX カラー・フォント指定を活用したパッケージ、EC 商品写真、広告。 |
-| [ポスター・文字表現](categories/posters-typography.md) | 1 | 56 | 雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。 |
+| [ポスター・文字表現](categories/posters-typography.md) | 1 | 57 | 雑誌カバー、イベントポスター、多言語バナー、正確なテキスト描画。 |
 | [インフォグラフィック・UI・図解](categories/infographics-diagrams.md) | 1 | 24 | 図解・解説インフォグラフィック、Bento レイアウト、断面図、UI モック。 |
-| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 105 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
+| [キャラクター・複数参照一貫性](categories/characters-consistency.md) | 1 | 107 | 人物ポートレート、複数参照での顔・商品一貫性、ストーリーボード。 |
 | [3D・アイソメトリック・空間マップ](categories/3d-isometric-perception.md) | 1 | 19 | アイソメトリック表現、三面図、セグメンテーション・深度・法線マップ。 |
 
 <a id="cms-latest"></a>
 
-## 最新の同期ビジュアル事例（337）
+## 最新の同期ビジュアル事例（341）
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="cases/cms-3c65c3d4/README.md"><img src="https://awesome.raphael.app/materials/f72aa5bd-e2b0-468e-a1f1-ad8c680fcf90.jpg" alt="阳光下的草地自拍" width="360" /></a><br /><strong><a href="cases/cms-3c65c3d4/README.md">阳光下的草地自拍</a></strong><br /><sub>ポスター・文字表現 · 2026-12-23 · @chrisonss</sub><br /><sub>{ &quot;image_type&quot;: &quot;ultra-realistic candid smartphone selfie&quot;, &quot;subject&quot;: { &quot;gender&quot;: &quot;female&quot;, &quot;age&quot;: &quot;young adult,…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-c25784e5/README.md"><img src="https://awesome.raphael.app/materials/b2b120ff-b073-40d5-aabb-a982d9216539.jpg" alt="移除护手霜瓶后的木桌" width="360" /></a><br /><strong><a href="cases/cms-c25784e5/README.md">移除护手霜瓶后的木桌</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-23 · @uyui_ai</sub><br /><sub>背景・びん・ラベル・その他に分けて</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-baea0986/README.md"><img src="https://awesome.raphael.app/materials/d4f1ed93-19ad-46fc-9ea3-43d5d9f0c5b6.jpg" alt="旧电视堆里的甜甜圈浣熊" width="360" /></a><br /><strong><a href="cases/cms-baea0986/README.md">旧电视堆里的甜甜圈浣熊</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-23 · @hanaponodata</sub><br /><sub>Raccoon, 16K resolution, slopcore, metamaximalist, metamodernist</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-25046723/README.md"><img src="https://awesome.raphael.app/materials/3a1cd5f4-3068-4f75-8a4b-3c518e1ded0d.jpg" alt="石板街道上的全黑男装街拍" width="360" /></a><br /><strong><a href="cases/cms-25046723/README.md">石板街道上的全黑男装街拍</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-22 · @pictsbyai</sub><br /><sub>Centered in a full-length posed stance, a young handsome man leans lightly against a low stone ledge at a 45-degre…</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="cases/cms-41e05a23/README.md"><img src="https://awesome.raphael.app/materials/ad391f5a-c19d-4db8-8f0e-013df1d5a4d3.jpg" alt="大理石旋梯旁的皮夹克男装人像" width="360" /></a><br /><strong><a href="cases/cms-41e05a23/README.md">大理石旋梯旁的皮夹克男装人像</a></strong><br /><sub>ブランド・HEX 指定・商品撮影 · 2026-12-22 · @pictsbyai</sub><br /><sub>Positioned along the lower-center-left third in a three-quarter environmental portrait, a young man wears a relaxe…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-c2667fa0/README.md"><img src="https://awesome.raphael.app/materials/735822e9-498c-4c7f-b949-f422b0c8f852.jpg" alt="橘猫扑蝶手绘海报" width="360" /></a><br /><strong><a href="cases/cms-c2667fa0/README.md">橘猫扑蝶手绘海报</a></strong><br /><sub>ポスター・文字表現 · 2026-12-22 · @Just_sharon7</sub><br /><sub>{ &quot;project&quot;: { &quot;title&quot;: &quot;Minimal Hand-Drawn Memory Poster&quot;, &quot;type&quot;: &quot;Photographic and Illustrated Split Poster&quot;, &quot;…</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-e8d6114e/README.md"><img src="https://awesome.raphael.app/materials/107764e4-1b8e-494a-be90-e82e18571f48.jpg" alt="金毛幼犬去背景" width="360" /></a><br /><strong><a href="cases/cms-e8d6114e/README.md">金毛幼犬去背景</a></strong><br /><sub>レイヤー分解・透過 PNG · 2026-12-22 · @kimmonismus</sub><br /><sub>remove the background.</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-2de416e7/README.md"><img src="https://awesome.raphael.app/materials/1b65c686-fc73-4be4-bbd3-9dff03170a36.jpg" alt="窗外有飞鲸的客厅" width="360" /></a><br /><strong><a href="cases/cms-2de416e7/README.md">窗外有飞鲸的客厅</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-22 · @vamsibatchuk</sub><br /><sub>a perfectly normal image at first sight but the more you look at it the weirder things get</sub></td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-b03717ff/README.md"><img src="https://awesome.raphael.app/materials/7950bf3e-d590-40b9-91fa-19969ca00451.jpg" alt="粉色电竞房里的沙发飞吻" width="360" /></a><br /><strong><a href="cases/cms-b03717ff/README.md">粉色电竞房里的沙发飞吻</a></strong><br /><sub>キャラクター・複数参照一貫性 · 2026-12-22 · @Just_sharon7</sub><br /><sub>Ultra-realistic full-body portrait of a beautiful 23-year-old blonde woman with soft, bouncy waves, feathered curt…</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-907fe6c6/README.md"><img src="https://awesome.raphael.app/materials/af4e57b2-144d-493f-b415-e6a173a0667e.jpg" alt="欧式餐厅暖光人像" width="360" /></a><br /><strong><a href="cases/cms-907fe6c6/README.md">欧式餐厅暖光人像</a></strong><br /><sub>インフォグラフィック・UI・図解 · 2026-12-22 · @aniyaintel</sub><br /><sub>Create an ultra-photorealistic luxury lifestyle photograph of a naturally beautiful young woman sitting at an eleg…</sub></td>
 </tr>
 </table>
 
 | # | 日付 | 事例 | カテゴリ | モデル | 作成者 | 出典 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-22 | [大理石旋梯旁的皮夹克男装人像](cases/cms-41e05a23/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@pictsbyai](https://x.com/pictsbyai) | [投稿](https://x.com/pictsbyai/status/2134201569642168781) · [R2](https://awesome.raphael.app/materials/ad391f5a-c19d-4db8-8f0e-013df1d5a4d3.jpg) |
-| 2 | 2026-12-22 | [橘猫扑蝶手绘海报](cases/cms-c2667fa0/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [投稿](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/735822e9-498c-4c7f-b949-f422b0c8f852.jpg) |
-| 3 | 2026-12-22 | [夕阳花田手绘海报](cases/cms-afb598ec/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [投稿](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/8882c693-6a86-43f9-84b6-efa6ee621a5a.jpg) |
-| 4 | 2026-12-22 | [雨中红伞手绘海报](cases/cms-5165c893/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [投稿](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/d7432bcd-371c-47de-9502-92ae4c5443a8.jpg) |
-| 5 | 2026-12-22 | [海边蓝裙与气球手绘海报](cases/cms-cc8a61db/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [投稿](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/5397f4a9-c877-42f6-b885-297c5ec23723.jpg) |
-| 6 | 2026-12-22 | [金毛幼犬去背景](cases/cms-e8d6114e/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [投稿](https://x.com/kimmonismus/status/2130349355316166970) · [R2](https://awesome.raphael.app/materials/107764e4-1b8e-494a-be90-e82e18571f48.jpg) |
-| 7 | 2026-12-22 | [窗外有飞鲸的客厅](cases/cms-2de416e7/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@vamsibatchuk](https://x.com/vamsibatchuk) | [投稿](https://x.com/vamsibatchuk/status/2130583963534327918) · [R2](https://awesome.raphael.app/materials/1b65c686-fc73-4be4-bbd3-9dff03170a36.jpg) |
-| 8 | 2026-12-22 | [粉色电竞房里的沙发飞吻](cases/cms-b03717ff/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [投稿](https://x.com/Just_sharon7/status/2133967006575853684) · [R2](https://awesome.raphael.app/materials/7950bf3e-d590-40b9-91fa-19969ca00451.jpg) |
-| 9 | 2026-12-22 | [欧式餐厅暖光人像](cases/cms-907fe6c6/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@aniyaintel](https://x.com/aniyaintel) | [投稿](https://x.com/aniyaintel/status/2132338596644610056) · [R2](https://awesome.raphael.app/materials/af4e57b2-144d-493f-b415-e6a173a0667e.jpg) |
-| 10 | 2026-12-21 | [卧室里的星星 T 恤试穿广告](cases/cms-f5148205/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@leayaana](https://x.com/leayaana) | [投稿](https://x.com/leayaana/status/2132502876111147081) · [R2](https://awesome.raphael.app/materials/d45a6955-5deb-40d8-9d2b-058c895b3157.jpg) |
-| 11 | 2026-12-21 | [藏在清水混凝土建筑里的名字](cases/cms-e1a4c709/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@nateherk](https://x.com/nateherk) | [投稿](https://x.com/nateherk/status/2131085963816251727) |
-| 12 | 2026-12-21 | [Porsche 深色烫金收藏认证卡](cases/cms-405a2b98/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2130392121224081425) · [R2](https://awesome.raphael.app/materials/da148c8c-9191-41c8-a87b-a60d2c1a648e.jpg) |
-| 13 | 2026-12-21 | [炭灰影棚三视图角色参考](cases/cms-79828f09/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@VibeEverything](https://x.com/VibeEverything) | [投稿](https://x.com/VibeEverything/status/2133179304234398081) · [R2](https://awesome.raphael.app/materials/87e1e086-74cc-4c85-b589-b6be7b4c2c92.jpg) |
-| 14 | 2026-12-21 | [复古手提箱里的瑞士微缩铁路](cases/cms-00dd0c2d/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [投稿](https://x.com/eyishazyer/status/2131344082450681997) · [R2](https://awesome.raphael.app/materials/cfc7bef7-07cb-4e31-b78d-2d33662e346f.jpg) |
-| 15 | 2026-12-21 | [浴缸里的透明机械鸭](cases/cms-adb1099a/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [投稿](https://x.com/eyishazyer/status/2131344077056626722) · [R2](https://awesome.raphael.app/materials/a3cc90d3-b5ee-47ba-a682-81a9c43c63ae.jpg) |
-| 16 | 2026-12-21 | [灰粉色《Lost in Time》黑胶唱片封套](cases/cms-ecdf4549/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [投稿](https://x.com/eyishazyer/status/2131344072560509064) · [R2](https://awesome.raphael.app/materials/918fc3de-ef5f-4277-8fd1-826bbf43df11.jpg) |
-| 17 | 2026-12-21 | [拉丝不锈钢椅与酒红皮坐垫](cases/cms-10e0a50c/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [投稿](https://x.com/eyishazyer/status/2131344067925873137) · [R2](https://awesome.raphael.app/materials/0e5526d1-d8a5-4fec-8f91-bc70e9a1d73c.jpg) |
-| 18 | 2026-12-21 | [橄榄绿山标背包改款](cases/cms-df761e10/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [投稿](https://x.com/eyishazyer/status/2131344063752503513) · [R2](https://awesome.raphael.app/materials/6145754b-9fb2-484d-9aae-7d1def42fac0.jpg) |
-| 19 | 2026-12-21 | [杂乱车库改成工具间](cases/cms-573fc923/README.md) | 高精度・マルチターン編集 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [投稿](https://x.com/eyishazyer/status/2131344059239424088) · [R2](https://awesome.raphael.app/materials/48b025ed-54a6-4e31-9828-8b067086d126.jpg) |
-| 20 | 2026-12-21 | [枝头青蛙变成琥珀玻璃](cases/cms-41cf2430/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [投稿](https://x.com/eyishazyer/status/2131344054864736613) · [R2](https://awesome.raphael.app/materials/396cfe0f-4db4-4916-9701-0db87575f730.jpg) |
+| 1 | 2026-12-23 | [阳光下的草地自拍](cases/cms-3c65c3d4/README.md) | ポスター・文字表現 | `nano-banana-3` | [@chrisonss](https://x.com/chrisonss) | [投稿](https://x.com/chrisonss/status/2132897739453194714) · [R2](https://awesome.raphael.app/materials/f72aa5bd-e2b0-468e-a1f1-ad8c680fcf90.jpg) |
+| 2 | 2026-12-23 | [移除护手霜瓶后的木桌](cases/cms-c25784e5/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@uyui_ai](https://x.com/uyui_ai) | [投稿](https://x.com/uyui_ai/status/2131974032891539726) · [R2](https://awesome.raphael.app/materials/b2b120ff-b073-40d5-aabb-a982d9216539.jpg) |
+| 3 | 2026-12-23 | [旧电视堆里的甜甜圈浣熊](cases/cms-baea0986/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@hanaponodata](https://x.com/hanaponodata) | [投稿](https://x.com/hanaponodata/status/2132231458471518514) · [R2](https://awesome.raphael.app/materials/d4f1ed93-19ad-46fc-9ea3-43d5d9f0c5b6.jpg) |
+| 4 | 2026-12-22 | [石板街道上的全黑男装街拍](cases/cms-25046723/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@pictsbyai](https://x.com/pictsbyai) | [投稿](https://x.com/pictsbyai/status/2134563957553676708) · [R2](https://awesome.raphael.app/materials/3a1cd5f4-3068-4f75-8a4b-3c518e1ded0d.jpg) |
+| 5 | 2026-12-22 | [大理石旋梯旁的皮夹克男装人像](cases/cms-41e05a23/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@pictsbyai](https://x.com/pictsbyai) | [投稿](https://x.com/pictsbyai/status/2134201569642168781) · [R2](https://awesome.raphael.app/materials/ad391f5a-c19d-4db8-8f0e-013df1d5a4d3.jpg) |
+| 6 | 2026-12-22 | [橘猫扑蝶手绘海报](cases/cms-c2667fa0/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [投稿](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/735822e9-498c-4c7f-b949-f422b0c8f852.jpg) |
+| 7 | 2026-12-22 | [夕阳花田手绘海报](cases/cms-afb598ec/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [投稿](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/8882c693-6a86-43f9-84b6-efa6ee621a5a.jpg) |
+| 8 | 2026-12-22 | [雨中红伞手绘海报](cases/cms-5165c893/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [投稿](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/d7432bcd-371c-47de-9502-92ae4c5443a8.jpg) |
+| 9 | 2026-12-22 | [海边蓝裙与气球手绘海报](cases/cms-cc8a61db/README.md) | ポスター・文字表現 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [投稿](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/5397f4a9-c877-42f6-b885-297c5ec23723.jpg) |
+| 10 | 2026-12-22 | [金毛幼犬去背景](cases/cms-e8d6114e/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [投稿](https://x.com/kimmonismus/status/2130349355316166970) · [R2](https://awesome.raphael.app/materials/107764e4-1b8e-494a-be90-e82e18571f48.jpg) |
+| 11 | 2026-12-22 | [窗外有飞鲸的客厅](cases/cms-2de416e7/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@vamsibatchuk](https://x.com/vamsibatchuk) | [投稿](https://x.com/vamsibatchuk/status/2130583963534327918) · [R2](https://awesome.raphael.app/materials/1b65c686-fc73-4be4-bbd3-9dff03170a36.jpg) |
+| 12 | 2026-12-22 | [粉色电竞房里的沙发飞吻](cases/cms-b03717ff/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [投稿](https://x.com/Just_sharon7/status/2133967006575853684) · [R2](https://awesome.raphael.app/materials/7950bf3e-d590-40b9-91fa-19969ca00451.jpg) |
+| 13 | 2026-12-22 | [欧式餐厅暖光人像](cases/cms-907fe6c6/README.md) | インフォグラフィック・UI・図解 | `nano-banana-3` | [@aniyaintel](https://x.com/aniyaintel) | [投稿](https://x.com/aniyaintel/status/2132338596644610056) · [R2](https://awesome.raphael.app/materials/af4e57b2-144d-493f-b415-e6a173a0667e.jpg) |
+| 14 | 2026-12-21 | [卧室里的星星 T 恤试穿广告](cases/cms-f5148205/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@leayaana](https://x.com/leayaana) | [投稿](https://x.com/leayaana/status/2132502876111147081) · [R2](https://awesome.raphael.app/materials/d45a6955-5deb-40d8-9d2b-058c895b3157.jpg) |
+| 15 | 2026-12-21 | [藏在清水混凝土建筑里的名字](cases/cms-e1a4c709/README.md) | キャラクター・複数参照一貫性 | `nano-banana-3` | [@nateherk](https://x.com/nateherk) | [投稿](https://x.com/nateherk/status/2131085963816251727) |
+| 16 | 2026-12-21 | [Porsche 深色烫金收藏认证卡](cases/cms-405a2b98/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@AmirMushich](https://x.com/AmirMushich) | [投稿](https://x.com/AmirMushich/status/2130392121224081425) · [R2](https://awesome.raphael.app/materials/da148c8c-9191-41c8-a87b-a60d2c1a648e.jpg) |
+| 17 | 2026-12-21 | [炭灰影棚三视图角色参考](cases/cms-79828f09/README.md) | 編集可能 SVG・デザイン素材 | `nano-banana-3` | [@VibeEverything](https://x.com/VibeEverything) | [投稿](https://x.com/VibeEverything/status/2133179304234398081) · [R2](https://awesome.raphael.app/materials/87e1e086-74cc-4c85-b589-b6be7b4c2c92.jpg) |
+| 18 | 2026-12-21 | [复古手提箱里的瑞士微缩铁路](cases/cms-00dd0c2d/README.md) | 3D・アイソメトリック・空間マップ | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [投稿](https://x.com/eyishazyer/status/2131344082450681997) · [R2](https://awesome.raphael.app/materials/cfc7bef7-07cb-4e31-b78d-2d33662e346f.jpg) |
+| 19 | 2026-12-21 | [浴缸里的透明机械鸭](cases/cms-adb1099a/README.md) | レイヤー分解・透過 PNG | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [投稿](https://x.com/eyishazyer/status/2131344077056626722) · [R2](https://awesome.raphael.app/materials/a3cc90d3-b5ee-47ba-a682-81a9c43c63ae.jpg) |
+| 20 | 2026-12-21 | [灰粉色《Lost in Time》黑胶唱片封套](cases/cms-ecdf4549/README.md) | ブランド・HEX 指定・商品撮影 | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [投稿](https://x.com/eyishazyer/status/2131344072560509064) · [R2](https://awesome.raphael.app/materials/918fc3de-ef5f-4277-8fd1-826bbf43df11.jpg) |
 
-GitHub SSR 維持のため最新 20 / 337 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
+GitHub SSR 維持のため最新 20 / 341 件を表示しています。[全件インデックス](docs/ALL_CASES.md)または [`content/cms-materials.json`](content/cms-materials.json) をご覧ください。
 
 ## Nano Banana 3 プロンプト作成ガイド（Prompting Guide）
 
