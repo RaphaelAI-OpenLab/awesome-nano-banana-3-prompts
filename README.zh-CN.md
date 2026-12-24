@@ -14,7 +14,7 @@
 
 | 起步文本模板 | CMS 实测视觉案例 | 最近 CMS 同步 (UTC) | 首页 SSR 体积上限 | 完整索引 |
 | ---: | ---: | --- | ---: | --- |
-| 8 | 348 | `2026-12-23T19:13:55Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
+| 8 | 350 | `2026-12-24T00:40:18Z` | `96 KB` | [全部案例索引](docs/ALL_CASES.zh-CN.md) |
 
 ## 按能力分类浏览
 
@@ -23,17 +23,21 @@
 | [图层拆解与透明 PNG](categories/layers-transparent-png.zh-CN.md) | 1 | 49 | 原生图层分离、RGBA 真透明抠图、贴纸、徽标与 2D 游戏精灵。 |
 | [可编辑 SVG 与设计素材](categories/svg-design-assets.zh-CN.md) | 1 | 41 | 支持实时可编辑文字的分层 SVG、矢量图标、Logo 与品牌图形。 |
 | [精准局部与多轮编辑](categories/precision-editing.zh-CN.md) | 1 | 6 | 单对象/局部替换、重打光、材质修改与严格 Keep Clause 稳定迭代。 |
-| [品牌、HEX 配色与商品包装](categories/brand-hex-packaging.zh-CN.md) | 1 | 40 | 锁定 HEX 色号与字体风格的商品包装、电商静物与商业广告。 |
+| [品牌、HEX 配色与商品包装](categories/brand-hex-packaging.zh-CN.md) | 1 | 41 | 锁定 HEX 色号与字体风格的商品包装、电商静物与商业广告。 |
 | [海报设计与精准文字排版](categories/posters-typography.zh-CN.md) | 1 | 59 | 杂志封面、活动海报、多语言营销 Banner 与高精度引号文案渲染。 |
 | [信息图、UI 样机与图解](categories/infographics-diagrams.zh-CN.md) | 1 | 24 | 结合真实世界知识的科普图解、Bento 信息图、剖面图与 UI 样机。 |
-| [角色与多图参考一致性](categories/characters-consistency.zh-CN.md) | 1 | 108 | 写实人像、多参考图身份/商品一致、分镜连拍与穿搭图集。 |
+| [角色与多图参考一致性](categories/characters-consistency.zh-CN.md) | 1 | 109 | 写实人像、多参考图身份/商品一致、分镜连拍与穿搭图集。 |
 | [3D 等距与空间感知贴图](categories/3d-isometric-perception.zh-CN.md) | 1 | 21 | 等距微缩场景、三视图以及零样本 2D 分割、深度图与 3D 法线贴图。 |
 
 <a id="cms-latest"></a>
 
-## 最新实测视觉案例（348）
+## 最新实测视觉案例（350）
 
 <table>
+<tr>
+<td width="50%" valign="top"><a href="cases/cms-53aa3a74/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/30dfb244-d6fb-4c48-91b7-a7c41e9f3f99.jpg" alt="虚构日本新闻节目四格截图" width="360" /></a><br /><strong><a href="cases/cms-53aa3a74/README.zh-CN.md">虚构日本新闻节目四格截图</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-24 · @SeasideExp</sub><br /><sub>日本の報道番組のスクリーンショット画像を作成、16:9で4枚が同じ画像に入っている。タイトルは「立川ハラスメント炸裂！」「青梅線と中央線の接続が酷い」インタビューの様子、緑色のツインテールの髪をした人が「毎日走って乗り換えてます…</sub></td>
+<td width="50%" valign="top"><a href="cases/cms-7f2bc32d/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/e1494f56-469d-40af-a75b-29705c69acee.jpg" alt="橙色影棚里的广角俯拍人像" width="360" /></a><br /><strong><a href="cases/cms-7f2bc32d/README.zh-CN.md">橙色影棚里的广角俯拍人像</a></strong><br /><sub>品牌、HEX 配色与商品包装 · 2026-12-23 · @AiwithBloodline</sub><br /><sub>Ultra-realistic portrait of a young man captured from a top-down wide-angle perspective, creating an exaggerated h…</sub></td>
+</tr>
 <tr>
 <td width="50%" valign="top"><a href="cases/cms-6782e593/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/529b316c-34e3-4504-837d-aee99ac8e672.jpg" alt="Ship on Fresh Powder 滑雪海报" width="360" /></a><br /><strong><a href="cases/cms-6782e593/README.zh-CN.md">Ship on Fresh Powder 滑雪海报</a></strong><br /><sub>海报设计与精准文字排版 · 2026-12-23 · @vercel_dev</sub><br /><sub>poster &#x27;Ship on Fresh Powder&#x27;</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-7479f0a8/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/c062548c-6555-441d-a74c-7405ad4f25a7.jpg" alt="《遗失的风铃》开场镜头" width="360" /></a><br /><strong><a href="cases/cms-7479f0a8/README.zh-CN.md">《遗失的风铃》开场镜头</a></strong><br /><sub>3D 等距与空间感知贴图 · 2026-12-23 · @HeyAbhishek</sub><br /><sub>Using the storyboard you just created, recreate FRAME 1 as a standalone cinematic 16:9 image. Preserve the exact c…</sub></td>
@@ -42,36 +46,32 @@
 <td width="50%" valign="top"><a href="cases/cms-e6016098/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/328ee305-6da1-42f4-bb5a-6cbc67b7c3ad.jpg" alt="《遗失的风铃》角色设定与八格分镜" width="360" /></a><br /><strong><a href="cases/cms-e6016098/README.zh-CN.md">《遗失的风铃》角色设定与八格分镜</a></strong><br /><sub>3D 等距与空间感知贴图 · 2026-12-23 · @HeyAbhishek</sub><br /><sub>Create a single vertical 9:16 professional 3D animation development board for an original emotional animated short…</sub></td>
 <td width="50%" valign="top"><a href="cases/cms-adcf82d2/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/f6e3eb28-ec54-4132-85d2-57cfae699525.jpg" alt="滨水工作室里的冰拿铁人像" width="360" /></a><br /><strong><a href="cases/cms-adcf82d2/README.zh-CN.md">滨水工作室里的冰拿铁人像</a></strong><br /><sub>角色与多图参考一致性 · 2026-12-23 · @sammgrowth</sub><br /><sub>{ &quot;image_type&quot;: &quot;Photorealistic vertical smartphone portrait of an adult woman standing in a spacious, daylight-fi…</sub></td>
 </tr>
-<tr>
-<td width="50%" valign="top"><a href="cases/cms-9eddb0c2/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/18d87128-07a0-45ff-a8a4-0eab05687b3e.jpg" alt="趴在背上的叠罗汉合照" width="360" /></a><br /><strong><a href="cases/cms-9eddb0c2/README.zh-CN.md">趴在背上的叠罗汉合照</a></strong><br /><sub>精准局部与多轮编辑 · 2026-12-23 · @aisima2046</sub><br /><sub>Visualize photos stacked vertically with @assemblage，换个堆叠方式，一个一个趴着，趴到后背上</sub></td>
-<td width="50%" valign="top"><a href="cases/cms-fab49643/README.zh-CN.md"><img src="https://awesome.raphael.app/materials/43278cab-a37b-4260-8ff0-7f1834410003.jpg" alt="《蜀道难》古风插画课本" width="360" /></a><br /><strong><a href="cases/cms-fab49643/README.zh-CN.md">《蜀道难》古风插画课本</a></strong><br /><sub>海报设计与精准文字排版 · 2026-12-23 · @Miku_010603</sub><br /><sub>一张中国古风插画教科书页面，标题为《蜀道难》，李白诗全文完整呈现，配有注释和学习提示框，右侧有诗人举杯对月的水墨插图，柔和纸张质感，清晰排版，无错字</sub></td>
-</tr>
 </table>
 
 | # | 日期 | 案例 | 分类 | 版本 | 作者 | 来源 |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 1 | 2026-12-23 | [Ship on Fresh Powder 滑雪海报](cases/cms-6782e593/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@vercel_dev](https://x.com/vercel_dev) | [原帖](https://x.com/vercel_dev/status/2130401456436171011) · [R2](https://awesome.raphael.app/materials/529b316c-34e3-4504-837d-aee99ac8e672.jpg) |
-| 2 | 2026-12-23 | [《遗失的风铃》开场镜头](cases/cms-7479f0a8/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@HeyAbhishek](https://x.com/HeyAbhishek) | [原帖](https://x.com/HeyAbhishek/status/2134624172794118455) · [R2](https://awesome.raphael.app/materials/c062548c-6555-441d-a74c-7405ad4f25a7.jpg) |
-| 3 | 2026-12-23 | [《遗失的风铃》角色设定与八格分镜](cases/cms-e6016098/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@HeyAbhishek](https://x.com/HeyAbhishek) | [原帖](https://x.com/HeyAbhishek/status/2134624156025286661) · [R2](https://awesome.raphael.app/materials/328ee305-6da1-42f4-bb5a-6cbc67b7c3ad.jpg) |
-| 4 | 2026-12-23 | [滨水工作室里的冰拿铁人像](cases/cms-adcf82d2/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@sammgrowth](https://x.com/sammgrowth) | [原帖](https://x.com/sammgrowth/status/2131156494397870112) · [R2](https://awesome.raphael.app/materials/f6e3eb28-ec54-4132-85d2-57cfae699525.jpg) |
-| 5 | 2026-12-23 | [趴在背上的叠罗汉合照](cases/cms-9eddb0c2/README.zh-CN.md) | 精准局部与多轮编辑 | `nano-banana-3` | [@aisima2046](https://x.com/aisima2046) | [原帖](https://x.com/aisima2046/status/2130471543574843728) · [R2](https://awesome.raphael.app/materials/18d87128-07a0-45ff-a8a4-0eab05687b3e.jpg) |
-| 6 | 2026-12-23 | [坐在肩上的叠罗汉合照](cases/cms-31cdabfd/README.zh-CN.md) | 精准局部与多轮编辑 | `nano-banana-3` | [@aisima2046](https://x.com/aisima2046) | [原帖](https://x.com/aisima2046/status/2130471543574843728) · [R2](https://awesome.raphael.app/materials/a2316a3a-d275-4f1d-8515-9d063330f4c7.jpg) |
-| 7 | 2026-12-23 | [《蜀道难》古风插画课本](cases/cms-fab49643/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Miku_010603](https://x.com/Miku_010603) | [原帖](https://x.com/Miku_010603/status/2130301582290161976) · [R2](https://awesome.raphael.app/materials/43278cab-a37b-4260-8ff0-7f1834410003.jpg) |
-| 8 | 2026-12-23 | [阳光下的草地自拍](cases/cms-3c65c3d4/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@chrisonss](https://x.com/chrisonss) | [原帖](https://x.com/chrisonss/status/2132897739453194714) · [R2](https://awesome.raphael.app/materials/f72aa5bd-e2b0-468e-a1f1-ad8c680fcf90.jpg) |
-| 9 | 2026-12-23 | [移除护手霜瓶后的木桌](cases/cms-c25784e5/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@uyui_ai](https://x.com/uyui_ai) | [原帖](https://x.com/uyui_ai/status/2131974032891539726) · [R2](https://awesome.raphael.app/materials/b2b120ff-b073-40d5-aabb-a982d9216539.jpg) |
-| 10 | 2026-12-23 | [旧电视堆里的甜甜圈浣熊](cases/cms-baea0986/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@hanaponodata](https://x.com/hanaponodata) | [原帖](https://x.com/hanaponodata/status/2132231458471518514) · [R2](https://awesome.raphael.app/materials/d4f1ed93-19ad-46fc-9ea3-43d5d9f0c5b6.jpg) |
-| 11 | 2026-12-22 | [石板街道上的全黑男装街拍](cases/cms-25046723/README.zh-CN.md) | 图层拆解与透明 PNG | `nano-banana-3` | [@pictsbyai](https://x.com/pictsbyai) | [原帖](https://x.com/pictsbyai/status/2134563957553676708) · [R2](https://awesome.raphael.app/materials/3a1cd5f4-3068-4f75-8a4b-3c518e1ded0d.jpg) |
-| 12 | 2026-12-22 | [大理石旋梯旁的皮夹克男装人像](cases/cms-41e05a23/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@pictsbyai](https://x.com/pictsbyai) | [原帖](https://x.com/pictsbyai/status/2134201569642168781) · [R2](https://awesome.raphael.app/materials/ad391f5a-c19d-4db8-8f0e-013df1d5a4d3.jpg) |
-| 13 | 2026-12-22 | [橘猫扑蝶手绘海报](cases/cms-c2667fa0/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/735822e9-498c-4c7f-b949-f422b0c8f852.jpg) |
-| 14 | 2026-12-22 | [夕阳花田手绘海报](cases/cms-afb598ec/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/8882c693-6a86-43f9-84b6-efa6ee621a5a.jpg) |
-| 15 | 2026-12-22 | [雨中红伞手绘海报](cases/cms-5165c893/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/d7432bcd-371c-47de-9502-92ae4c5443a8.jpg) |
-| 16 | 2026-12-22 | [海边蓝裙与气球手绘海报](cases/cms-cc8a61db/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/5397f4a9-c877-42f6-b885-297c5ec23723.jpg) |
-| 17 | 2026-12-22 | [金毛幼犬去背景](cases/cms-e8d6114e/README.zh-CN.md) | 图层拆解与透明 PNG | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [原帖](https://x.com/kimmonismus/status/2130349355316166970) · [R2](https://awesome.raphael.app/materials/107764e4-1b8e-494a-be90-e82e18571f48.jpg) |
-| 18 | 2026-12-22 | [窗外有飞鲸的客厅](cases/cms-2de416e7/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@vamsibatchuk](https://x.com/vamsibatchuk) | [原帖](https://x.com/vamsibatchuk/status/2130583963534327918) · [R2](https://awesome.raphael.app/materials/1b65c686-fc73-4be4-bbd3-9dff03170a36.jpg) |
-| 19 | 2026-12-22 | [粉色电竞房里的沙发飞吻](cases/cms-b03717ff/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2133967006575853684) · [R2](https://awesome.raphael.app/materials/7950bf3e-d590-40b9-91fa-19969ca00451.jpg) |
-| 20 | 2026-12-22 | [欧式餐厅暖光人像](cases/cms-907fe6c6/README.zh-CN.md) | 信息图、UI 样机与图解 | `nano-banana-3` | [@aniyaintel](https://x.com/aniyaintel) | [原帖](https://x.com/aniyaintel/status/2132338596644610056) · [R2](https://awesome.raphael.app/materials/af4e57b2-144d-493f-b415-e6a173a0667e.jpg) |
+| 1 | 2026-12-24 | [虚构日本新闻节目四格截图](cases/cms-53aa3a74/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@SeasideExp](https://x.com/SeasideExp) | [原帖](https://x.com/SeasideExp/status/2130442245635821934) · [R2](https://awesome.raphael.app/materials/30dfb244-d6fb-4c48-91b7-a7c41e9f3f99.jpg) |
+| 2 | 2026-12-23 | [橙色影棚里的广角俯拍人像](cases/cms-7f2bc32d/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@AiwithBloodline](https://x.com/AiwithBloodline) | [原帖](https://x.com/AiwithBloodline/status/2130640589880492152) · [R2](https://awesome.raphael.app/materials/e1494f56-469d-40af-a75b-29705c69acee.jpg) |
+| 3 | 2026-12-23 | [Ship on Fresh Powder 滑雪海报](cases/cms-6782e593/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@vercel_dev](https://x.com/vercel_dev) | [原帖](https://x.com/vercel_dev/status/2130401456436171011) · [R2](https://awesome.raphael.app/materials/529b316c-34e3-4504-837d-aee99ac8e672.jpg) |
+| 4 | 2026-12-23 | [《遗失的风铃》开场镜头](cases/cms-7479f0a8/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@HeyAbhishek](https://x.com/HeyAbhishek) | [原帖](https://x.com/HeyAbhishek/status/2134624172794118455) · [R2](https://awesome.raphael.app/materials/c062548c-6555-441d-a74c-7405ad4f25a7.jpg) |
+| 5 | 2026-12-23 | [《遗失的风铃》角色设定与八格分镜](cases/cms-e6016098/README.zh-CN.md) | 3D 等距与空间感知贴图 | `nano-banana-3` | [@HeyAbhishek](https://x.com/HeyAbhishek) | [原帖](https://x.com/HeyAbhishek/status/2134624156025286661) · [R2](https://awesome.raphael.app/materials/328ee305-6da1-42f4-bb5a-6cbc67b7c3ad.jpg) |
+| 6 | 2026-12-23 | [滨水工作室里的冰拿铁人像](cases/cms-adcf82d2/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@sammgrowth](https://x.com/sammgrowth) | [原帖](https://x.com/sammgrowth/status/2131156494397870112) · [R2](https://awesome.raphael.app/materials/f6e3eb28-ec54-4132-85d2-57cfae699525.jpg) |
+| 7 | 2026-12-23 | [趴在背上的叠罗汉合照](cases/cms-9eddb0c2/README.zh-CN.md) | 精准局部与多轮编辑 | `nano-banana-3` | [@aisima2046](https://x.com/aisima2046) | [原帖](https://x.com/aisima2046/status/2130471543574843728) · [R2](https://awesome.raphael.app/materials/18d87128-07a0-45ff-a8a4-0eab05687b3e.jpg) |
+| 8 | 2026-12-23 | [坐在肩上的叠罗汉合照](cases/cms-31cdabfd/README.zh-CN.md) | 精准局部与多轮编辑 | `nano-banana-3` | [@aisima2046](https://x.com/aisima2046) | [原帖](https://x.com/aisima2046/status/2130471543574843728) · [R2](https://awesome.raphael.app/materials/a2316a3a-d275-4f1d-8515-9d063330f4c7.jpg) |
+| 9 | 2026-12-23 | [《蜀道难》古风插画课本](cases/cms-fab49643/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Miku_010603](https://x.com/Miku_010603) | [原帖](https://x.com/Miku_010603/status/2130301582290161976) · [R2](https://awesome.raphael.app/materials/43278cab-a37b-4260-8ff0-7f1834410003.jpg) |
+| 10 | 2026-12-23 | [阳光下的草地自拍](cases/cms-3c65c3d4/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@chrisonss](https://x.com/chrisonss) | [原帖](https://x.com/chrisonss/status/2132897739453194714) · [R2](https://awesome.raphael.app/materials/f72aa5bd-e2b0-468e-a1f1-ad8c680fcf90.jpg) |
+| 11 | 2026-12-23 | [移除护手霜瓶后的木桌](cases/cms-c25784e5/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@uyui_ai](https://x.com/uyui_ai) | [原帖](https://x.com/uyui_ai/status/2131974032891539726) · [R2](https://awesome.raphael.app/materials/b2b120ff-b073-40d5-aabb-a982d9216539.jpg) |
+| 12 | 2026-12-23 | [旧电视堆里的甜甜圈浣熊](cases/cms-baea0986/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@hanaponodata](https://x.com/hanaponodata) | [原帖](https://x.com/hanaponodata/status/2132231458471518514) · [R2](https://awesome.raphael.app/materials/d4f1ed93-19ad-46fc-9ea3-43d5d9f0c5b6.jpg) |
+| 13 | 2026-12-22 | [石板街道上的全黑男装街拍](cases/cms-25046723/README.zh-CN.md) | 图层拆解与透明 PNG | `nano-banana-3` | [@pictsbyai](https://x.com/pictsbyai) | [原帖](https://x.com/pictsbyai/status/2134563957553676708) · [R2](https://awesome.raphael.app/materials/3a1cd5f4-3068-4f75-8a4b-3c518e1ded0d.jpg) |
+| 14 | 2026-12-22 | [大理石旋梯旁的皮夹克男装人像](cases/cms-41e05a23/README.zh-CN.md) | 品牌、HEX 配色与商品包装 | `nano-banana-3` | [@pictsbyai](https://x.com/pictsbyai) | [原帖](https://x.com/pictsbyai/status/2134201569642168781) · [R2](https://awesome.raphael.app/materials/ad391f5a-c19d-4db8-8f0e-013df1d5a4d3.jpg) |
+| 15 | 2026-12-22 | [橘猫扑蝶手绘海报](cases/cms-c2667fa0/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/735822e9-498c-4c7f-b949-f422b0c8f852.jpg) |
+| 16 | 2026-12-22 | [夕阳花田手绘海报](cases/cms-afb598ec/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/8882c693-6a86-43f9-84b6-efa6ee621a5a.jpg) |
+| 17 | 2026-12-22 | [雨中红伞手绘海报](cases/cms-5165c893/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/d7432bcd-371c-47de-9502-92ae4c5443a8.jpg) |
+| 18 | 2026-12-22 | [海边蓝裙与气球手绘海报](cases/cms-cc8a61db/README.zh-CN.md) | 海报设计与精准文字排版 | `nano-banana-3` | [@Just_sharon7](https://x.com/Just_sharon7) | [原帖](https://x.com/Just_sharon7/status/2132088972541145300) · [R2](https://awesome.raphael.app/materials/5397f4a9-c877-42f6-b885-297c5ec23723.jpg) |
+| 19 | 2026-12-22 | [金毛幼犬去背景](cases/cms-e8d6114e/README.zh-CN.md) | 图层拆解与透明 PNG | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [原帖](https://x.com/kimmonismus/status/2130349355316166970) · [R2](https://awesome.raphael.app/materials/107764e4-1b8e-494a-be90-e82e18571f48.jpg) |
+| 20 | 2026-12-22 | [窗外有飞鲸的客厅](cases/cms-2de416e7/README.zh-CN.md) | 角色与多图参考一致性 | `nano-banana-3` | [@vamsibatchuk](https://x.com/vamsibatchuk) | [原帖](https://x.com/vamsibatchuk/status/2130583963534327918) · [R2](https://awesome.raphael.app/materials/1b65c686-fc73-4be4-bbd3-9dff03170a36.jpg) |
 
-为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 348 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
+为确保 GitHub 首页服务端直出（SSR），此处仅展示最新 20 / 350 条案例；请查看[完整分页索引](docs/ALL_CASES.zh-CN.md)或原始 [`content/cms-materials.json`](content/cms-materials.json)。
 
 ## Nano Banana 3 提示词编写指南（Prompting Guide）
 
