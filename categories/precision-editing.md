@@ -18,13 +18,15 @@ In [Reference Image 1: living room photo], replace only the blue velvet armchair
 
 > Text-only starter template. For multi-turn workflows, change one element per turn and end with a strict keep clause.
 
-## Synced Visual Cases (6 total)
+## Synced Visual Cases (8 total)
 
 | # | Date | Example | Variant | Author | Source |
 | ---: | --- | --- | --- | --- | --- |
-| 1 | 2026-12-23 | [趴在背上的叠罗汉合照](../cases/cms-9eddb0c2/README.md) | `nano-banana-3` | [@aisima2046](https://x.com/aisima2046) | [Post](https://x.com/aisima2046/status/2130471543574843728) · [R2](https://awesome.raphael.app/materials/18d87128-07a0-45ff-a8a4-0eab05687b3e.jpg) |
-| 2 | 2026-12-23 | [坐在肩上的叠罗汉合照](../cases/cms-31cdabfd/README.md) | `nano-banana-3` | [@aisima2046](https://x.com/aisima2046) | [Post](https://x.com/aisima2046/status/2130471543574843728) · [R2](https://awesome.raphael.app/materials/a2316a3a-d275-4f1d-8515-9d063330f4c7.jpg) |
-| 3 | 2026-12-21 | [杂乱车库改成工具间](../cases/cms-573fc923/README.md) | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [Post](https://x.com/eyishazyer/status/2131344059239424088) · [R2](https://awesome.raphael.app/materials/48b025ed-54a6-4e31-9828-8b067086d126.jpg) |
-| 4 | 2026-12-19 | [腕表换钛灰表壳与 04:20 指针](../cases/cms-c48600f3/README.md) | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [Post](https://x.com/kimmonismus/status/2130349132070125705) · [R2](https://awesome.raphael.app/materials/c85610b5-4aee-4ca4-a150-8d8929708b66.jpg) |
-| 5 | 2026-12-11 | [《The Vermilion Mask》红黑漫画书脊](../cases/cms-a5001441/README.md) | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [Post](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/97810822-846b-4055-bf9e-5d9ef5c8cf41.jpg) |
-| 6 | 2026-12-09 | [耳机皮革精准换橙色](../cases/cms-7d5f4adc/README.md) | `nano-banana-3` | [@maobao_ai](https://x.com/maobao_ai) | [Post](https://x.com/maobao_ai/status/2130511732489797776) · [R2](https://awesome.raphael.app/materials/e303a880-e1c1-4a05-b211-d32696b7d783.jpg) |
+| 1 | 2026-12-24 | [移除花瓶后的竖版咖啡馆](../cases/cms-9d5ae077/README.md) | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [Post](https://x.com/kimmonismus/status/2130349167163969557) · [R2](https://awesome.raphael.app/materials/7b869f04-a638-4fce-8144-19de5997f634.jpg) |
+| 2 | 2026-12-24 | [棋桌旁的纸鹤换青苹果与开衫换色](../cases/cms-43366133/README.md) | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [Post](https://x.com/kimmonismus/status/2130349303428469025) · [R2](https://awesome.raphael.app/materials/916af38d-1880-4a33-841b-51864c722599.jpg) |
+| 3 | 2026-12-23 | [趴在背上的叠罗汉合照](../cases/cms-9eddb0c2/README.md) | `nano-banana-3` | [@aisima2046](https://x.com/aisima2046) | [Post](https://x.com/aisima2046/status/2130471543574843728) · [R2](https://awesome.raphael.app/materials/18d87128-07a0-45ff-a8a4-0eab05687b3e.jpg) |
+| 4 | 2026-12-23 | [坐在肩上的叠罗汉合照](../cases/cms-31cdabfd/README.md) | `nano-banana-3` | [@aisima2046](https://x.com/aisima2046) | [Post](https://x.com/aisima2046/status/2130471543574843728) · [R2](https://awesome.raphael.app/materials/a2316a3a-d275-4f1d-8515-9d063330f4c7.jpg) |
+| 5 | 2026-12-21 | [杂乱车库改成工具间](../cases/cms-573fc923/README.md) | `nano-banana-3` | [@eyishazyer](https://x.com/eyishazyer) | [Post](https://x.com/eyishazyer/status/2131344059239424088) · [R2](https://awesome.raphael.app/materials/48b025ed-54a6-4e31-9828-8b067086d126.jpg) |
+| 6 | 2026-12-19 | [腕表换钛灰表壳与 04:20 指针](../cases/cms-c48600f3/README.md) | `nano-banana-3` | [@kimmonismus](https://x.com/kimmonismus) | [Post](https://x.com/kimmonismus/status/2130349132070125705) · [R2](https://awesome.raphael.app/materials/c85610b5-4aee-4ca4-a150-8d8929708b66.jpg) |
+| 7 | 2026-12-11 | [《The Vermilion Mask》红黑漫画书脊](../cases/cms-a5001441/README.md) | `nano-banana-3` | [@aimikoda](https://x.com/aimikoda) | [Post](https://x.com/aimikoda/status/2130802788535845104) · [R2](https://awesome.raphael.app/materials/97810822-846b-4055-bf9e-5d9ef5c8cf41.jpg) |
+| 8 | 2026-12-09 | [耳机皮革精准换橙色](../cases/cms-7d5f4adc/README.md) | `nano-banana-3` | [@maobao_ai](https://x.com/maobao_ai) | [Post](https://x.com/maobao_ai/status/2130511732489797776) · [R2](https://awesome.raphael.app/materials/e303a880-e1c1-4a05-b211-d32696b7d783.jpg) |
